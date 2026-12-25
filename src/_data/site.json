@@ -1,0 +1,59 @@
+{
+  "name": "Mahmoud Elmahdy",
+  "url": "https://mahmoud-elmahdy.vercel.app",
+  "location": {
+    "en": "Alexandria, Egypt",
+    "de": "Alexandria, Ägypten"
+  },
+  "emailUser": "mahmoud.ilmahdy1",
+  "emailDomain": "gmail.com",
+  "phoneDisplay": "+20 111 078 2859",
+  "phoneHref": "+201110782859",
+  "whatsappUrl": "https://wa.me/201110782859",
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/mahmoud-il-mahdy/",
+    "github": "https://github.com/MahmoudElMahdi",
+    "medium": "https://medium.com/@mahmoud.ilmahdy1",
+    "khamsat": "https://khamsat.com/user/mahmoudelmahdy001",
+    "mostaql": "https://mostaql.com/u/MahmoudElMahdy1"
+  },
+  "resumePdf": {
+    "en": "/Assets/Resume/Mahmoud_Elmahdy_Data_Analyst.pdf",
+    "de": "/Assets/Resume/Mahmoud_Elmahdy_Lebenslauf_DE.pdf"
+  },
+  "showPhoto": true,
+  "showClientLogos": false,
+  "clientLogos": [
+    { "name": "Sela", "src": "/assets/images/logos/sela.png" },
+    { "name": "Saudi Ground Services (SGS)", "src": "/assets/images/logos/sgs.png" },
+    { "name": "Saudi Arabia Railways (SAR)", "src": "/assets/images/logos/sar.svg" },
+    { "name": "Maximus", "src": "/assets/images/logos/maximus.svg" },
+    { "name": "Dr. Erfan & Bagedo General Hospital", "src": "/assets/images/logos/erfan.png" },
+    { "name": "Ministry of Health", "src": "/assets/images/logos/moh.svg" },
+    { "name": "Ministry of Education", "src": "/assets/images/logos/moe.svg" }
+  ],
+  "themeColor": {
+    "light": "#f8fafc",
+    "dark": "#0b1120"
+  },
+  "reviewsGallery": {
+    "khamsat": [
+      "/assets/images/reviews/khamsat-01.png",
+      "/assets/images/reviews/khamsat-02.png",
+      "/assets/images/reviews/khamsat-03.png",
+      "/assets/images/reviews/khamsat-04.png",
+      "/assets/images/reviews/khamsat-05.png",
+      "/assets/images/reviews/khamsat-06.png",
+      "/assets/images/reviews/khamsat-07.png",
+      "/assets/images/reviews/khamsat-08.png",
+      "/assets/images/reviews/khamsat-09.png",
+      "/assets/images/reviews/khamsat-10.png",
+      "/assets/images/reviews/khamsat-11.png",
+      "/assets/images/reviews/khamsat-12.png"
+    ],
+    "mostaql": [
+      "/assets/images/reviews/mostaql-01.png"
+    ]
+  },
+  "enableAnalytics": true
+}

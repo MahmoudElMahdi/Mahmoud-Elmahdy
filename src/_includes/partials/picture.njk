@@ -1,0 +1,21 @@
+{% macro responsiveImg(src, alt, imageMeta, className, sizes, lightboxGroup, lightboxIndex) %}
+{% set meta = imageMeta[src] %}
+<picture>
+  {% if meta and meta.webp480 and meta.webp960 %}
+  <source
+    type="image/webp"
+    srcset="{{ meta.webp480 }} 480w, {{ meta.webp960 }} 960w"
+    sizes="{{ sizes or '(max-width: 768px) 100vw, 50vw' }}"
+  >
+  {% endif %}
+  <img
+    {% if className %}class="{{ className }}"{% endif %}
+    src="{{ src }}"
+    alt="{{ alt }}"
+    {% if meta %}width="{{ meta.w }}" height="{{ meta.h }}"{% endif %}
+    loading="lazy"
+    decoding="async"
+    {% if lightboxGroup %}data-lightbox-src="{{ src }}" data-lightbox-group="{{ lightboxGroup }}" data-lightbox-index="{{ lightboxIndex }}"{% endif %}
+  >
+</picture>
+{% endmacro %}

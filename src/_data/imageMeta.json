@@ -1,0 +1,278 @@
+{
+  "/assets/images/projects/sgs-hajj-reporting/2.png": {
+    "w": 1406,
+    "webp960": "/assets/images/projects/sgs-hajj-reporting/2-960.webp",
+    "h": 657,
+    "webp480": "/assets/images/projects/sgs-hajj-reporting/2-480.webp"
+  },
+  "/assets/images/projects/ford-gobike-eda/cover.png": {
+    "w": 1024,
+    "webp960": "/assets/images/projects/ford-gobike-eda/cover-960.webp",
+    "h": 1024,
+    "webp480": "/assets/images/projects/ford-gobike-eda/cover-480.webp"
+  },
+  "/assets/images/projects/sql-user-journey/user-journey.png": {
+    "w": 2048,
+    "webp960": "/assets/images/projects/sql-user-journey/user-journey-960.webp",
+    "h": 2048,
+    "webp480": "/assets/images/projects/sql-user-journey/user-journey-480.webp"
+  },
+  "/assets/images/projects/sales-analytics-powerbi/3.png": {
+    "w": 1255,
+    "webp960": "/assets/images/projects/sales-analytics-powerbi/3-960.webp",
+    "h": 720,
+    "webp480": "/assets/images/projects/sales-analytics-powerbi/3-480.webp"
+  },
+  "/assets/images/projects/confidential/powerbi.png": {
+    "w": 1024,
+    "webp960": "/assets/images/projects/confidential/powerbi-960.webp",
+    "h": 1024,
+    "webp480": "/assets/images/projects/confidential/powerbi-480.webp"
+  },
+  "/assets/images/projects/omnichannel-marketing/1.png": {
+    "w": 1406,
+    "webp960": "/assets/images/projects/omnichannel-marketing/1-960.webp",
+    "h": 657,
+    "webp480": "/assets/images/projects/omnichannel-marketing/1-480.webp"
+  },
+  "/assets/images/projects/covid-19-sql/cover.png": {
+    "w": 1024,
+    "webp960": "/assets/images/projects/covid-19-sql/cover-960.webp",
+    "h": 1024,
+    "webp480": "/assets/images/projects/covid-19-sql/cover-480.webp"
+  },
+  "/assets/images/projects/enterprise-hr-analytics/1.png": {
+    "w": 1406,
+    "webp960": "/assets/images/projects/enterprise-hr-analytics/1-960.webp",
+    "h": 657,
+    "webp480": "/assets/images/projects/enterprise-hr-analytics/1-480.webp"
+  },
+  "/assets/images/projects/sql-data-warehouse/data-model.png": {
+    "w": 881,
+    "webp960": "/assets/images/projects/sql-data-warehouse/data-model-960.webp",
+    "h": 483,
+    "webp480": "/assets/images/projects/sql-data-warehouse/data-model-480.webp"
+  },
+  "/assets/images/projects/charity-donors-ml/2.png": {
+    "w": 2767,
+    "webp960": "/assets/images/projects/charity-donors-ml/2-960.webp",
+    "h": 1600,
+    "webp480": "/assets/images/projects/charity-donors-ml/2-480.webp"
+  },
+  "/assets/images/projects/sql-data-warehouse/high-level-architecture.png": {
+    "w": 1472,
+    "webp960": "/assets/images/projects/sql-data-warehouse/high-level-architecture-960.webp",
+    "h": 689,
+    "webp480": "/assets/images/projects/sql-data-warehouse/high-level-architecture-480.webp"
+  },
+  "/assets/images/projects/ford-gobike-tableau/dashboard-2.png": {
+    "w": 1920,
+    "webp960": "/assets/images/projects/ford-gobike-tableau/dashboard-2-960.webp",
+    "h": 1050,
+    "webp480": "/assets/images/projects/ford-gobike-tableau/dashboard-2-480.webp"
+  },
+  "/assets/images/projects/sales-analytics-powerbi/1.jpg": {
+    "w": 2767,
+    "webp960": "/assets/images/projects/sales-analytics-powerbi/1-960.webp",
+    "h": 1600,
+    "webp480": "/assets/images/projects/sales-analytics-powerbi/1-480.webp"
+  },
+  "/assets/images/projects/bike-share-python/cover.png": {
+    "w": 1024,
+    "webp960": "/assets/images/projects/bike-share-python/cover-960.webp",
+    "h": 1024,
+    "webp480": "/assets/images/projects/bike-share-python/cover-480.webp"
+  },
+  "/assets/images/projects/big-mart-sales/2.jpeg": {
+    "w": 2767,
+    "webp960": "/assets/images/projects/big-mart-sales/2-960.webp",
+    "h": 1600,
+    "webp480": "/assets/images/projects/big-mart-sales/2-480.webp"
+  },
+  "/assets/images/projects/encryption-decryption/1.jpg": {
+    "w": 2767,
+    "webp960": "/assets/images/projects/encryption-decryption/1-960.webp",
+    "h": 1600,
+    "webp480": "/assets/images/projects/encryption-decryption/1-480.webp"
+  },
+  "/assets/images/projects/omnichannel-marketing/3.png": {
+    "w": 1406,
+    "webp960": "/assets/images/projects/omnichannel-marketing/3-960.webp",
+    "h": 657,
+    "webp480": "/assets/images/projects/omnichannel-marketing/3-480.webp"
+  },
+  "/assets/images/projects/big-mart-sales/1.jpeg": {
+    "w": 2767,
+    "webp960": "/assets/images/projects/big-mart-sales/1-960.webp",
+    "h": 1600,
+    "webp480": "/assets/images/projects/big-mart-sales/1-480.webp"
+  },
+  "/assets/images/projects/imdb-data-analysis/1.jpg": {
+    "w": 2767,
+    "webp960": "/assets/images/projects/imdb-data-analysis/1-960.webp",
+    "h": 1600,
+    "webp480": "/assets/images/projects/imdb-data-analysis/1-480.webp"
+  },
+  "/assets/images/projects/sql-data-warehouse/analytics-roadmap.png": {
+    "w": 2141,
+    "webp960": "/assets/images/projects/sql-data-warehouse/analytics-roadmap-960.webp",
+    "h": 916,
+    "webp480": "/assets/images/projects/sql-data-warehouse/analytics-roadmap-480.webp"
+  },
+  "/assets/images/projects/sales-analytics-powerbi/2.png": {
+    "w": 1255,
+    "webp960": "/assets/images/projects/sales-analytics-powerbi/2-960.webp",
+    "h": 720,
+    "webp480": "/assets/images/projects/sales-analytics-powerbi/2-480.webp"
+  },
+  "/assets/images/projects/sgs-hajj-reporting/1.png": {
+    "w": 1406,
+    "webp960": "/assets/images/projects/sgs-hajj-reporting/1-960.webp",
+    "h": 657,
+    "webp480": "/assets/images/projects/sgs-hajj-reporting/1-480.webp"
+  },
+  "/assets/images/projects/executive-hr-reporting/2.png": {
+    "w": 1406,
+    "webp960": "/assets/images/projects/executive-hr-reporting/2-960.webp",
+    "h": 657,
+    "webp480": "/assets/images/projects/executive-hr-reporting/2-480.webp"
+  },
+  "/assets/images/projects/retail-database-management/1.png": {
+    "w": 1392,
+    "webp960": "/assets/images/projects/retail-database-management/1-960.webp",
+    "h": 846,
+    "webp480": "/assets/images/projects/retail-database-management/1-480.webp"
+  },
+  "/assets/images/projects/sar-excel-automation/sar-alert-censored.png": {
+    "w": 729,
+    "webp960": "/assets/images/projects/sar-excel-automation/sar-alert-censored-960.webp",
+    "h": 557,
+    "webp480": "/assets/images/projects/sar-excel-automation/sar-alert-censored-480.webp"
+  },
+  "/assets/images/projects/confidential/excel.png": {
+    "w": 1024,
+    "webp960": "/assets/images/projects/confidential/excel-960.webp",
+    "h": 1024,
+    "webp480": "/assets/images/projects/confidential/excel-480.webp"
+  },
+  "/assets/images/projects/sgs-hajj-reporting/4.png": {
+    "w": 1406,
+    "webp960": "/assets/images/projects/sgs-hajj-reporting/4-960.webp",
+    "h": 657,
+    "webp480": "/assets/images/projects/sgs-hajj-reporting/4-480.webp"
+  },
+  "/assets/images/projects/advanced-sql-practice/cover.png": {
+    "w": 1024,
+    "webp960": "/assets/images/projects/advanced-sql-practice/cover-960.webp",
+    "h": 1024,
+    "webp480": "/assets/images/projects/advanced-sql-practice/cover-480.webp"
+  },
+  "/assets/images/projects/omnichannel-marketing/4.png": {
+    "w": 1406,
+    "webp960": "/assets/images/projects/omnichannel-marketing/4-960.webp",
+    "h": 657,
+    "webp480": "/assets/images/projects/omnichannel-marketing/4-480.webp"
+  },
+  "/assets/images/projects/sql-data-warehouse/data-integration.png": {
+    "w": 1151,
+    "webp960": "/assets/images/projects/sql-data-warehouse/data-integration-960.webp",
+    "h": 561,
+    "webp480": "/assets/images/projects/sql-data-warehouse/data-integration-480.webp"
+  },
+  "/assets/images/projects/sgs-hajj-reporting/3.png": {
+    "w": 1406,
+    "webp960": "/assets/images/projects/sgs-hajj-reporting/3-960.webp",
+    "h": 657,
+    "webp480": "/assets/images/projects/sgs-hajj-reporting/3-480.webp"
+  },
+  "/assets/images/projects/sql-data-warehouse/data-flow.png": {
+    "w": 1253,
+    "webp960": "/assets/images/projects/sql-data-warehouse/data-flow-960.webp",
+    "h": 690,
+    "webp480": "/assets/images/projects/sql-data-warehouse/data-flow-480.webp"
+  },
+  "/assets/images/projects/sar-excel-automation/sar-entry-form-censored.png": {
+    "w": 1920,
+    "webp960": "/assets/images/projects/sar-excel-automation/sar-entry-form-censored-960.webp",
+    "h": 963,
+    "webp480": "/assets/images/projects/sar-excel-automation/sar-entry-form-censored-480.webp"
+  },
+  "/assets/images/projects/charity-donors-ml/1.png": {
+    "w": 2767,
+    "webp960": "/assets/images/projects/charity-donors-ml/1-960.webp",
+    "h": 1600,
+    "webp480": "/assets/images/projects/charity-donors-ml/1-480.webp"
+  },
+  "/assets/images/projects/ford-gobike-tableau/dashboard-1.png": {
+    "w": 1920,
+    "webp960": "/assets/images/projects/ford-gobike-tableau/dashboard-1-960.webp",
+    "h": 1050,
+    "webp480": "/assets/images/projects/ford-gobike-tableau/dashboard-1-480.webp"
+  },
+  "/assets/images/projects/personal-finance-tracker/1.png": {
+    "w": 1479,
+    "webp960": "/assets/images/projects/personal-finance-tracker/1-960.webp",
+    "h": 742,
+    "webp480": "/assets/images/projects/personal-finance-tracker/1-480.webp"
+  },
+  "/assets/images/projects/sales-profitability-tracker/1.png": {
+    "w": 1139,
+    "webp960": "/assets/images/projects/sales-profitability-tracker/1-960.webp",
+    "h": 584,
+    "webp480": "/assets/images/projects/sales-profitability-tracker/1-480.webp"
+  },
+  "/assets/images/projects/sar-excel-automation/sar-gantt-chart.png": {
+    "w": 795,
+    "webp960": "/assets/images/projects/sar-excel-automation/sar-gantt-chart-960.webp",
+    "h": 320,
+    "webp480": "/assets/images/projects/sar-excel-automation/sar-gantt-chart-480.webp"
+  },
+  "/assets/images/projects/omnichannel-marketing/2.png": {
+    "w": 1406,
+    "webp960": "/assets/images/projects/omnichannel-marketing/2-960.webp",
+    "h": 657,
+    "webp480": "/assets/images/projects/omnichannel-marketing/2-480.webp"
+  },
+  "/assets/images/projects/us-rental-market/cover.png": {
+    "w": 1024,
+    "webp960": "/assets/images/projects/us-rental-market/cover-960.webp",
+    "h": 1024,
+    "webp480": "/assets/images/projects/us-rental-market/cover-480.webp"
+  },
+  "/assets/images/projects/stock-exchange-game/1.jpg": {
+    "w": 1134,
+    "webp960": "/assets/images/projects/stock-exchange-game/1-960.webp",
+    "h": 928,
+    "webp480": "/assets/images/projects/stock-exchange-game/1-480.webp"
+  },
+  "/assets/images/projects/executive-hr-reporting/1.png": {
+    "w": 1406,
+    "webp960": "/assets/images/projects/executive-hr-reporting/1-960.webp",
+    "h": 657,
+    "webp480": "/assets/images/projects/executive-hr-reporting/1-480.webp"
+  },
+  "/assets/images/projects/apex-commerce/1.png": {
+    "w": 2952,
+    "h": 1692,
+    "webp480": "/assets/images/projects/apex-commerce/1-480.webp",
+    "webp960": "/assets/images/projects/apex-commerce/1-960.webp"
+  },
+  "/assets/images/projects/apex-commerce/2.png": {
+    "w": 2952,
+    "h": 1692,
+    "webp480": "/assets/images/projects/apex-commerce/2-480.webp",
+    "webp960": "/assets/images/projects/apex-commerce/2-960.webp"
+  },
+  "/assets/images/projects/apex-commerce/3.png": {
+    "w": 2952,
+    "h": 1692,
+    "webp480": "/assets/images/projects/apex-commerce/3-480.webp",
+    "webp960": "/assets/images/projects/apex-commerce/3-960.webp"
+  },
+  "/assets/images/projects/apex-commerce/4.png": {
+    "w": 2952,
+    "h": 1692,
+    "webp480": "/assets/images/projects/apex-commerce/4-480.webp",
+    "webp960": "/assets/images/projects/apex-commerce/4-960.webp"
+  }
+}

@@ -1,0 +1,11 @@
+---
+layout: layouts/base.njk
+lang: de
+navKey: reviews
+altEn: /reviews/
+altDe: /de/reviews/
+eleventyComputed:
+  pageTitle: "{{ de.meta.reviewsTitle }}"
+  pageDesc: "{{ de.meta.reviewsDesc }}"
+---
+{% include "pages/reviews-body.njk" %}

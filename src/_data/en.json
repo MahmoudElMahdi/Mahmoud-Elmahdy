@@ -1,0 +1,387 @@
+{
+  "lang": "en",
+  "locale": "en_US",
+  "dir": "ltr",
+  "title": "Data Analyst & BI Developer",
+  "meta": {
+    "homeTitle": "Mahmoud Elmahdy — Data Analyst & BI Developer",
+    "homeDesc": "Data Analyst & BI Developer specializing in Power BI, SQL, Excel automation, and Python. 150+ projects delivered. Open to roles worldwide, relocation, and remote.",
+    "projectsTitle": "Projects & Case Studies — Mahmoud Elmahdy",
+    "projectsDesc": "Analytics case studies and dashboards built with Power BI, SQL, Excel/VBA, and Python.",
+    "resumeTitle": "Resume — Mahmoud Elmahdy",
+    "resumeDesc": "Resume of Mahmoud Elmahdy, Data Analyst & BI Developer (Power BI, SQL, Excel, Python).",
+    "reviewsTitle": "Five-Star Reviews — Mahmoud Elmahdy",
+    "reviewsDesc": "Verified five-star reviews from Khamsat and Mostaql.",
+    "hireTitle": "Hire Me — Mahmoud Elmahdy",
+    "hireDesc": "Request an interactive Excel or Power BI dashboard, or an executive data analysis report. 27 five-star reviews on Khamsat & Mostaql.",
+    "contactTitle": "Contact — Mahmoud Elmahdy",
+    "contactDesc": "Get in touch with Mahmoud Elmahdy via email, WhatsApp, phone, or LinkedIn.",
+    "privacyTitle": "Privacy Policy — Mahmoud Elmahdy",
+    "privacyDesc": "Privacy notice for mahmoud-elmahdy.vercel.app.",
+    "legalTitle": "Legal Notice — Mahmoud Elmahdy",
+    "legalDesc": "Legal notice (Impressum) for mahmoud-elmahdy.vercel.app.",
+    "notFoundTitle": "Page Not Found — Mahmoud Elmahdy",
+    "notFoundDesc": "The requested page could not be found."
+  },
+  "nav": {
+    "skipToContent": "Skip to main content",
+    "home": "Home",
+    "projects": "Projects",
+    "resume": "Resume",
+    "reviews": "Reviews",
+    "hire": "Hire me",
+    "contact": "Contact",
+    "menu": "Menu",
+    "closeMenu": "Close menu",
+    "switchTheme": "Toggle color theme",
+    "switchLangLabel": "Switch language to German",
+    "privacy": "Privacy",
+    "legal": "Legal Notice"
+  },
+  "deBanner": {
+    "text": "Diese Seite gibt es auch auf Deutsch.",
+    "cta": "Zur deutschen Version",
+    "dismiss": "Dismiss banner"
+  },
+  "hero": {
+    "positioning": "I turn messy operational, sales and finance data into decisions.",
+    "stack": "Power BI (DAX, Power Query) · SQL (SQL Server, MySQL, PostgreSQL) · Advanced Excel (VBA) · Python (Pandas, NumPy, Scikit-learn)",
+    "targeting": "Open to roles worldwide, relocation and remote · Available for freelance",
+    "availability": "",
+    "ctaResume": "Download Resume (PDF)",
+    "ctaHire": "Hire me for a project"
+  },
+  "stats": [
+    { "value": "150+", "label": "Projects delivered", "sublabel": "Khamsat, Mostaql & direct clients", "icon": "briefcase" },
+    { "value": "27", "label": "Five-star reviews", "sublabel": "Verified on Khamsat & Mostaql", "icon": "star" },
+    { "value": "70+", "label": "Dashboards built", "sublabel": "Power BI & Excel solutions", "icon": "chart" }
+  ],
+  "reviews": {
+    "intro": "Verified five-star feedback from freelance analytics, dashboard, and automation clients on Khamsat and Mostaql.",
+    "arabicNote": "Note: The screenshots below show original verified client reviews in Arabic from Khamsat and Mostaql. Click any screenshot to zoom.",
+    "khamsatHeading": "Khamsat Five-Star Reviews (12 screenshots)",
+    "mostaqlHeading": "Mostaql Five-Star Review",
+    "mostaqlBadge": "Verified Mostaql Review",
+    "mostaqlProfileCta": "View Mostaql Profile",
+    "quotes": [
+      {
+        "text": "Excellent work, fast delivery, and clear communication throughout. The dashboard exceeded expectations.",
+        "source": "Khamsat client · Excel & reporting project"
+      },
+      {
+        "text": "Professional, detail-oriented, and always delivers actionable insights on time.",
+        "source": "Khamsat client · Data analysis"
+      },
+      {
+        "text": "Understood the requirements quickly and transformed complex data into a clear report.",
+        "source": "Mostaql client · Verified review"
+      }
+    ]
+  },
+  "sections": {
+    "featuredProjects": "Featured Projects",
+    "allProjectsLink": "View all projects",
+    "moreProjects": "More Projects",
+    "experience": "Experience",
+    "currentBadge": "Current",
+    "skills": "Skills",
+    "languages": "Languages",
+    "education": "Education",
+    "reviews": "Reviews",
+    "allReviewsLink": "See all review screenshots",
+    "selectedClients": "Selected clients",
+    "articles": "Articles & Posts",
+    "articlesIntro": "Writing and posts on analytics, reporting automation, and data workflows.",
+    "contact": "Contact",
+    "contactIntro": "Open to full-time Data Analyst / BI Developer roles worldwide (relocation or remote) and freelance analytics projects."
+  },
+  "articles": [
+    {
+      "title": "From Raw Data to Comprehensive Insights in One Line",
+      "source": "Medium",
+      "description": "A practical walkthrough on turning raw tables into fast, structured exploratory insights.",
+      "url": "https://medium.com/@mahmoud.ilmahdy1/from-raw-data-to-comprehensive-insights-in-one-line-e938433e2c3b",
+      "cta": "Read"
+    },
+    {
+      "title": "Analytics & Reporting Workflow Post",
+      "source": "LinkedIn",
+      "description": "Shared reflections on practical BI reporting and operational analytics.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7458860513754677248",
+      "cta": "Read"
+    },
+    {
+      "title": "Data Automation & BI Insights Post",
+      "source": "LinkedIn",
+      "description": "Notes on streamlining recurring reporting and turning raw data into clear decisions.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7459155572358197249",
+      "cta": "Read"
+    }
+  ],
+  "resume": {
+    "heading": "Resume",
+    "downloadPdf": "Download PDF",
+    "printBtn": "Print",
+    "summaryHeading": "Professional Summary",
+    "summary": "Data Analyst & BI Developer with 3+ years of experience delivering 150+ analytics projects for 30+ clients. Specialized in Power BI, SQL, Advanced Excel/VBA automation, and Python — compressed executive reporting cycles from 10 days to 1 day and reduced flight delay costs by 20%+ per shift. Open to full-time roles worldwide (relocation or remote) and freelance engagements.",
+    "competenciesHeading": "Core Competencies",
+    "experienceHeading": "Professional Experience",
+    "educationHeading": "Education & Certifications",
+    "certificationsLabel": "Completed Certifications",
+    "certifications": [
+      "Advanced Data Analysis Nanodegree (Udacity)",
+      "Machine Learning Cross-Skilling Nanodegree (Udacity)",
+      "McKinsey Forward Program",
+      "Advanced SQL (365 Data Science)",
+      "Advanced Microsoft Excel (365 Data Science)",
+      "Building Business Reports Using Power BI (365 Data Science)"
+    ],
+    "languagesHeading": "Languages",
+    "openToRelocate": "Alexandria, Egypt · Open to relocate & remote worldwide",
+    "portfolioNote": "Full interactive portfolio & case studies:"
+  },
+  "experience": [
+    {
+      "role": "Customer Support Specialist (German-language)",
+      "company": "Concentrix",
+      "period": "Oct 2026 – Present",
+      "current": true,
+      "context": "Client: global online marketplace platform (name confidential).",
+      "bullets": [
+        "Investigate complex cases end to end in German: reconstruct timelines, identify root causes and all parties involved, and verify the authenticity of submitted evidence.",
+        "Mediate disputes between two parties, communicating neutrally and explaining decisions clearly, with documented reasoning.",
+        "Guide users live through technical fixes on the platform via screen-sharing calls, turning technical steps into plain language."
+      ]
+    },
+    {
+      "role": "Data Analyst – Freelance",
+      "company": "Khamsat, Mostaql & Direct Clients",
+      "period": "Sep 2021 – Present",
+      "current": true,
+      "bullets": [
+        "Delivered 150+ end-to-end analytics projects for 30+ clients covering dashboards, ETL pipelines, KPI reporting, and automation.",
+        "Built 70+ Power BI and Excel dashboards; engineered VBA/Power Query automation that cut manual processing time by 50%.",
+        "Maintained 27 verified five-star reviews across international engagements."
+      ]
+    },
+    {
+      "role": "Excel Automation Consultant",
+      "company": "SAR – Saudi Arabia Railways (Remote)",
+      "period": "Feb 2025 – Jun 2025",
+      "current": false,
+      "bullets": [
+        "Engineered a 4-system Excel automation suite for engineering and operations teams, replacing manual workflows with validated VBA forms.",
+        "Built an ECR management system with Gantt timeline, automated overdue alerts, and one-click PDF daily dashboard — cutting management reporting time by an estimated 3+ hours/day.",
+        "Consolidated RCA tracking, asset task management, and attendance records across 4 engineering teams into structured, auditable logs."
+      ]
+    },
+    {
+      "role": "Data Analyst & BI Consultant",
+      "company": "SGS – Saudi Ground Services (Remote / Freelance)",
+      "period": "Mar 2022 – May 2023",
+      "current": false,
+      "bullets": [
+        "Automated the multi-module Excel KPI dashboard and PowerPoint executive reporting pipeline from 10 days to 1 day.",
+        "Analyzed passenger load, boarding, and delay data across 3 daily shifts during Hajj season to guide staff reallocation without new hiring costs.",
+        "Identified operational bottlenecks via statistical modeling, reducing wait times and cutting flight delay costs by 20%+ per shift."
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "Analysis & SQL",
+      "items": ["SQL Server", "MySQL", "PostgreSQL", "Star Schema & Data Modeling", "ETL Pipelines", "Root-Cause Analysis"]
+    },
+    {
+      "group": "BI & Dashboards",
+      "items": ["Power BI", "Power BI Service", "DAX", "Power Query", "KPI Design", "Executive Reporting"]
+    },
+    {
+      "group": "Python & ML",
+      "items": ["Python", "Pandas", "NumPy", "Scikit-learn", "Exploratory Data Analysis"]
+    },
+    {
+      "group": "Automation",
+      "items": ["Advanced Excel", "VBA Macros & Forms", "PowerPoint Automation", "Workflow Optimization"]
+    }
+  ],
+  "languages": [
+    { "name": "Arabic", "level": "Native" },
+    { "name": "English", "level": "Fluent" },
+    { "name": "German", "level": "B2", "display": "German - B2" }
+  ],
+  "education": {
+    "degree": "BSc Management Information Systems",
+    "institution": "Alexandria University",
+    "period": "2018 – 2022"
+  },
+  "educationSection": {
+    "heading": "Education & Certifications",
+    "allCertsLink": "View all on LinkedIn",
+    "allCertsUrl": "https://www.linkedin.com/in/mahmoud-il-mahdy/details/certifications/",
+    "academicBadge": "Academic Background",
+    "degreeFull": "Bachelor's Degree in Management Information Systems (MIS)",
+    "institutionLine": "Alexandria University · 2018 – 2022",
+    "completedHeading": "Completed Certifications",
+    "viewCredential": "View credential",
+    "certifications": [
+      {
+        "title": "Advanced Data Analysis Nanodegree",
+        "issuer": "Udacity",
+        "issuerKey": "udacity",
+        "url": "https://www.udacity.com/certificate/e/196031ae-656d-11eb-a5f8-6b05e747f115"
+      },
+      {
+        "title": "Machine Learning Cross-Skilling Nanodegree",
+        "issuer": "Udacity",
+        "issuerKey": "udacity",
+        "url": "https://www.udacity.com/certificate/e/6840068e-1352-11ed-b058-6b24a8d02e4f"
+      },
+      {
+        "title": "McKinsey Forward Program",
+        "issuer": "McKinsey & Company",
+        "issuerKey": "mckinsey",
+        "url": "https://www.credly.com/badges/a9bdd0a2-a5a9-42db-a47e-0ec0869f0e11/linked_in_profile"
+      },
+      {
+        "title": "Advanced SQL",
+        "issuer": "365 DataScience",
+        "issuerKey": "365",
+        "url": "https://learn.365datascience.com/c/05a8b96366/"
+      },
+      {
+        "title": "Advanced Microsoft Excel",
+        "issuer": "365 DataScience",
+        "issuerKey": "365",
+        "url": "https://learn.365datascience.com/certificates/CC-A2A02BFF3A/"
+      },
+      {
+        "title": "Building Business Reports Using Power BI",
+        "issuer": "365 DataScience",
+        "issuerKey": "365",
+        "url": "https://learn.365datascience.com/certificates/CC-1F0E1E990A/"
+      }
+    ],
+    "pursuingHeading": "Currently Pursuing",
+    "pursuing": [
+      {
+        "title": "Power BI Data Analyst Specialization",
+        "issuer": "Microsoft, Coursera",
+        "completed": 4,
+        "total": 8,
+        "percent": 50,
+        "progressLabel": "4 / 8 completed"
+      },
+      {
+        "title": "Machine Learning Specialization",
+        "issuer": "Stanford, Coursera",
+        "completed": 1,
+        "total": 3,
+        "percent": 33,
+        "progressLabel": "1 / 3 completed"
+      }
+    ]
+  },
+  "contactLabels": {
+    "email": "Email",
+    "whatsapp": "WhatsApp",
+    "phone": "Call",
+    "linkedin": "LinkedIn",
+    "copyEmail": "Copy email",
+    "copied": "Copied!"
+  },
+  "contactPage": {
+    "availabilityHeading": "Availability & Location",
+    "locationLine": "Alexandria, Egypt (EET / UTC+2)",
+    "relocationLine": "Open to full-time relocation worldwide, remote roles, and freelance projects.",
+    "languagesLine": "Languages: Arabic (Native) · English (Fluent) · German - B2",
+    "quickLinksHeading": "Quick Links & Resume",
+    "downloadResume": "Download Resume (PDF)"
+  },
+  "dock": {
+    "label": "Quick navigation",
+    "home": "Home",
+    "contact": "Contact",
+    "theme": "Toggle theme",
+    "backToTop": "Back to top"
+  },
+  "hire": {
+    "heading": "Hire me for a project",
+    "intro": "Choose a service below to request directly on Khamsat, ask a question on WhatsApp, or send a short project brief by email.",
+    "requestKhamsat": "Request on Khamsat",
+    "askWhatsapp": "Ask on WhatsApp",
+    "services": [
+      {
+        "title": "Interactive Excel dashboard for sales and data analysis",
+        "description": "Interactive Excel dashboard designed for sales tracking and structured data analysis.",
+        "khamsatUrl": "https://khamsat.com/buy/1855983",
+        "whatsappText": "Hi Mahmoud, I would like to ask about your service: Interactive Excel dashboard for sales and data analysis."
+      },
+      {
+        "title": "Interactive Power BI dashboard and data analysis",
+        "description": "Interactive Power BI dashboard paired with focused data analysis.",
+        "khamsatUrl": "https://khamsat.com/buy/2925534",
+        "whatsappText": "Hi Mahmoud, I would like to ask about your service: Interactive Power BI dashboard and data analysis."
+      },
+      {
+        "title": "Professional data analysis with an executive report and actionable recommendations",
+        "description": "Structured data analysis delivered with an executive report and actionable recommendations.",
+        "khamsatUrl": "https://khamsat.com/buy/4325097",
+        "whatsappText": "Hi Mahmoud, I would like to ask about your service: Professional data analysis with an executive report and actionable recommendations."
+      }
+    ],
+    "briefHeading": "Send a brief",
+    "briefText": "Have a custom scope or want to share context first? Send a short email using the prefilled brief template (goal, data source, deadline, budget).",
+    "briefCta": "Send project brief via Email",
+    "briefSubject": "Project Brief — Data Analysis / Dashboard",
+    "briefBody": "Hi Mahmoud,\n\nGoal:\nData source / format:\nTarget deadline:\nEstimated budget:\n\nAdditional details:\n",
+    "directLinksHeading": "Or reach me directly",
+    "proofLine": "27 five-star reviews on Khamsat & Mostaql",
+    "proofLink": "See all review screenshots"
+  },
+  "projectsPage": {
+    "intro": "Case studies and analytics builds across Power BI, SQL, Excel/VBA, and Python.",
+    "domainLabel": "Domain",
+    "toolLabel": "Tool",
+    "all": "All",
+    "reset": "Reset filters",
+    "empty": "No projects match this filter combination.",
+    "moreGithubText": "Looking for more SQL scripts, notebooks, and practice repos?",
+    "moreGithubCta": "Browse GitHub"
+  },
+  "lightbox": {
+    "label": "Screenshot viewer",
+    "close": "Close viewer",
+    "prev": "Previous image",
+    "next": "Next image",
+    "zoomIn": "Zoom in",
+    "zoomOut": "Zoom out",
+    "resetZoom": "Reset zoom",
+    "openOriginal": "Open original image"
+  },
+  "caseStudy": {
+    "backToProjects": "All projects",
+    "role": "Role",
+    "timeframe": "Timeframe",
+    "tools": "Tools",
+    "domain": "Domain",
+    "problem": "Problem",
+    "dataChallenge": "Data & Challenge",
+    "approach": "Approach",
+    "results": "Results",
+    "links": "Links",
+    "whatNext": "What I'd do next",
+    "ndaNote": "Client data is sanitized and masked.",
+    "prev": "Previous project",
+    "next": "Next project",
+    "readCaseStudy": "Read case study"
+  },
+  "footer": {
+    "rights": "All rights reserved."
+  },
+  "notFound": {
+    "heading": "Page not found",
+    "body": "The page you are looking for doesn't exist or has moved.",
+    "cta": "Back to homepage"
+  }
+}

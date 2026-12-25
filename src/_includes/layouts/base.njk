@@ -1,0 +1,56 @@
+{% set t = de if lang == "de" else en %}
+{% set pageLang = lang or "en" %}
+{% set enPath = altEn or "/" %}
+{% set dePath = altDe or "/de/" %}
+{% set canonicalPath = dePath if pageLang == "de" else enPath %}
+<!DOCTYPE html>
+<html lang="{{ pageLang }}" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="{{ site.themeColor.light }}">
+  <script src="/assets/js/theme-init.js?v={{ buildVersion }}"></script>
+
+  <title>{{ (pageTitle or t.meta.homeTitle) | safe }}</title>
+  <meta name="description" content="{{ (pageDesc or t.meta.homeDesc) | safe }}">
+  <link rel="canonical" href="{{ site.url }}{{ canonicalPath }}">
+  <link rel="alternate" hreflang="en" href="{{ site.url }}{{ enPath }}">
+  <link rel="alternate" hreflang="de" href="{{ site.url }}{{ dePath }}">
+  <link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ enPath }}">
+
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="icon" type="image/png" href="/assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="/assets/favicon-32.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="{{ t.locale }}">
+  <meta property="og:title" content="{{ (pageTitle or t.meta.homeTitle) | safe }}">
+  <meta property="og:description" content="{{ (pageDesc or t.meta.homeDesc) | safe }}">
+  <meta property="og:url" content="{{ site.url }}{{ canonicalPath }}">
+  <meta property="og:image" content="{{ site.url }}/assets/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{ site.name }} — {{ t.title }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ (pageTitle or t.meta.homeTitle) | safe }}">
+  <meta name="twitter:description" content="{{ (pageDesc or t.meta.homeDesc) | safe }}">
+  <meta name="twitter:image" content="{{ site.url }}/assets/images/og-image.png">
+
+  <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+  <link rel="stylesheet" href="/assets/css/main.css?v={{ buildVersion }}">
+  {% include "partials/jsonld.njk" %}
+</head>
+<body>
+  <a class="skip-link" href="#main-content">{{ t.nav.skipToContent }}</a>
+  {% include "partials/header.njk" %}
+  <main id="main-content">
+    {{ content | safe }}
+  </main>
+  {% include "partials/footer.njk" %}
+  {% include "partials/quick-dock.njk" %}
+  {% include "partials/lightbox.njk" %}
+  <script src="/assets/js/main.js?v={{ buildVersion }}" defer></script>
+  {% include "partials/analytics.njk" %}
+</body>
+</html>

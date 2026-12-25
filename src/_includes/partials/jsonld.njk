@@ -1,0 +1,42 @@
+{% set t = de if lang == "de" else en %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "{{ site.name }}",
+  "jobTitle": "{{ t.title | safe }}",
+  "url": "{{ site.url }}{{ '/de/' if lang == 'de' else '/' }}",
+  "image": "{{ site.url }}/assets/images/og-image.png",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Alexandria",
+    "addressCountry": "EG"
+  },
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "{{ t.education.institution }}"
+  },
+  "knowsLanguage": ["Arabic", "English", "German"],
+  "knowsAbout": [
+    "Power BI",
+    "DAX",
+    "Power Query",
+    "SQL",
+    "SQL Server",
+    "MySQL",
+    "PostgreSQL",
+    "Advanced Excel",
+    "VBA",
+    "Python",
+    "Data Modeling",
+    "ETL"
+  ],
+  "sameAs": [
+    "{{ site.links.linkedin }}",
+    "{{ site.links.github }}",
+    "{{ site.links.medium }}",
+    "{{ site.links.khamsat }}",
+    "{{ site.links.mostaql }}"
+  ]
+}
+</script>

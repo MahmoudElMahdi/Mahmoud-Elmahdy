@@ -1,0 +1,16 @@
+---
+pagination:
+  data: readyProjects
+  size: 1
+  alias: project
+permalink: "/projects/{{ project.slug }}/"
+layout: layouts/base.njk
+lang: en
+navKey: projects
+eleventyComputed:
+  pageTitle: "{{ project.en.title }} — {{ site.name }}"
+  pageDesc: "{{ project.en.resultHeadline }}"
+  altEn: "/projects/{{ project.slug }}/"
+  altDe: "{% if project.featured %}/de/projects/{{ project.slug }}/{% else %}/de/projects/{% endif %}"
+---
+{% include "pages/case-study-body.njk" %}

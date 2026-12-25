@@ -1,0 +1,22 @@
+---
+layout: layouts/base.njk
+lang: en
+navKey: privacy
+altEn: /privacy/
+altDe: /de/datenschutz/
+eleventyComputed:
+  pageTitle: "{{ en.meta.privacyTitle }}"
+  pageDesc: "{{ en.meta.privacyDesc }}"
+---
+<section class="section">
+  <div class="container stack-6">
+    <h1>{{ en.nav.privacy }}</h1>
+    <div class="card stack-4">
+      <p><strong>Site owner:</strong> {{ site.name }} ({{ site.location.en }})</p>
+      <p><strong>Cookies &amp; trackers:</strong> This website sets no tracking cookies and loads no Google Analytics, advertising scripts, or third-party embeds.</p>
+      <p><strong>Self-hosted assets:</strong> All fonts and images are self-hosted on the same origin; no third-party font CDNs are contacted.</p>
+      <p><strong>Analytics:</strong> This site uses privacy-friendly, cookieless Vercel Web Analytics only to measure aggregate page views.</p>
+      <p><strong>Direct contact:</strong> There is no contact form on this site. If you choose to reach out voluntarily via email or WhatsApp, your message is handled directly through your chosen provider.</p>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,51 @@
+---
+permalink: /sitemap.xml
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+{% set pairs = [
+  { en: "/", de: "/de/" },
+  { en: "/projects/", de: "/de/projects/" },
+  { en: "/hire/", de: "/de/hire/" },
+  { en: "/resume/", de: "/de/resume/" },
+  { en: "/reviews/", de: "/de/reviews/" },
+  { en: "/contact/", de: "/de/contact/" },
+  { en: "/privacy/", de: "/de/datenschutz/" }
+] %}
+{% for pair in pairs %}
+  <url>
+    <loc>{{ site.url }}{{ pair.en }}</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="{{ site.url }}{{ pair.en }}"/>
+    <xhtml:link rel="alternate" hreflang="de" href="{{ site.url }}{{ pair.de }}"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ pair.en }}"/>
+  </url>
+  <url>
+    <loc>{{ site.url }}{{ pair.de }}</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="{{ site.url }}{{ pair.en }}"/>
+    <xhtml:link rel="alternate" hreflang="de" href="{{ site.url }}{{ pair.de }}"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ pair.en }}"/>
+  </url>
+{% endfor %}
+{% for p in featuredProjectsList %}
+  <url>
+    <loc>{{ site.url }}/projects/{{ p.slug }}/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="{{ site.url }}/projects/{{ p.slug }}/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="{{ site.url }}/de/projects/{{ p.slug }}/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="{{ site.url }}/projects/{{ p.slug }}/"/>
+  </url>
+  <url>
+    <loc>{{ site.url }}/de/projects/{{ p.slug }}/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="{{ site.url }}/projects/{{ p.slug }}/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="{{ site.url }}/de/projects/{{ p.slug }}/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="{{ site.url }}/projects/{{ p.slug }}/"/>
+  </url>
+{% endfor %}
+{% for p in readyProjects %}
+  {% if not p.featured %}
+  <url>
+    <loc>{{ site.url }}/projects/{{ p.slug }}/</loc>
+  </url>
+  {% endif %}
+{% endfor %}
+</urlset>

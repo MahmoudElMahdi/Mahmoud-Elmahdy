@@ -1,0 +1,173 @@
+{% from "partials/picture.njk" import responsiveImg %}
+{% set t = de if lang == "de" else en %}
+{% set prefix = "/de" if lang == "de" else "" %}
+{% set copy = project.de if (lang == "de" and project.de) else project.en %}
+{% set navList = featuredProjectsList if lang == "de" else readyProjects %}
+
+{% set prevProj = null %}
+{% set nextProj = null %}
+{% for item in navList %}
+  {% if item.slug == project.slug %}
+    {% if not loop.first %}{% set prevProj = navList[loop.index0 - 1] %}{% endif %}
+    {% if not loop.last %}{% set nextProj = navList[loop.index0 + 1] %}{% endif %}
+  {% endif %}
+{% endfor %}
+
+<article class="section">
+  <div class="container case-study-container stack-8">
+    <!-- 1. Title + Emphasized One-line Result Headline -->
+    <header class="stack-4">
+      <a class="section-more-link" href="{{ prefix }}/projects/">&larr; {{ t.caseStudy.backToProjects }}</a>
+      <span class="chip chip-domain" data-domain-badge="{{ project.domain | lower }}">{{ project.domainDe if lang == "de" else project.domain }}</span>
+      <h1>{{ copy.title }}</h1>
+      <p class="case-study-headline">{{ copy.resultHeadline }}</p>
+      {% if project.isClientProject %}
+        <p class="nda-note">{{ t.caseStudy.ndaNote }}</p>
+      {% elif project.portfolioNote and project.portfolioNote[lang] %}
+        <p class="nda-note">{{ project.portfolioNote[lang] }}</p>
+      {% endif %}
+    </header>
+
+    <!-- 2. Compact Meta Strip (Domain / Timeframe / Tools row + full-width Role row) -->
+    <div class="card case-meta-card">
+      <dl class="case-meta-strip">
+        <div class="case-meta-cell">
+          <dt>{{ t.caseStudy.domain }}</dt>
+          <dd>{{ project.domainDe if lang == "de" else project.domain }}</dd>
+        </div>
+        {% if copy.timeframe %}
+        <div class="case-meta-cell">
+          <dt>{{ t.caseStudy.timeframe }}</dt>
+          <dd>{{ copy.timeframe }}</dd>
+        </div>
+        {% endif %}
+        <div class="case-meta-cell case-meta-tools">
+          <dt>{{ t.caseStudy.tools }}</dt>
+          <dd>{{ project.tools | join(" · ") }}</dd>
+        </div>
+      </dl>
+      {% if copy.role %}
+      <dl class="case-meta-role">
+        <div class="case-meta-cell">
+          <dt>{{ t.caseStudy.role }}</dt>
+          <dd>{{ copy.role }}</dd>
+        </div>
+      </dl>
+      {% endif %}
+    </div>
+
+    <!-- 3. Problem -->
+    {% if copy.problem %}
+    <section class="case-prose stack-3">
+      <h2>{{ t.caseStudy.problem }}</h2>
+      <p>{{ copy.problem }}</p>
+    </section>
+    {% endif %}
+
+    <!-- 4. Data & Challenge -->
+    {% if copy.dataChallenge %}
+    <section class="case-prose stack-3">
+      <h2>{{ t.caseStudy.dataChallenge }}</h2>
+      <p>{{ copy.dataChallenge }}</p>
+    </section>
+    {% endif %}
+
+    <!-- 5. Approach -->
+    {% if copy.approach and copy.approach.length %}
+    <section class="case-prose stack-3">
+      <h2>{{ t.caseStudy.approach }}</h2>
+      <ul class="experience-bullets">
+        {% for step in copy.approach %}
+          <li>{{ step }}</li>
+        {% endfor %}
+      </ul>
+    </section>
+    {% endif %}
+
+    <!-- 6. Results (distinct callout) + Main Screenshot & Balanced Gallery -->
+    {% if copy.results or (project.images and project.images.length) %}
+    <section class="stack-6">
+      {% if copy.results %}
+      <div class="card case-results-callout stack-3">
+        <h2>{{ t.caseStudy.results }}</h2>
+        <p class="case-results-text">{{ copy.results | safe }}</p>
+      </div>
+      {% endif %}
+
+      {% if project.images and project.images.length %}
+      {% set secondaryCount = project.images.length - 1 %}
+      <div class="case-gallery" data-secondary-count="{{ secondaryCount }}">
+        {% for img in project.images %}
+        {% set imgAlt = img.altDe if (lang == "de" and img.altDe) else img.alt %}
+        <figure class="card case-shot-card {% if loop.first %}case-shot-main{% endif %}">
+          <button
+            type="button"
+            class="lightbox-trigger"
+            data-lightbox-open
+            data-lightbox-group="case-{{ project.slug }}"
+            data-lightbox-index="{{ loop.index0 }}"
+            data-lightbox-src="{{ img.src }}"
+            data-lightbox-alt="{{ imgAlt }}"
+            aria-label="{{ imgAlt }}"
+          >
+            {{ responsiveImg(img.src, imgAlt, imageMeta, "case-shot-img", "(max-width: 768px) 100vw, 850px") }}
+          </button>
+          <figcaption class="case-shot-caption">{{ imgAlt }}</figcaption>
+        </figure>
+        {% endfor %}
+      </div>
+      {% endif %}
+    </section>
+    {% endif %}
+
+    <!-- 7. Links (only if real) -->
+    {% set hasRealLinks = (project.links and project.links.length) or project.githubUrl or project.liveDashboardUrl %}
+    {% if hasRealLinks %}
+    <section class="stack-3">
+      <h2>{{ t.caseStudy.links }}</h2>
+      <div class="btn-group">
+        {% if project.githubUrl %}
+          <a class="btn btn-secondary" href="{{ project.githubUrl }}" target="_blank" rel="noopener noreferrer">GitHub &rarr;</a>
+        {% endif %}
+        {% if project.liveDashboardUrl %}
+          <a class="btn btn-secondary" href="{{ project.liveDashboardUrl }}" target="_blank" rel="noopener noreferrer">{% if lang == "de" %}Live-Dashboard{% else %}Live Dashboard{% endif %} &rarr;</a>
+        {% endif %}
+        {% for link in project.links %}
+          <a class="btn btn-secondary" href="{{ link.url }}" target="_blank" rel="noopener noreferrer">{{ link.label }} &rarr;</a>
+        {% endfor %}
+      </div>
+    </section>
+    {% endif %}
+
+    <!-- 8. What I'd do next (only if present) -->
+    {% if copy.whatNext %}
+    <section class="case-prose stack-3">
+      <h2>{{ t.caseStudy.whatNext }}</h2>
+      <p>{{ copy.whatNext }}</p>
+    </section>
+    {% endif %}
+
+    <!-- 9. Previous / Next Navigation -->
+    {% if prevProj or nextProj %}
+    <nav class="case-prev-next" aria-label="Project navigation">
+      {% if prevProj %}
+      {% set prevCopy = prevProj.de if (lang == "de" and prevProj.de) else prevProj.en %}
+      <a class="card case-nav-link" href="{{ prefix }}/projects/{{ prevProj.slug }}/">
+        <span class="case-nav-dir">&larr; {{ t.caseStudy.prev }}</span>
+        <span class="case-nav-title">{{ prevCopy.title }}</span>
+      </a>
+      {% else %}
+      <div></div>
+      {% endif %}
+
+      {% if nextProj %}
+      {% set nextCopy = nextProj.de if (lang == "de" and nextProj.de) else nextProj.en %}
+      <a class="card case-nav-link case-nav-next" href="{{ prefix }}/projects/{{ nextProj.slug }}/">
+        <span class="case-nav-dir">{{ t.caseStudy.next }} &rarr;</span>
+        <span class="case-nav-title">{{ nextCopy.title }}</span>
+      </a>
+      {% endif %}
+    </nav>
+    {% endif %}
+  </div>
+</article>

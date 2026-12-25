@@ -1,0 +1,97 @@
+{% set t = de if lang == "de" else en %}
+<section class="section">
+  <div class="container stack-8">
+    <header class="stack-3">
+      <h1>{{ t.sections.reviews }}</h1>
+      <p class="section-intro">{{ t.reviews.intro }}</p>
+    </header>
+
+    <div class="reviews-quotes-grid">
+      {% for q in t.reviews.quotes %}
+      <blockquote class="card quote-card">
+        <span class="quote-watermark" aria-hidden="true">&ldquo;</span>
+        <div class="quote-body stack-3">
+          <div class="quote-stars">
+            <span class="sr-only">{% if lang == "de" %}5 von 5 Sternen{% else %}5 out of 5 stars{% endif %}</span>
+            <span class="quote-stars-row" aria-hidden="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </span>
+          </div>
+          <p class="quote-text">&ldquo;{{ q.text }}&rdquo;</p>
+        </div>
+        <cite class="quote-source">{{ q.source }}</cite>
+      </blockquote>
+      {% endfor %}
+    </div>
+
+    <p class="nda-note">{{ t.reviews.arabicNote }}</p>
+
+    <div class="stack-4">
+      <h2>{{ t.reviews.khamsatHeading }}</h2>
+      <div class="reviews-gallery-grid">
+        {% for img in site.reviewsGallery.khamsat %}
+        {% set altTxt = ("Khamsat 5-Sterne-Bewertung " ~ loop.index) if lang == "de" else ("Khamsat 5-star review " ~ loop.index) %}
+        <figure class="card review-shot-card">
+          <button
+            type="button"
+            class="lightbox-trigger"
+            data-lightbox-open
+            data-lightbox-group="reviews-khamsat"
+            data-lightbox-index="{{ loop.index0 }}"
+            data-lightbox-src="{{ img }}"
+            data-lightbox-alt="{{ altTxt }}"
+            aria-label="{{ altTxt }}"
+          >
+            <img src="{{ img }}" alt="{{ altTxt }}" width="800" height="420" loading="lazy" decoding="async">
+          </button>
+        </figure>
+        {% endfor %}
+      </div>
+    </div>
+
+    <div class="stack-4">
+      <h2>{{ t.reviews.mostaqlHeading }}</h2>
+      {% set mostaqlImg = site.reviewsGallery.mostaql[0] %}
+      {% set mostaqlAlt = "Mostaql 5-Sterne-Bewertung" if lang == "de" else "Mostaql 5-star review" %}
+      {% set mostaqlQuote = t.reviews.quotes[2] %}
+      <article class="card mostaql-highlight-card">
+        <div class="mostaql-highlight-media">
+          <button
+            type="button"
+            class="lightbox-trigger"
+            data-lightbox-open
+            data-lightbox-group="reviews-mostaql"
+            data-lightbox-index="0"
+            data-lightbox-src="{{ mostaqlImg }}"
+            data-lightbox-alt="{{ mostaqlAlt }}"
+            aria-label="{{ mostaqlAlt }}"
+          >
+            <img src="{{ mostaqlImg }}" alt="{{ mostaqlAlt }}" width="800" height="420" loading="lazy" decoding="async">
+          </button>
+        </div>
+        <div class="mostaql-highlight-body stack-4">
+          <span class="chip chip-domain" data-domain-badge="finance">{{ t.reviews.mostaqlBadge }}</span>
+          <div class="quote-stars">
+            <span class="sr-only">{% if lang == "de" %}5 von 5 Sternen{% else %}5 out of 5 stars{% endif %}</span>
+            <span class="quote-stars-row" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </span>
+          </div>
+          <p class="quote-text">&ldquo;{{ mostaqlQuote.text }}&rdquo;</p>
+          <p class="quote-source">{{ mostaqlQuote.source }}</p>
+          <div>
+            <a class="btn btn-secondary" href="{{ site.links.mostaql }}" target="_blank" rel="noopener noreferrer">{{ t.reviews.mostaqlProfileCta }} &rarr;</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
