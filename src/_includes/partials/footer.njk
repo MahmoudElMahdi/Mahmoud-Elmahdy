@@ -1,0 +1,15 @@
+{% set t = de if lang == "de" else en %}
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p style="margin: 0;">&copy; {% currentYear %} {{ site.name }}. {{ t.footer.rights }}</p>
+    <ul class="footer-links">
+      {% if lang == "de" %}
+        <li><a href="/de/datenschutz/">{{ t.nav.privacy }}</a></li>
+      {% else %}
+        <li><a href="/privacy/">{{ t.nav.privacy }}</a></li>
+      {% endif %}
+      <li><a href="{{ site.links.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+      <li><a href="{{ site.links.github }}" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+    </ul>
+  </div>
+</footer>

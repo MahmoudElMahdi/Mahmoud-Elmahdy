@@ -1,0 +1,127 @@
+---
+layout: layouts/base.njk
+lang: de
+navKey: resume
+altEn: /resume/
+altDe: /de/resume/
+eleventyComputed:
+  pageTitle: "{{ de.meta.resumeTitle }}"
+  pageDesc: "{{ de.meta.resumeDesc }}"
+---
+<section class="section">
+  <div class="container">
+    <div class="resume-toolbar">
+      <h1 style="margin: 0;">{{ de.resume.heading }}</h1>
+      <div class="btn-group">
+        <a class="btn btn-primary" href="{{ site.resumePdf.de }}" target="_blank" rel="noopener noreferrer">{{ de.resume.downloadPdf }}</a>
+        <button type="button" class="btn btn-secondary" data-print-btn>{{ de.resume.printBtn }}</button>
+      </div>
+    </div>
+
+    <article class="resume-sheet">
+      <header class="resume-header">
+        <h2 style="font-size: var(--text-2xl); margin-block-end: var(--space-1);">{{ site.name }}</h2>
+        <p style="font-size: var(--text-lg); color: var(--accent); font-weight: 600; margin-block-end: 0;">{{ de.title }}</p>
+      </header>
+
+      <section class="resume-block">
+        <h2>{{ de.resume.personalHeading }}</h2>
+        <div class="lebenslauf-row" style="margin-block-end: var(--space-2);">
+          <div class="lebenslauf-left">{{ de.resume.nameLabel }}</div>
+          <div>{{ site.name }}</div>
+        </div>
+        <div class="lebenslauf-row" style="margin-block-end: var(--space-2);">
+          <div class="lebenslauf-left">{{ de.resume.locationLabel }}</div>
+          <div>{{ de.resume.locationValue }}</div>
+        </div>
+        <div class="lebenslauf-row">
+          <div class="lebenslauf-left">{{ de.resume.contactLabel }}</div>
+          <div class="resume-contact-row">
+            <a href="tel:{{ site.phoneHref }}">{{ site.phoneDisplay }}</a>
+            <a href="/de/contact/" data-email-link data-u="{{ site.emailUser }}" data-d="{{ site.emailDomain }}"><span data-email-text>E-Mail</span></a>
+            <a href="{{ site.links.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="{{ site.links.github }}" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="{{ site.url }}/de/">mahmoud-elmahdy.vercel.app/de/</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="resume-block">
+        <h2>{{ de.resume.profileHeading }}</h2>
+        <p style="margin-block-end: 0;">{{ de.resume.summary }}</p>
+      </section>
+
+      <section class="resume-block">
+        <h2>{{ de.resume.experienceHeading }}</h2>
+        {% for job in de.experience %}
+        <div class="lebenslauf-row">
+          <div class="lebenslauf-left">{{ job.period }}</div>
+          <div>
+            <p style="margin-block-end: var(--space-1);">
+              <strong>{{ job.role }}</strong> &middot; <span style="color: var(--accent); font-weight: 600;">{{ job.company }}</span>
+            </p>
+            {% if job.context %}
+              <p style="font-size: var(--text-sm); margin-block-end: var(--space-2);"><em>{{ job.context }}</em></p>
+            {% endif %}
+            <ul class="resume-bullets">
+              {% for b in job.bullets %}
+                <li>{{ b }}</li>
+              {% endfor %}
+            </ul>
+          </div>
+        </div>
+        {% endfor %}
+      </section>
+
+      <section class="resume-block">
+        <h2>{{ de.resume.educationHeading }}</h2>
+        <div class="lebenslauf-row">
+          <div class="lebenslauf-left">{{ de.education.period }}</div>
+          <div>
+            <strong>{{ de.education.degree }}</strong><br>
+            <span>{{ de.education.institution }}</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="resume-block">
+        <h2>{{ de.resume.competenciesHeading }}</h2>
+        {% for grp in de.skills %}
+        <div class="lebenslauf-row" style="margin-block-end: var(--space-2);">
+          <div class="lebenslauf-left">{{ grp.group }}</div>
+          <div>{{ grp.items | join(", ") }}</div>
+        </div>
+        {% endfor %}
+      </section>
+
+      <section class="resume-block">
+        <h2>{{ de.resume.certificationsHeading }}</h2>
+        <ul class="resume-bullets">
+          {% for cert in de.resume.certifications %}
+            <li>{{ cert }}</li>
+          {% endfor %}
+        </ul>
+      </section>
+
+      <section class="resume-block">
+        <h2>{{ de.resume.languagesHeading }}</h2>
+        <div class="lebenslauf-row" style="margin-block-end: var(--space-1);">
+          <div class="lebenslauf-left">Arabisch</div>
+          <div>Muttersprache</div>
+        </div>
+        <div class="lebenslauf-row" style="margin-block-end: var(--space-1);">
+          <div class="lebenslauf-left">Englisch</div>
+          <div>Fließend</div>
+        </div>
+        <div class="lebenslauf-row">
+          <div class="lebenslauf-left">Deutsch</div>
+          <div><strong>Deutsch - B2</strong></div>
+        </div>
+      </section>
+
+      <p style="margin-block-start: var(--space-5); margin-block-end: 0; font-size: var(--text-sm); color: var(--text-muted);">
+        {{ de.resume.portfolioNote }} <a href="{{ site.url }}/de/">{{ site.url }}/de/</a>
+      </p>
+    </article>
+  </div>
+</section>

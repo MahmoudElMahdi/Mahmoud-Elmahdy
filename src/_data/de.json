@@ -1,0 +1,387 @@
+{
+  "lang": "de",
+  "locale": "de_DE",
+  "dir": "ltr",
+  "title": "Data Analyst & BI Developer",
+  "meta": {
+    "homeTitle": "Mahmoud Elmahdy — Data Analyst & BI Developer (Portfolio)",
+    "homeDesc": "Data Analyst & BI Developer mit Fokus auf Power BI, SQL, Excel-Automatisierung und Python. Über 150 Projekte. Offen für Positionen weltweit, Umzug und Remote.",
+    "projectsTitle": "Projekte & Fallstudien — Mahmoud Elmahdy",
+    "projectsDesc": "Analytics-Fallstudien und Dashboards mit Power BI, SQL, Excel/VBA und Python.",
+    "resumeTitle": "Lebenslauf — Mahmoud Elmahdy",
+    "resumeDesc": "Tabellarischer Lebenslauf von Mahmoud Elmahdy, Data Analyst & BI Developer (Power BI, SQL, Excel, Python).",
+    "reviewsTitle": "5-Sterne-Bewertungen — Mahmoud Elmahdy",
+    "reviewsDesc": "Verifizierte 5-Sterne-Bewertungen von Khamsat und Mostaql.",
+    "hireTitle": "Projekt anfragen — Mahmoud Elmahdy",
+    "hireDesc": "Interaktive Excel- und Power-BI-Dashboards oder professionelle Datenanalyse mit Executive Report anfragen. 27 5-Sterne-Bewertungen auf Khamsat & Mostaql.",
+    "contactTitle": "Kontakt — Mahmoud Elmahdy",
+    "contactDesc": "Kontaktieren Sie Mahmoud Elmahdy per E-Mail, WhatsApp, Telefon oder LinkedIn.",
+    "privacyTitle": "Datenschutzerklärung — Mahmoud Elmahdy",
+    "privacyDesc": "Datenschutzhinweise für mahmoud-elmahdy.vercel.app.",
+    "legalTitle": "Impressum — Mahmoud Elmahdy",
+    "legalDesc": "Impressum für mahmoud-elmahdy.vercel.app.",
+    "notFoundTitle": "Seite nicht gefunden — Mahmoud Elmahdy",
+    "notFoundDesc": "Die angeforderte Seite konnte nicht gefunden werden."
+  },
+  "nav": {
+    "skipToContent": "Zum Hauptinhalt springen",
+    "home": "Startseite",
+    "projects": "Projekte",
+    "resume": "Lebenslauf",
+    "reviews": "Bewertungen",
+    "hire": "Beauftragen",
+    "contact": "Kontakt",
+    "menu": "Menü",
+    "closeMenu": "Menü schließen",
+    "switchTheme": "Farbschema umschalten",
+    "switchLangLabel": "Sprache auf Englisch umstellen",
+    "privacy": "Datenschutz",
+    "legal": "Impressum"
+  },
+  "hero": {
+    "positioning": "Ich mache aus unstrukturierten Betriebs-, Vertriebs- und Finanzdaten klare Entscheidungen.",
+    "stack": "Power BI (DAX, Power Query) · SQL (SQL Server, MySQL, PostgreSQL) · Advanced Excel (VBA) · Python (Pandas, NumPy, Scikit-learn)",
+    "targeting": "Offen für Positionen weltweit, Umzug und Remote · Verfügbar für Freelance-Projekte",
+    "availability": "",
+    "ctaResume": "Lebenslauf herunterladen (PDF)",
+    "ctaHire": "Projekt anfragen"
+  },
+  "stats": [
+    { "value": "150+", "label": "Abgeschlossene Projekte", "sublabel": "Khamsat, Mostaql & Direktkunden", "icon": "briefcase" },
+    { "value": "27", "label": "5-Sterne-Bewertungen", "sublabel": "Verifiziert auf Khamsat & Mostaql", "icon": "star" },
+    { "value": "70+", "label": "Erstellte Dashboards", "sublabel": "Power BI & Excel-Lösungen", "icon": "chart" }
+  ],
+  "reviews": {
+    "intro": "Verifizierte 5-Sterne-Bewertungen von Freelance-Kunden für Datenanalyse, Dashboards und Automatisierung auf Khamsat und Mostaql.",
+    "arabicNote": "Hinweis: Die folgenden Screenshots zeigen verifizierte Originalbewertungen auf Arabisch von Khamsat und Mostaql. Klicken Sie auf einen Screenshot zum Vergrößern.",
+    "khamsatHeading": "Khamsat 5-Sterne-Bewertungen (12 Screenshots)",
+    "mostaqlHeading": "Mostaql 5-Sterne-Bewertung",
+    "mostaqlBadge": "Verifizierte Mostaql-Bewertung",
+    "mostaqlProfileCta": "Mostaql-Profil ansehen",
+    "quotes": [
+      {
+        "text": "Hervorragende Arbeit, schnelle Lieferung und klare Kommunikation. Das Dashboard hat die Erwartungen übertroffen.",
+        "source": "Khamsat-Kunde · Excel- & Reporting-Projekt"
+      },
+      {
+        "text": "Professionell, detailorientiert und liefert verlässlich pünktlich umsetzbare Erkenntnisse.",
+        "source": "Khamsat-Kunde · Datenanalyse"
+      },
+      {
+        "text": "Hat die Anforderungen schnell verstanden und komplexe Daten in einen klaren Bericht verwandelt.",
+        "source": "Mostaql-Kunde · Verifizierte Bewertung"
+      }
+    ]
+  },
+  "sections": {
+    "featuredProjects": "Ausgewählte Projekte",
+    "allProjectsLink": "Alle Projekte ansehen",
+    "moreProjects": "Weitere Projekte",
+    "experience": "Berufserfahrung",
+    "currentBadge": "Aktuell",
+    "skills": "Kompetenzen",
+    "languages": "Sprachen",
+    "education": "Ausbildung",
+    "reviews": "Bewertungen",
+    "allReviewsLink": "Alle Bewertungen ansehen",
+    "selectedClients": "Ausgewählte Kunden",
+    "articles": "Artikel & Beiträge",
+    "articlesIntro": "Beiträge zu Datenanalyse, Reporting-Automatisierung und BI-Workflows.",
+    "contact": "Kontakt",
+    "contactIntro": "Offen für Festanstellungen als Data Analyst / BI Developer weltweit (mit Umzugsbereitschaft oder Remote) sowie für Freelance-Projekte."
+  },
+  "articles": [
+    {
+      "title": "From Raw Data to Comprehensive Insights in One Line",
+      "source": "Medium",
+      "description": "Praxisleitfaden für schnelle, strukturierte explorative Datenanalysen (auf Englisch).",
+      "url": "https://medium.com/@mahmoud.ilmahdy1/from-raw-data-to-comprehensive-insights-in-one-line-e938433e2c3b",
+      "cta": "Lesen"
+    },
+    {
+      "title": "Beitrag zu Analytics- & Reporting-Workflows",
+      "source": "LinkedIn",
+      "description": "Praxiserfahrungen rund um BI-Reporting und operative Datenanalyse.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7458860513754677248",
+      "cta": "Lesen"
+    },
+    {
+      "title": "Beitrag zu Datenautomatisierung & BI",
+      "source": "LinkedIn",
+      "description": "Hinweise zur Automatisierung wiederkehrender Berichte und klarer Entscheidungsgrundlagen.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7459155572358197249",
+      "cta": "Lesen"
+    }
+  ],
+  "resume": {
+    "heading": "Lebenslauf",
+    "downloadPdf": "Lebenslauf herunterladen (PDF)",
+    "printBtn": "Drucken",
+    "personalHeading": "Persönliche Daten",
+    "nameLabel": "Name",
+    "locationLabel": "Wohnort",
+    "locationValue": "Alexandria, Ägypten (umzugsbereit & Remote weltweit)",
+    "contactLabel": "Kontakt",
+    "profileHeading": "Kurzprofil",
+    "summary": "Data Analyst & BI Developer mit über 3 Jahren Erfahrung und mehr als 150 umgesetzten Analytics-Projekten für über 30 Kunden. Spezialisiert auf Power BI, SQL, Excel/VBA-Automatisierung und Python — Verkürzung von Executive-Reporting-Zyklen von 10 Tagen auf 1 Tag und Senkung von Verspätungskosten um über 20 % pro Schicht. Offen für Festanstellungen weltweit (Umzug oder Remote) sowie Freelance-Projekte.",
+    "experienceHeading": "Berufserfahrung",
+    "educationHeading": "Ausbildung",
+    "certificationsHeading": "Zertifikate",
+    "certifications": [
+      "Advanced Data Analysis Nanodegree (Udacity)",
+      "Machine Learning Cross-Skilling Nanodegree (Udacity)",
+      "McKinsey Forward Program",
+      "Advanced SQL (365 Data Science)",
+      "Advanced Microsoft Excel (365 Data Science)",
+      "Building Business Reports Using Power BI (365 Data Science)"
+    ],
+    "competenciesHeading": "Fachliche Kompetenzen",
+    "languagesHeading": "Sprachkenntnisse",
+    "portfolioNote": "Vollständiges Portfolio & Fallstudien:"
+  },
+  "experience": [
+    {
+      "role": "Customer Support Specialist (Deutsch)",
+      "company": "Concentrix",
+      "period": "Okt. 2026 – heute",
+      "current": true,
+      "context": "Kunde: globale Online-Marktplatzplattform (Name vertraulich).",
+      "bullets": [
+        "Untersuchung komplexer Fälle von Anfang bis Ende auf Deutsch: Rekonstruktion von Zeitabläufen, Ermittlung der Ursachen und aller beteiligten Parteien sowie Prüfung der Echtheit eingereichter Nachweise.",
+        "Vermittlung (Mediation) bei Streitfällen zwischen zwei Parteien: neutrale Kommunikation und nachvollziehbare, dokumentierte Entscheidungen.",
+        "Live-Unterstützung per Bildschirmfreigabe bei technischen Lösungen auf der Plattform, mit verständlichen Erklärungen."
+      ]
+    },
+    {
+      "role": "Data Analyst – Freelance",
+      "company": "Khamsat, Mostaql & Direktkunden",
+      "period": "Sep. 2021 – heute",
+      "current": true,
+      "bullets": [
+        "Umsetzung von über 150 End-to-End-Analytics-Projekten für mehr als 30 Kunden: Dashboards, ETL-Pipelines, KPI-Reporting und Prozessautomatisierung.",
+        "Erstellung von über 70 Power-BI- und Excel-Dashboards; VBA- und Power-Query-Automatisierungen reduzierten den manuellen Aufwand um 50 %.",
+        "Konstant hohe Kundenzufriedenheit mit 27 verifizierten 5-Sterne-Bewertungen."
+      ]
+    },
+    {
+      "role": "Excel Automation Consultant",
+      "company": "SAR – Saudi Arabia Railways (Remote)",
+      "period": "Feb. 2025 – Jun. 2025",
+      "current": false,
+      "bullets": [
+        "Entwicklung einer 4-teiligen Excel-Automatisierungssuite für Engineering- und Betriebsteams zur Ablösung manueller Abläufe durch validierte VBA-Formulare.",
+        "Aufbau eines ECR-Managementsystems mit Gantt-Zeitplan, automatischen Überfälligkeitswarnungen und 1-Klick-PDF-Tagesdashboard — geschätzte Zeitersparnis von über 3 Stunden pro Tag im Management-Reporting.",
+        "Konsolidierung von RCA-Tracking, Asset-Aufgabenverwaltung und Anwesenheitsdaten für 4 Engineering-Teams in nachvollziehbare, strukturierte Protokolle."
+      ]
+    },
+    {
+      "role": "Data Analyst & BI Consultant",
+      "company": "SGS – Saudi Ground Services (Remote / Freelance)",
+      "period": "Mär. 2022 – Mai 2023",
+      "current": false,
+      "bullets": [
+        "Automatisierung der mehrstufigen Excel-KPI-Dashboards und PowerPoint-Executive-Reports: Verkürzung des Reporting-Zyklus von 10 Tagen auf 1 Tag.",
+        "Analyse von Passagieraufkommen, Boarding- und Verspätungsdaten über 3 tägliche Schichten während der Hadsch-Saison zur gezielten Einsatzplanung ohne zusätzliche Personalkosten.",
+        "Identifikation betrieblicher Engpässe mittels statistischer Modellierung — kürzere Wartezeiten und über 20 % geringere Verspätungskosten pro Schicht."
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "Analyse & SQL",
+      "items": ["SQL Server", "MySQL", "PostgreSQL", "Star Schema & Datenmodellierung", "ETL-Pipelines", "Ursachenanalyse (RCA)"]
+    },
+    {
+      "group": "BI & Dashboards",
+      "items": ["Power BI", "Power BI Service", "DAX", "Power Query", "KPI-Konzeption", "Executive Reporting"]
+    },
+    {
+      "group": "Python & ML",
+      "items": ["Python", "Pandas", "NumPy", "Scikit-learn", "Explorative Datenanalyse"]
+    },
+    {
+      "group": "Automatisierung",
+      "items": ["Advanced Excel", "VBA-Makros & Formulare", "PowerPoint-Automatisierung", "Prozessoptimierung"]
+    }
+  ],
+  "languages": [
+    { "name": "Arabisch", "level": "Muttersprache" },
+    { "name": "Englisch", "level": "Fließend" },
+    { "name": "Deutsch", "level": "B2", "display": "Deutsch - B2" }
+  ],
+  "education": {
+    "degree": "B.Sc. Management Information Systems",
+    "institution": "Universität Alexandria",
+    "period": "2018 – 2022"
+  },
+  "educationSection": {
+    "heading": "Ausbildung & Zertifikate",
+    "allCertsLink": "Alle auf LinkedIn ansehen",
+    "allCertsUrl": "https://www.linkedin.com/in/mahmoud-il-mahdy/details/certifications/",
+    "academicBadge": "Studium",
+    "degreeFull": "Bachelor of Science in Management Information Systems (Wirtschaftsinformatik)",
+    "institutionLine": "Universität Alexandria · 2018 – 2022",
+    "completedHeading": "Abgeschlossene Zertifikate",
+    "viewCredential": "Nachweis ansehen",
+    "certifications": [
+      {
+        "title": "Advanced Data Analysis Nanodegree",
+        "issuer": "Udacity",
+        "issuerKey": "udacity",
+        "url": "https://www.udacity.com/certificate/e/196031ae-656d-11eb-a5f8-6b05e747f115"
+      },
+      {
+        "title": "Machine Learning Cross-Skilling Nanodegree",
+        "issuer": "Udacity",
+        "issuerKey": "udacity",
+        "url": "https://www.udacity.com/certificate/e/6840068e-1352-11ed-b058-6b24a8d02e4f"
+      },
+      {
+        "title": "McKinsey Forward Program",
+        "issuer": "McKinsey & Company",
+        "issuerKey": "mckinsey",
+        "url": "https://www.credly.com/badges/a9bdd0a2-a5a9-42db-a47e-0ec0869f0e11/linked_in_profile"
+      },
+      {
+        "title": "Advanced SQL",
+        "issuer": "365 DataScience",
+        "issuerKey": "365",
+        "url": "https://learn.365datascience.com/c/05a8b96366/"
+      },
+      {
+        "title": "Advanced Microsoft Excel",
+        "issuer": "365 DataScience",
+        "issuerKey": "365",
+        "url": "https://learn.365datascience.com/certificates/CC-A2A02BFF3A/"
+      },
+      {
+        "title": "Building Business Reports Using Power BI",
+        "issuer": "365 DataScience",
+        "issuerKey": "365",
+        "url": "https://learn.365datascience.com/certificates/CC-1F0E1E990A/"
+      }
+    ],
+    "pursuingHeading": "Aktuell in Bearbeitung",
+    "pursuing": [
+      {
+        "title": "Power BI Data Analyst Specialization",
+        "issuer": "Microsoft, Coursera",
+        "completed": 4,
+        "total": 8,
+        "percent": 50,
+        "progressLabel": "4 von 8 abgeschlossen"
+      },
+      {
+        "title": "Machine Learning Specialization",
+        "issuer": "Stanford, Coursera",
+        "completed": 1,
+        "total": 3,
+        "percent": 33,
+        "progressLabel": "1 von 3 abgeschlossen"
+      }
+    ]
+  },
+  "contactLabels": {
+    "email": "E-Mail",
+    "whatsapp": "WhatsApp",
+    "phone": "Anrufen",
+    "linkedin": "LinkedIn",
+    "copyEmail": "E-Mail kopieren",
+    "copied": "Kopiert!"
+  },
+  "contactPage": {
+    "availabilityHeading": "Verfügbarkeit & Standort",
+    "locationLine": "Alexandria, Ägypten (EET / UTC+2)",
+    "relocationLine": "Offen für Festanstellungen weltweit mit Umzugsbereitschaft, Remote-Positionen sowie Freelance-Projekte.",
+    "languagesLine": "Sprachen: Arabisch (Muttersprache) · Englisch (Fließend) · Deutsch - B2",
+    "quickLinksHeading": "Profile & Lebenslauf",
+    "downloadResume": "Lebenslauf herunterladen (PDF)"
+  },
+  "dock": {
+    "label": "Schnellnavigation",
+    "home": "Startseite",
+    "contact": "Kontakt",
+    "theme": "Farbschema umschalten",
+    "backToTop": "Nach oben"
+  },
+  "hire": {
+    "heading": "Projekt anfragen",
+    "intro": "Wählen Sie eine Leistung direkt über Khamsat, stellen Sie eine kurze Frage per WhatsApp oder senden Sie ein Projekt-Briefing per E-Mail.",
+    "requestKhamsat": "Über Khamsat anfragen",
+    "askWhatsapp": "Per WhatsApp fragen",
+    "services": [
+      {
+        "title": "Interaktives Excel-Dashboard für Vertriebs- und Datenanalyse",
+        "description": "Interaktives Excel-Dashboard für Vertriebsanalysen und strukturierte Datenauswertung.",
+        "khamsatUrl": "https://khamsat.com/buy/1855983",
+        "whatsappText": "Hallo Mahmoud, ich habe eine Frage zu Ihrer Leistung: Interaktives Excel-Dashboard für Vertriebs- und Datenanalyse."
+      },
+      {
+        "title": "Interaktives Power-BI-Dashboard und Datenanalyse",
+        "description": "Interaktives Power-BI-Dashboard kombiniert mit gezielter Datenanalyse.",
+        "khamsatUrl": "https://khamsat.com/buy/2925534",
+        "whatsappText": "Hallo Mahmoud, ich habe eine Frage zu Ihrer Leistung: Interaktives Power-BI-Dashboard und Datenanalyse."
+      },
+      {
+        "title": "Professionelle Datenanalyse mit Executive Report und umsetzbaren Empfehlungen",
+        "description": "Strukturierte Datenanalyse inklusive Executive Report und konkret umsetzbarer Empfehlungen.",
+        "khamsatUrl": "https://khamsat.com/buy/4325097",
+        "whatsappText": "Hallo Mahmoud, ich habe eine Frage zu Ihrer Leistung: Professionelle Datenanalyse mit Executive Report und umsetzbaren Empfehlungen."
+      }
+    ],
+    "briefHeading": "Projekt-Briefing senden",
+    "briefText": "Sie möchten vorab den Umfang abstimmen? Senden Sie eine kurze E-Mail mit der vorausgefüllten Vorlage (Ziel, Datenquelle, Frist, Budget).",
+    "briefCta": "Briefing per E-Mail senden",
+    "briefSubject": "Projekt-Briefing — Datenanalyse / Dashboard",
+    "briefBody": "Hallo Mahmoud,\n\nZiel:\nDatenquelle / Format:\nGewünschte Frist:\nBudgetrahmen:\n\nWeitere Hinweise:\n",
+    "directLinksHeading": "Oder direkt Kontakt aufnehmen",
+    "proofLine": "27 5-Sterne-Bewertungen auf Khamsat & Mostaql",
+    "proofLink": "Alle Bewertungen ansehen"
+  },
+  "projectsPage": {
+    "intro": "Fallstudien und Analytics-Projekte mit Power BI, SQL, Excel/VBA und Python.",
+    "domainLabel": "Bereich",
+    "toolLabel": "Tool",
+    "all": "Alle",
+    "reset": "Filter zurücksetzen",
+    "empty": "Keine Projekte entsprechen dieser Filterkombination.",
+    "moreGithubText": "Weitere SQL-Skripte, Notebooks und Übungs-Repositories:",
+    "moreGithubCta": "GitHub ansehen"
+  },
+  "lightbox": {
+    "label": "Bildansicht",
+    "close": "Schließen",
+    "prev": "Vorheriges Bild",
+    "next": "Nächstes Bild",
+    "zoomIn": "Vergrößern",
+    "zoomOut": "Verkleinern",
+    "resetZoom": "Zoom zurücksetzen",
+    "openOriginal": "Originalbild öffnen"
+  },
+  "caseStudy": {
+    "backToProjects": "Alle Projekte",
+    "role": "Rolle",
+    "timeframe": "Zeitraum",
+    "tools": "Tools",
+    "domain": "Bereich",
+    "problem": "Ausgangslage",
+    "dataChallenge": "Daten & Herausforderung",
+    "approach": "Vorgehen",
+    "results": "Ergebnisse",
+    "links": "Links",
+    "whatNext": "Nächster Schritt",
+    "ndaNote": "Kundendaten sind anonymisiert und maskiert.",
+    "prev": "Vorheriges Projekt",
+    "next": "Nächstes Projekt",
+    "readCaseStudy": "Fallstudie lesen",
+    "detailsInEnglish": "Details in English"
+  },
+  "footer": {
+    "rights": "Alle Rechte vorbehalten."
+  },
+  "notFound": {
+    "heading": "Seite nicht gefunden",
+    "body": "Die gesuchte Seite existiert nicht oder wurde verschoben.",
+    "cta": "Zur Startseite"
+  }
+}

@@ -1,0 +1,56 @@
+{% set t = de if lang == "de" else en %}
+<dialog id="lightbox" class="lightbox-dialog" closedby="any" aria-label="{{ t.lightbox.label }}">
+  <div class="lightbox-inner">
+    <div class="lightbox-bar">
+      <div class="lightbox-status">
+        <span class="lightbox-counter" id="lightbox-counter">1 / 1</span>
+        <span class="lightbox-zoom-level" id="lightbox-zoom-level" aria-live="polite">100%</span>
+      </div>
+      <div class="lightbox-bar-actions">
+        <button type="button" class="icon-btn lightbox-btn" id="lightbox-zoom-out" aria-label="{{ t.lightbox.zoomOut }}" title="{{ t.lightbox.zoomOut }} (-)">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M8 11h6"/>
+          </svg>
+        </button>
+        <button type="button" class="icon-btn lightbox-btn lightbox-reset-btn" id="lightbox-zoom-reset" aria-label="{{ t.lightbox.resetZoom }}" title="{{ t.lightbox.resetZoom }} (0)">
+          1:1
+        </button>
+        <button type="button" class="icon-btn lightbox-btn" id="lightbox-zoom-in" aria-label="{{ t.lightbox.zoomIn }}" title="{{ t.lightbox.zoomIn }} (+)">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6M8 11h6"/>
+          </svg>
+        </button>
+        <a class="lightbox-open-orig" id="lightbox-open-orig" href="" target="_blank" rel="noopener">
+          {{ t.lightbox.openOriginal }}
+        </a>
+        <form method="dialog">
+          <button type="submit" class="icon-btn lightbox-btn" id="lightbox-close" autofocus aria-label="{{ t.lightbox.close }}" title="{{ t.lightbox.close }} (Esc)">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <path d="M18 6 6 18M6 6l12 12"/>
+            </svg>
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <div class="lightbox-stage" id="lightbox-stage">
+      <button type="button" class="icon-btn lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="{{ t.lightbox.prev }}">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m15 18-6-6 6-6"/>
+        </svg>
+      </button>
+
+      <div class="lightbox-viewport" id="lightbox-viewport">
+        <img id="lightbox-img" class="lightbox-img" src="" alt="" draggable="false">
+      </div>
+
+      <button type="button" class="icon-btn lightbox-nav lightbox-next" id="lightbox-next" aria-label="{{ t.lightbox.next }}">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m9 18 6-6-6-6"/>
+        </svg>
+      </button>
+    </div>
+
+    <p class="lightbox-caption" id="lightbox-caption"></p>
+  </div>
+</dialog>

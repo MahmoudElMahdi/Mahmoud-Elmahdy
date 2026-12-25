@@ -1,0 +1,908 @@
+[
+  {
+    "slug": "sgs-hajj-reporting",
+    "featured": true,
+    "featuredOrder": 1,
+    "ready": true,
+    "domain": "Operations",
+    "domainDe": "Operations",
+    "tools": ["Excel/VBA", "Power Query", "PowerPoint Automation"],
+    "filterTools": ["excel"],
+    "legacySkills": ["excel", "report automation", "process automation", "reporting", "dashboard design"],
+    "isClientProject": true,
+    "images": [
+      { "src": "/assets/images/projects/sgs-hajj-reporting/1.png", "alt": "SGS Hajj season daily flights overview chart for July", "altDe": "SGS Hadsch-Saison: Übersicht der täglichen Flüge im Juli" },
+      { "src": "/assets/images/projects/sgs-hajj-reporting/2.png", "alt": "SGS Hajj season flight distribution by shift and month", "altDe": "SGS Hadsch-Saison: Flugverteilung nach Schicht und Monat" },
+      { "src": "/assets/images/projects/sgs-hajj-reporting/3.png", "alt": "SGS Hajj season top 10 destinations chart (sanitized)", "altDe": "SGS Hadsch-Saison: Top-10-Zielorte (anonymisiert)" },
+      { "src": "/assets/images/projects/sgs-hajj-reporting/4.png", "alt": "SGS Hajj season daily flights overview chart for August", "altDe": "SGS Hadsch-Saison: Übersicht der täglichen Flüge im August" }
+    ],
+    "links": [],
+    "githubUrl": "",
+    "liveDashboardUrl": "",
+    "en": {
+      "title": "SGS — Hajj Season Reporting Automation",
+      "resultHeadline": "Cut executive reporting cycles from 10 days to 1 day",
+      "role": "I led the data modeling, KPI design, and automated reporting pipeline as Data Analyst & BI Consultant.",
+      "timeframe": "Mar 2022 – May 2023",
+      "problem": "During peak Hajj season, ground-operations and hiring reports took 10+ days per cycle to assemble across three daily shifts. Leadership lacked timely visibility into workload spikes and delay drivers.",
+      "dataChallenge": "Fragmented shift logs, passenger load exports, and seasonal hiring sheets required heavy manual cleaning and reconciliation before every executive review.",
+      "approach": [
+        "Built a centralized Excel data model with Power Query transformations to standardize multi-shift operational inputs.",
+        "Designed modular KPI dashboards comparing flight volume, shift load, and delay patterns across peak dates.",
+        "Automated dynamic linking from Excel to executive PowerPoint decks so recurring leadership packs updated in one pass."
+      ],
+      "results": "Compressed reporting turnaround from <strong>10 days</strong> to <strong>1 day</strong>, enabled shift reallocation without new hiring costs, and contributed to cutting flight delay costs by <strong>20%+</strong> per shift.",
+      "whatNext": ""
+    },
+    "de": {
+      "title": "SGS — Automatisierung des Hadsch-Saison-Reportings",
+      "resultHeadline": "Executive-Reporting von 10 Tagen auf 1 Tag verkürzt",
+      "role": "Ich verantwortete Datenmodellierung, KPI-Design und Reporting-Automatisierung als Data Analyst & BI Consultant.",
+      "timeframe": "Mär. 2022 – Mai 2023",
+      "problem": "Während der Hadsch-Saison dauerte die Erstellung der Betriebs- und Personalberichte über drei tägliche Schichten hinweg mehr als 10 Tage pro Zyklus. Die Führungsebene erhielt Engpassdaten zu spät.",
+      "dataChallenge": "Verteilte Schichtprotokolle, Passagierdaten und saisonale Einstellungslisten erforderten vor jedem Management-Termin aufwendige manuelle Bereinigung.",
+      "approach": [
+        "Aufbau eines zentralen Excel-Datenmodells mit Power Query zur Standardisierung der Schichtdaten.",
+        "Entwicklung modularer KPI-Dashboards zum Vergleich von Flugaufkommen, Schichtauslastung und Verspätungsmustern.",
+        "Automatisierte Verknüpfung zwischen Excel und PowerPoint-Präsentationen für schnelle Management-Updates."
+      ],
+      "results": "Verkürzung der Berichtszeit von <strong>10 Tagen</strong> auf <strong>1 Tag</strong>, gezielte Schichtumverteilung ohne neue Personalkosten sowie über <strong>20 %</strong> geringere Verspätungskosten pro Schicht.",
+      "whatNext": ""
+    }
+  },
+  {
+    "slug": "apex-commerce",
+    "featured": true,
+    "featuredOrder": 2,
+    "ready": true,
+    "domain": "Finance",
+    "domainDe": "Finanzen",
+    "tools": ["Power BI", "Python", "DAX", "Star Schema"],
+    "filterTools": ["power bi", "python"],
+    "legacySkills": ["power bi", "python", "dax", "dashboard design", "data modeling", "etl processes"],
+    "isClientProject": false,
+    "portfolioNote": {
+      "en": "Portfolio project on synthetic B2B SaaS billing data.",
+      "de": "Portfolio-Projekt auf Basis synthetischer B2B-SaaS-Abrechnungsdaten."
+    },
+    "images": [
+      {
+        "src": "/assets/images/projects/apex-commerce/1.png",
+        "alt": "Apex Commerce Power BI Executive Summary: €19.60M Total ARR, 98.66% NRR, 265 active customers, MRR & ARR trend, revenue drivers, and churn breakdown by segment",
+        "altDe": "Apex Commerce Power-BI-Executive-Summary: 19,60 Mio. € Gesamt-ARR, 98,66 % NRR, 265 aktive Kunden, MRR-/ARR-Verlauf, Umsatztreiber und Churn-Aufteilung nach Segment"
+      },
+      {
+        "src": "/assets/images/projects/apex-commerce/2.png",
+        "alt": "Apex Commerce Power BI SaaS Metrics: ARR waterfall bridge (+21.76M New, +3.31M Expansion, -1.15M Contraction, -4.33M Churn), monthly ARR components, Net New ARR, and GRR/NRR trends",
+        "altDe": "Apex Commerce Power-BI-SaaS-Kennzahlen: ARR-Wasserfallbrücke (+21,76 Mio. Neu, +3,31 Mio. Expansion, -1,15 Mio. Contraction, -4,33 Mio. Churn), monatliche ARR-Komponenten, Net New ARR und GRR-/NRR-Trends"
+      },
+      {
+        "src": "/assets/images/projects/apex-commerce/3.png",
+        "alt": "Apex Commerce Power BI Customers dashboard: 300 total vs. 265 active customers over time, segment and regional breakdown, top 10 customers by NRR, and active customers by industry",
+        "altDe": "Apex Commerce Power-BI-Kunden-Dashboard: 300 Gesamt- vs. 265 aktive Kunden im Zeitverlauf, Segment- und Regionsverteilung, Top-10-Kunden nach NRR sowie aktive Kunden nach Branche"
+      },
+      {
+        "src": "/assets/images/projects/apex-commerce/4.png",
+        "alt": "Apex Commerce Power BI Professional Services dashboard: 487K hours, €151.83/hr revenue, €73.90M recognized services revenue, 1.2K project status mix, and regional realization",
+        "altDe": "Apex Commerce Power-BI-Dashboard für Professional Services: 487 Tsd. Stunden, 151,83 €/Std. Ertrag, 73,90 Mio. € realisierter Dienstleistungsumsatz, Statusverteilung von 1,2 Tsd. Projekten und regionale Auswertung"
+      }
+    ],
+    "links": [],
+    "githubUrl": "",
+    "liveDashboardUrl": "",
+    "en": {
+      "title": "Apex Commerce — B2B SaaS Financial & Subscription Analytics",
+      "resultHeadline": "Reconciled €19.60M ARR, 98.7% NRR, and €151.83/hr PS realization with 0.00% variance",
+      "role": "I designed and built the Python ETL pipeline, Kimball dual-fact star schema, and Power BI PBIP semantic model.",
+      "timeframe": "",
+      "problem": "B2B SaaS finance and executive teams lacked a single reconciled view of recurring subscription growth (ARR, NRR/GRR) and Professional Services unit economics. Duplicate customer accounts, inconsistent date formats, and event-log anomalies prevented trustworthy monthly reporting.",
+      "dataChallenge": "Raw ERP billing and project logs contained 30 duplicate customer ID pairs, 173 inverted mixed-format dates, 5 orphan subscription events, and 4 zero-MRR contracts marked Active, plus a trailing Nov–Dec 2025 extraction lag that had to be surfaced transparently rather than hidden.",
+      "approach": [
+        "Built a deterministic Python ETL pipeline to deduplicate 300 customer accounts, normalize mixed date formats, resolve orphan events, and output clean Parquet and CSV layers.",
+        "Modeled a Kimball dual-fact star schema separating event-level MRR movements (1,263 rows) from monthly subscription snapshots (9,985 rows) alongside 1,200 Professional Services projects to avoid double-counting semi-additive balances.",
+        "Implemented a Git-friendly Power BI PBIP semantic model with semi-additive DAX measures (using USERELATIONSHIP on End_Date for active cohorts) and automated tie-out checks across all 498 contracts."
+      ],
+      "results": "Reconciled <strong>€19.60M</strong> Total ARR across <strong>265</strong> active paying customers (<strong>407</strong> active subscriptions) with <strong>0.00%</strong> variance across all <strong>9,985</strong> monthly snapshot rows. Identified <strong>98.7%</strong> NRR/GRR, <strong>€3.31M</strong> Expansion ARR led by SMB (<strong>€1.68M</strong>), <strong>€4.33M</strong> Churn ARR concentrated in Mid-market (<strong>€1.91M</strong>, <strong>44%</strong> of churn), and <strong>€151.83/hr</strong> Professional Services realization across <strong>486,714</strong> hours (Europe leading at <strong>€25.49M</strong> vs. LATAM at <strong>€7.39M</strong>).",
+      "whatNext": "Integrate live billing ERP sync and replace trailing manual exports to eliminate the Nov–Dec extraction lag."
+    },
+    "de": {
+      "title": "Apex Commerce — B2B-SaaS-Finanz- & Subscription-Analytics",
+      "resultHeadline": "19,60 Mio. € ARR, 98,7 % NRR und 151,83 €/Std. PS-Ertrag mit 0,00 % Abweichung abgeglichen",
+      "role": "Ich entwarf und entwickelte die Python-ETL-Pipeline, das Kimball Dual-Fact Star Schema und das Power-BI-PBIP-Semantikmodell.",
+      "timeframe": "",
+      "problem": "Finanz- und Führungsteams im B2B-SaaS-Bereich fehlte eine einheitliche, abgestimmte Sicht auf wiederkehrendes Umsatzwachstum (ARR, NRR/GRR) und die Wirtschaftlichkeit der Professional Services. Doppelte Kundenkonten, uneinheitliche Datumsformate und Anomalien in den Ereignisprotokollen verhinderten verlässliche Monatsberichte.",
+      "dataChallenge": "Die ERP-Abrechnungs- und Projektdaten enthielten 30 doppelte Kunden-ID-Paare, 173 invertierte Datumsangaben in Mischformaten, 5 verwaiste Abo-Ereignisse und 4 als aktiv markierte Verträge mit 0 € MRR sowie eine Erfassungsverzögerung für Nov.–Dez. 2025, die transparent ausgewiesen werden musste.",
+      "approach": [
+        "Entwicklung einer deterministischen Python-ETL-Pipeline zur Deduplizierung von 300 Kundenkonten, Vereinheitlichung gemischter Datumsformate, Bereinigung verwaister Ereignisse und Ausgabe sauberer Parquet- und CSV-Schichten.",
+        "Modellierung eines Kimball Dual-Fact Star Schemas, das MRR-Bewegungen auf Ereignisebene (1.263 Zeilen) sauber von monatlichen Abo-Snapshots (9.985 Zeilen) und 1.200 Professional-Services-Projekten trennt, um Doppelzählungen semi-additiver Bestände zu vermeiden.",
+        "Aufbau eines Git-fähigen Power-BI-PBIP-Semantikmodells mit semi-additiven DAX-Kennzahlen (über USERELATIONSHIP auf End_Date für aktive Kohorten) und automatisierten Abstimmungsprüfungen über alle 498 Verträge."
+      ],
+      "results": "Abgleich von <strong>19,60 Mio. €</strong> Gesamt-ARR über <strong>265</strong> aktive zahlende Kunden (<strong>407</strong> aktive Abonnements) mit <strong>0,00 %</strong> Abweichung über alle <strong>9.985</strong> monatlichen Snapshot-Zeilen. Nachgewiesen wurden <strong>98,7 %</strong> NRR/GRR, <strong>3,31 Mio. €</strong> Expansion-ARR mit Schwerpunkt im SMB-Segment (<strong>1,68 Mio. €</strong>), <strong>4,33 Mio. €</strong> Churn-ARR konzentriert im Mid-Market (<strong>1,91 Mio. €</strong>, <strong>44 %</strong> des gesamten Churns) sowie <strong>151,83 €/Std.</strong> Professional-Services-Ertrag über <strong>486.714</strong> Stunden (Europa führend mit <strong>25,49 Mio. €</strong> gegenüber LATAM mit <strong>7,39 Mio. €</strong>).",
+      "whatNext": "Direkte ERP-Abrechnungsanbindung zur Ablösung manueller Exporte und Beseitigung der Erfassungsverzögerung zum Jahresende."
+    }
+  },
+  {
+    "slug": "sql-data-warehouse",
+    "featured": true,
+    "featuredOrder": 3,
+    "ready": true,
+    "domain": "Data Engineering",
+    "domainDe": "Data Engineering",
+    "tools": ["SQL Server", "ETL", "Star Schema"],
+    "filterTools": ["sql"],
+    "legacySkills": ["sql", "data modeling", "etl processes", "data pipeline"],
+    "isClientProject": false,
+    "images": [
+      { "src": "/assets/images/projects/sql-data-warehouse/high-level-architecture.png", "alt": "SQL Data Warehouse Medallion architecture diagram showing Bronze, Silver, and Gold layers", "altDe": "SQL Data Warehouse: Medallion-Architektur mit Bronze-, Silver- und Gold-Ebenen" },
+      { "src": "/assets/images/projects/sql-data-warehouse/analytics-roadmap.png", "alt": "Analytics roadmap covering exploratory and advanced analytics stages", "altDe": "Analytics-Roadmap von explorativer bis fortgeschrittener Datenanalyse" },
+      { "src": "/assets/images/projects/sql-data-warehouse/data-model.png", "alt": "Star schema dimensional data model diagram", "altDe": "Dimensionales Datenmodell im Star Schema" },
+      { "src": "/assets/images/projects/sql-data-warehouse/data-flow.png", "alt": "End-to-end ETL data flow diagram", "altDe": "End-to-End-ETL-Datenflussdiagramm" },
+      { "src": "/assets/images/projects/sql-data-warehouse/data-integration.png", "alt": "CRM and ERP source data integration diagram", "altDe": "Integrationsmodell der CRM- und ERP-Datenquellen" }
+    ],
+    "links": [
+      { "label": "GitHub", "url": "https://github.com/MahmoudElMahdi/sql-data-warehouse-project" }
+    ],
+    "en": {
+      "title": "SQL Data Warehouse (Medallion Architecture)",
+      "resultHeadline": "Unified CRM and ERP sources into an analytics-ready star schema",
+      "role": "I architected the Bronze/Silver/Gold layers, ETL stored procedures, and Gold analytical views.",
+      "timeframe": "",
+      "problem": "Disconnected CRM and ERP CSV exports blocked consistent KPI reporting and forced analysts to repeat ad-hoc data cleaning. Business teams needed a single, documented analytical foundation.",
+      "dataChallenge": "Source files contained inconsistent keys, missing values, and unstandardized formats across customer, product, and sales tables.",
+      "approach": [
+        "Structured a SQL Server Medallion architecture separating raw ingestion (Bronze), standardized tables (Silver), and business-ready star-schema views (Gold).",
+        "Implemented repeatable batch ETL stored procedures with data cleansing, normalization, and derived fields.",
+        "Documented data lineage, integration diagrams, and an exploratory-to-advanced SQL analytics roadmap."
+      ],
+      "results": "Delivered a clean, modular SQL Server warehouse ready for BI tools, ad-hoc SQL queries, and downstream analytics with full architecture documentation.",
+      "whatNext": ""
+    },
+    "de": {
+      "title": "SQL Data Warehouse (Medallion-Architektur)",
+      "resultHeadline": "CRM- und ERP-Quellen in ein analysefertiges Star Schema zusammengeführt",
+      "role": "Ich entwarf die Bronze-, Silver- und Gold-Ebenen, ETL-Stored-Procedures sowie die Gold-Analyse-Views.",
+      "timeframe": "",
+      "problem": "Getrennte CRM- und ERP-CSV-Exporte verhinderten konsistentes KPI-Reporting und erzwangen wiederholte manuelle Datenbereinigung. Benötigt wurde eine einheitliche, dokumentierte Analysebasis.",
+      "dataChallenge": "Die Quelldaten enthielten uneinheitliche Schlüssel, fehlende Werte und abweichende Formate über Kunden-, Produkt- und Umsatztabellen hinweg.",
+      "approach": [
+        "Aufbau einer SQL-Server-Medallion-Architektur mit Rohdaten (Bronze), bereinigten Tabellen (Silver) und Star-Schema-Views (Gold).",
+        "Umsetzung wiederholbarer Batch-ETL-Prozeduren inklusive Bereinigung, Standardisierung und abgeleiteter Kennzahlen.",
+        "Dokumentation von Datenfluss, Integrationsmodell und einer SQL-Analytics-Roadmap."
+      ],
+      "results": "Sauberes, modulares SQL-Server-Data-Warehouse als Grundlage für BI-Dashboards, Ad-hoc-SQL-Abfragen und weiterführende Analysen.",
+      "whatNext": ""
+    }
+  },
+  {
+    "slug": "sar-excel-automation",
+    "featured": true,
+    "featuredOrder": 4,
+    "ready": true,
+    "domain": "Automation",
+    "domainDe": "Automatisierung",
+    "tools": ["Excel/VBA", "VBA Forms", "Gantt Charts"],
+    "filterTools": ["excel"],
+    "legacySkills": ["excel", "process automation", "report automation", "workflow optimization"],
+    "isClientProject": true,
+    "images": [
+      { "src": "/assets/images/projects/sar-excel-automation/sar-gantt-chart.png", "alt": "SAR automated Gantt chart timeline with progress bars and status indicators", "altDe": "SAR: Automatisierter Gantt-Zeitplan mit Fortschrittsbalken und Statusanzeigen" },
+      { "src": "/assets/images/projects/sar-excel-automation/sar-entry-form-censored.png", "alt": "SAR custom VBA data-entry form with validated dropdowns (sanitized)", "altDe": "SAR: Benutzerdefiniertes VBA-Eingabeformular mit validierten Auswahllisten (anonymisiert)" },
+      { "src": "/assets/images/projects/sar-excel-automation/sar-alert-censored.png", "alt": "SAR automated overdue project reminder dialog (sanitized)", "altDe": "SAR: Automatische Überfälligkeitserinnerung für Projekte (anonymisiert)" }
+    ],
+    "links": [],
+    "githubUrl": "",
+    "liveDashboardUrl": "",
+    "en": {
+      "title": "SAR — Excel Automation Suite",
+      "resultHeadline": "4 linked VBA systems saving an estimated 3+ hours/day in reporting",
+      "role": "I designed and engineered all four Excel/VBA operational systems as Excel Automation Consultant.",
+      "timeframe": "Feb 2025 – Jun 2025",
+      "problem": "Engineering and operations teams tracked ECRs, root-cause analyses, assets, and attendance in fragmented manual spreadsheets, leading to entry errors and missed deadlines.",
+      "dataChallenge": "Four engineering teams needed a zero-install, auditable workflow inside Microsoft Excel that enforced strict field validation without slowing daily updates.",
+      "approach": [
+        "Built custom VBA user forms with validated dropdowns to eliminate manual data-entry errors.",
+        "Created an ECR tracker with an automated Gantt chart, color-coded overdue alerts, and a one-click PDF daily dashboard.",
+        "Consolidated RCA tracking, asset task management, and attendance into structured, auditable records across all 4 teams."
+      ],
+      "results": "Replaced manual tracking across <strong>4</strong> engineering teams, cut daily management reporting time by an estimated <strong>3+ hours/day</strong>, and eliminated missed project deadlines.",
+      "whatNext": ""
+    },
+    "de": {
+      "title": "SAR — Excel-Automatisierungssuite",
+      "resultHeadline": "4 verknüpfte VBA-Systeme sparen geschätzt über 3 Stunden pro Tag im Reporting",
+      "role": "Ich konzipierte und entwickelte alle vier Excel/VBA-Betriebssysteme als Excel Automation Consultant.",
+      "timeframe": "Feb. 2025 – Jun. 2025",
+      "problem": "Engineering- und Betriebsteams verwalteten ECRs, Ursachenanalysen, Anlagenaufgaben und Anwesenheiten in verstreuten manuellen Tabellen — mit Eingabefehlern und verpassten Fristen als Folge.",
+      "dataChallenge": "Vier Engineering-Teams benötigten einen nachvollziehbaren Workflow direkt in Microsoft Excel mit strenger Eingabevalidierung ohne zusätzliche Software.",
+      "approach": [
+        "Entwicklung benutzerdefinierter VBA-Eingabeformulare mit validierten Auswahllisten zur Vermeidung von Eingabefehlern.",
+        "Aufbau eines ECR-Trackers mit automatischem Gantt-Zeitplan, farbcodierten Überfälligkeitswarnungen und 1-Klick-PDF-Tagesdashboard.",
+        "Zusammenführung von RCA-Tracking, Aufgaben- und Anwesenheitsdaten für 4 Teams in strukturierte, prüfbare Protokolle."
+      ],
+      "results": "Vollständige Ablösung manueller Listen in <strong>4</strong> Teams, geschätzte Zeitersparnis von über <strong>3 Stunden</strong> täglich im Management-Reporting und keine verpassten Projektfristen mehr.",
+      "whatNext": ""
+    }
+  },
+  {
+    "slug": "sales-analytics-powerbi",
+    "featured": true,
+    "featuredOrder": 5,
+    "ready": true,
+    "domain": "Sales",
+    "domainDe": "Vertrieb",
+    "tools": ["Power BI", "DAX", "Star Schema"],
+    "filterTools": ["power bi"],
+    "legacySkills": ["power bi", "dashboard design", "data modeling", "etl processes", "reporting"],
+    "isClientProject": false,
+    "images": [
+      { "src": "/assets/images/projects/sales-analytics-powerbi/1.jpg", "alt": "Power BI Global Sales Analysis dashboard with interactive country tooltip and YoY growth", "altDe": "Power-BI-Dashboard zur globalen Vertriebsanalyse mit Länder-Tooltip und YoY-Wachstum" },
+      { "src": "/assets/images/projects/sales-analytics-powerbi/2.png", "alt": "Power BI Global Sales Analysis map and product color breakdown", "altDe": "Power-BI-Vertriebsanalyse: Weltkarte und Produktaufteilung nach Farbe" },
+      { "src": "/assets/images/projects/sales-analytics-powerbi/3.png", "alt": "Power BI Top Selling Products table and daily stacked bar chart", "altDe": "Power-BI-Ansicht der umsatzstärksten Produkte mit Tagesvergleich" }
+    ],
+    "links": [],
+    "githubUrl": "",
+    "liveDashboardUrl": "",
+    "en": {
+      "title": "Sales Analytics Dashboard (Power BI)",
+      "resultHeadline": "Unified multi-currency sales, target tracking, and product KPIs in Power BI",
+      "role": "I built the ETL pipeline, star-schema data model, DAX measures, and multi-page Power BI report.",
+      "timeframe": "",
+      "problem": "Sales leadership lacked a single interactive view of regional performance, YoY growth, and top-selling products across currencies and regions.",
+      "dataChallenge": "Multi-currency transactions and product hierarchies needed clean dimensional modeling so slicers and custom tooltips stayed fast and accurate.",
+      "approach": [
+        "Modeled sales, customer, geography, and product tables into a star schema via Power Query ETL.",
+        "Authored DAX measures for Total Sales, YoY Growth %, Target vs. Actual gauges, and Top-N product rankings.",
+        "Designed a 2-page interactive report with currency/region slicers and hover drill-through tooltips by country."
+      ],
+      "results": "Delivered instant self-service visibility across <strong>$25.4M</strong> in tracked sales, <strong>60K+</strong> units sold, and product-level profitability trends.",
+      "whatNext": ""
+    },
+    "de": {
+      "title": "Vertriebs-Analytics-Dashboard (Power BI)",
+      "resultHeadline": "Einheitliche Vertriebs-, Ziel- und Produkt-KPIs über mehrere Währungen in Power BI",
+      "role": "Ich entwickelte die ETL-Pipeline, das Star-Schema-Datenmodell, DAX-Measures und den mehrseitigen Power-BI-Bericht.",
+      "timeframe": "",
+      "problem": "Der Vertriebsleitung fehlte eine zentrale, interaktive Übersicht zu regionaler Umsatzentwicklung, Vorjahreswachstum und Top-Produkten über mehrere Währungen hinweg.",
+      "dataChallenge": "Mehrwährungstransaktionen und Produkthierarchien erforderten ein sauberes dimensionales Modell für schnelle Slicer und dynamische Tooltips.",
+      "approach": [
+        "Aufbau eines Star-Schema-Datenmodells aus Vertriebs-, Kunden-, Regions- und Produktdaten mit Power Query.",
+        "Erstellung von DAX-Measures für Gesamtumsatz, YoY-Wachstum, Soll-Ist-Vergleich und Top-N-Produkt-Rankings.",
+        "Gestaltung eines zweiseitigen interaktiven Berichts mit Währungs-/Regionsfiltern und Länder-Tooltips."
+      ],
+      "results": "Schnelle Self-Service-Transparenz über <strong>25,4 Mio. $</strong> Umsatzvolumen, über <strong>60.000</strong> verkaufte Einheiten und Produkt-Trends.",
+      "whatNext": ""
+    }
+  },
+  {
+    "slug": "omnichannel-marketing-dashboard",
+    "featured": false,
+    "ready": true,
+    "domain": "Marketing",
+    "domainDe": "Marketing",
+    "tools": ["Advanced Excel", "Multi-source ETL", "Data Consolidation", "Complex Data Modeling", "Dashboard/UI/UX Design"],
+    "filterTools": ["excel"],
+    "legacySkills": ["excel", "dashboard design", "data modeling", "reporting", "etl processes"],
+    "isClientProject": true,
+    "images": [
+      { "src": "/assets/images/projects/omnichannel-marketing/1.png", "alt": "Social Media and Blog KPI dashboard in Excel (sanitized)", "altDe": "Excel-Dashboard für Social-Media- und Blog-KPIs (anonymisiert)" },
+      { "src": "/assets/images/projects/omnichannel-marketing/2.png", "alt": "Target Markets and Campaigns impressions, CPC, and CTR breakdown (sanitized)", "altDe": "Auswertung von Zielmärkten und Kampagnen nach Impressionen, CPC und CTR (anonymisiert)" },
+      { "src": "/assets/images/projects/omnichannel-marketing/3.png", "alt": "Google Ads impressions, budget, cost, clicks, and lead results (sanitized)", "altDe": "Google-Ads-Übersicht zu Impressionen, Budget, Kosten, Klicks und Anfragen (anonymisiert)" },
+      { "src": "/assets/images/projects/omnichannel-marketing/4.png", "alt": "SEO general metrics dashboard tracking clicks, CTR, average position, and impressions (sanitized)", "altDe": "SEO-Dashboard für Klicks, CTR, durchschnittliche Position und Impressionen (anonymisiert)" }
+    ],
+    "links": [],
+    "githubUrl": "",
+    "liveDashboardUrl": "",
+    "en": {
+      "title": "Omnichannel Digital Marketing & Paid Ads Dashboard",
+      "resultHeadline": "Unified Google Ads, social media, and SEO ROI tracking in one Excel suite",
+      "role": "I consolidated multi-channel exports, modeled the KPIs, and designed the 4-tab Excel dashboard suite.",
+      "timeframe": "",
+      "problem": "A travel and tourism client tracked Google Ads, social media spend, and SEO metrics in separate exports, spending hours every month assembling performance reviews.",
+      "dataChallenge": "Each channel used different metrics, date granularities, and campaign naming conventions that needed to roll up into comparable monthly KPIs.",
+      "approach": [
+        "Consolidated Google Ads, Facebook/Instagram/Twitter, blog, and SEO exports into a structured multi-tab Excel model.",
+        "Built four dedicated views (Social & Blog, Target Markets & Campaigns, Google Ads, General SEO Metrics) with monthly date slicers.",
+        "Standardized spend, CPC, CTR, reach, and lead-inquiry visuals so the marketing team could spot top-performing campaigns immediately."
+      ],
+      "results": "Replaced manual multi-platform reporting with a single interactive reporting suite covering paid spend, impressions, clicks, CTR, and inquiries.",
+      "whatNext": ""
+    },
+    "de": {
+      "title": "Omnichannel Digital-Marketing- & Paid-Ads-Dashboard",
+      "resultHeadline": "Google Ads, Social Media und SEO gebündelt in einer Excel-Reporting-Suite",
+      "role": "Ich konsolidierte die Kanal-Exporte, modellierte die KPIs und gestaltete die 4-teilige Excel-Dashboard-Suite.",
+      "timeframe": "",
+      "problem": "Ein Kunde aus der Reise- und Tourismusbranche wertete Google Ads, Social-Media-Ausgaben und SEO-Kennzahlen in getrennten Exporten aus, was monatlich mehrere Stunden manueller Arbeit kostete.",
+      "dataChallenge": "Unterschiedliche Kennzahlen, Zeitintervalle und Kampagnennamen je Kanal mussten in vergleichbare Monats-KPIs überführt werden.",
+      "approach": [
+        "Konsolidierung von Google Ads, Social-Media-, Blog- und SEO-Exporten in ein strukturiertes Excel-Datenmodell.",
+        "Aufbau von vier fokussierten Ansichten (Social & Blog, Zielmärkte & Kampagnen, Google Ads, SEO-Kennzahlen) mit Monatsfiltern.",
+        "Vereinheitlichung von Ausgaben, CPC, CTR, Reichweite und Anfragen zur schnellen Kampagnenbewertung."
+      ],
+      "results": "Ablösung des manuellen Kanal-Reportings durch eine einheitliche, interaktive Suite für Budget, Impressionen, Klicks, CTR und Leads.",
+      "whatNext": ""
+    }
+  },
+  {
+    "slug": "dbt-analytics-project",
+    "featured": false,
+    "featuredOrder": 6,
+    "ready": false,
+    "domain": "Data Engineering",
+    "domainDe": "Data Engineering",
+    "tools": ["dbt", "SQL"],
+    "filterTools": ["sql"],
+    "legacySkills": ["sql", "data modeling", "etl processes", "data pipeline"],
+    "isClientProject": false,
+    "images": [],
+    "links": [],
+    "githubUrl": "",
+    "liveDashboardUrl": "",
+    "en": {
+      "title": "",
+      "resultHeadline": "",
+      "role": "",
+      "timeframe": "",
+      "problem": "",
+      "dataChallenge": "",
+      "approach": [],
+      "results": "",
+      "whatNext": ""
+    },
+    "de": {
+      "title": "",
+      "resultHeadline": "",
+      "role": "",
+      "timeframe": "",
+      "problem": "",
+      "dataChallenge": "",
+      "approach": [],
+      "results": "",
+      "whatNext": ""
+    }
+  },
+  {
+    "slug": "ab-testing-project",
+    "featured": false,
+    "featuredOrder": 6,
+    "ready": false,
+    "domain": "Operations",
+    "domainDe": "Operations",
+    "tools": ["Python", "SQL", "Statistics"],
+    "filterTools": ["python", "sql"],
+    "legacySkills": ["python", "sql", "statistics"],
+    "isClientProject": false,
+    "images": [],
+    "links": [],
+    "en": {
+      "title": "",
+      "resultHeadline": "",
+      "role": "",
+      "timeframe": "",
+      "problem": "",
+      "dataChallenge": "",
+      "approach": [],
+      "results": "",
+      "whatNext": ""
+    },
+    "de": {
+      "title": "",
+      "resultHeadline": "",
+      "role": "",
+      "timeframe": "",
+      "problem": "",
+      "dataChallenge": "",
+      "approach": [],
+      "results": "",
+      "whatNext": ""
+    }
+  },
+  {
+    "slug": "executive-hr-reporting",
+    "featured": false,
+    "ready": true,
+    "domain": "HR",
+    "domainDe": "HR",
+    "tools": ["Excel/VBA", "PowerPoint Automation", "OLE Linking"],
+    "filterTools": ["excel"],
+    "legacySkills": ["excel", "report automation", "process automation", "data modeling"],
+    "isClientProject": true,
+    "images": [
+      { "src": "/assets/images/projects/executive-hr-reporting/1.png", "alt": "Human Capital Breakdown slide across four divisions (sanitized)" },
+      { "src": "/assets/images/projects/executive-hr-reporting/2.png", "alt": "Human Capital Overview executive slide (sanitized)" }
+    ],
+    "links": [],
+    "githubUrl": "",
+    "liveDashboardUrl": "",
+    "en": {
+      "title": "Automated Executive HR Reporting System (Excel → PowerPoint)",
+      "resultHeadline": "Automated monthly HR executive slide decks across 15+ business divisions",
+      "problem": "Monthly executive HR reviews took days of manual copy-pasting across 15+ business divisions.",
+      "approach": [
+        "Built backend Excel calculation engines linked via OLE/VBA to auto-update PowerPoint decks directly."
+      ],
+      "results": "Automated multi-division monthly executive slideshow generation across <strong>15+</strong> business divisions."
+    },
+    "de": {
+      "title": "Automatisiertes Executive-HR-Reporting (Excel → PowerPoint)",
+      "resultHeadline": "Automatisierte monatliche HR-Präsentationen für über 15 Geschäftsbereiche"
+    }
+  },
+  {
+    "slug": "enterprise-hr-analytics",
+    "featured": false,
+    "ready": true,
+    "domain": "HR",
+    "domainDe": "HR",
+    "tools": ["Excel/VBA", "Pivot Tables", "Forecasting"],
+    "filterTools": ["excel"],
+    "legacySkills": ["excel", "dashboard design", "data modeling", "reporting"],
+    "isClientProject": true,
+    "images": [
+      { "src": "/assets/images/projects/enterprise-hr-analytics/1.png", "alt": "Enterprise HR Analytics and Workforce Planning Excel dashboard (sanitized)" }
+    ],
+    "links": [],
+    "githubUrl": "",
+    "liveDashboardUrl": "",
+    "en": {
+      "title": "Enterprise HR Analytics & Workforce Planning Dashboard",
+      "resultHeadline": "Workforce demographics and retirement forecasting through 2045",
+      "problem": "HR leaders struggled to visualize workforce age dominance and project localized retirement patterns.",
+      "approach": [
+        "Built structured Excel data tables, dynamic slicers, demographic charts, and retirement projection models."
+      ],
+      "results": "Enabled workforce demographic analysis and retirement forecasting through <strong>2045</strong>."
+    },
+    "de": {
+      "title": "Enterprise HR Analytics & Personalplanungs-Dashboard",
+      "resultHeadline": "Demografie-Analyse und Renteneintrittsprognose bis 2045"
+    }
+  },
+  {
+    "slug": "sales-profitability-tracker",
+    "featured": false,
+    "ready": true,
+    "domain": "Sales",
+    "domainDe": "Vertrieb",
+    "tools": ["Excel/VBA", "Map Charts", "Pivot Tables"],
+    "filterTools": ["excel"],
+    "legacySkills": ["excel", "dashboard design", "reporting"],
+    "isClientProject": false,
+    "images": [
+      { "src": "/assets/images/projects/sales-profitability-tracker/1.png", "alt": "Dark-themed Excel Sales Performance Dashboard showing $981K sales and 44% profit margin" }
+    ],
+    "links": [],
+    "githubUrl": "",
+    "liveDashboardUrl": "",
+    "en": {
+      "title": "Comprehensive Sales & Profitability Tracker",
+      "resultHeadline": "Interactive Excel tracking of $981K sales pipeline and 44% margin",
+      "problem": "Regional sales managers struggled to spot underperforming product lines across the US.",
+      "approach": ["Built an interactive Excel dashboard using dynamic Map charts, pivot tables, and category/salesperson slicers."],
+      "results": "Real-time visual tracking of a <strong>$981K</strong> sales pipeline and <strong>44%</strong> profit margin."
+    },
+    "de": {
+      "title": "Vertriebs- & Profitabilitäts-Tracker (Excel)",
+      "resultHeadline": "Interaktives Excel-Tracking für 981 Tsd. $ Umsatz und 44 % Marge"
+    }
+  },
+  {
+    "slug": "personal-finance-tracker",
+    "featured": false,
+    "ready": true,
+    "domain": "Finance",
+    "domainDe": "Finanzen",
+    "tools": ["Excel/VBA", "Data Validation"],
+    "filterTools": ["excel"],
+    "legacySkills": ["excel", "dashboard design"],
+    "isClientProject": true,
+    "images": [
+      { "src": "/assets/images/projects/personal-finance-tracker/1.png", "alt": "Bilingual Personal Budget Tracker Excel dashboard" }
+    ],
+    "links": [],
+    "githubUrl": "",
+    "liveDashboardUrl": "",
+    "en": {
+      "title": "Interactive Personal Finance & Budget Tracker (Bilingual)",
+      "resultHeadline": "Multi-wallet budget dashboard with automated threshold alerts",
+      "problem": "Client needed an easy, bilingual Excel tool to manage family spending across multiple wallets and currencies.",
+      "approach": ["Designed a dynamic Excel dashboard with localized data validation, custom expense graphs, and conditional alerts."],
+      "results": "Delivered automated multi-wallet budget tracking and threshold alerts."
+    },
+    "de": {
+      "title": "Interaktiver Finanz- & Budget-Tracker (Zweisprachig)",
+      "resultHeadline": "Multi-Konten-Budget-Dashboard mit automatischen Warnhinweisen"
+    }
+  },
+  {
+    "slug": "big-mart-sales",
+    "featured": false,
+    "ready": true,
+    "domain": "Sales",
+    "domainDe": "Vertrieb",
+    "tools": ["Power BI", "DAX", "Power Query"],
+    "filterTools": ["power bi"],
+    "legacySkills": ["power bi", "etl processes", "data modeling", "dashboard design"],
+    "isClientProject": false,
+    "images": [
+      { "src": "/assets/images/projects/big-mart-sales/1.jpeg", "alt": "Big Mart Sales Power BI dashboard overview" },
+      { "src": "/assets/images/projects/big-mart-sales/2.jpeg", "alt": "Big Mart Sales outlet comparison view" }
+    ],
+    "links": [
+      { "label": "Report", "url": "https://mavenshowcase.com/project/23470" },
+      { "label": "GitHub", "url": "https://github.com/MahmoudElMahdi/CognoRise-InfoTech-Internship-Projects/tree/main/Project%203%20-%20BIGMART%20SALES%20DATA" }
+    ],
+    "en": {
+      "title": "Big Mart Sales Dashboard",
+      "resultHeadline": "Store-level sales comparison and revenue driver analysis in Power BI",
+      "problem": "Inability to pinpoint sales trends and revenue drivers across disparate retail outlets.",
+      "approach": ["Performed Power Query data cleansing, DAX calculations, and an interactive outlet comparison matrix in Power BI."],
+      "results": "Enabled store-level sales performance comparison across retail outlets."
+    },
+    "de": {
+      "title": "Big Mart Sales Dashboard",
+      "resultHeadline": "Filialvergleich und Umsatztreiber-Analyse in Power BI"
+    }
+  },
+  {
+    "slug": "retail-database-management",
+    "featured": false,
+    "ready": true,
+    "domain": "Data Engineering",
+    "domainDe": "Data Engineering",
+    "tools": ["SQL Server", "ERD", "3NF Modeling"],
+    "filterTools": ["sql"],
+    "legacySkills": ["sql", "data modeling"],
+    "isClientProject": false,
+    "images": [
+      { "src": "/assets/images/projects/retail-database-management/1.png", "alt": "Entity-relationship diagram for retail chain HR and store operations" }
+    ],
+    "links": [
+      { "label": "Report", "url": "https://drive.google.com/file/d/1US4g05ezFYxUl_E78qC-cIEd4PPSp1rn/view?usp=sharing" },
+      { "label": "GitHub", "url": "https://github.com/MahmoudElMahdi/HR-Database-by-SQL" }
+    ],
+    "en": {
+      "title": "Database Management for Retail Chain",
+      "resultHeadline": "3NF relational schema for retail employee lifecycle and store operations",
+      "problem": "Legacy flat-file attendance and retail records caused data anomalies and slow queries.",
+      "approach": ["Designed a structured ERD, normalized the database to 3NF, and wrote transactional SQL Server queries."],
+      "results": "Delivered a normalized <strong>3NF</strong> relational schema covering employee lifecycle and store operations."
+    },
+    "de": {
+      "title": "Datenbankmodellierung für eine Einzelhandelskette",
+      "resultHeadline": "Relationales 3NF-Schema für Personal- und Filialprozesse"
+    }
+  },
+  {
+    "slug": "sql-user-journey",
+    "featured": false,
+    "ready": true,
+    "domain": "Sales",
+    "domainDe": "Vertrieb",
+    "tools": ["MySQL", "Window Functions", "CTEs"],
+    "filterTools": ["sql"],
+    "legacySkills": ["sql", "mysql"],
+    "isClientProject": false,
+    "images": [
+      { "src": "/assets/images/projects/sql-user-journey/user-journey.png", "alt": "SQL User Journey conversion funnel analysis diagram" }
+    ],
+    "links": [
+      { "label": "GitHub", "url": "https://github.com/MahmoudElMahdi/SQL-User-Journey-Analysis" }
+    ],
+    "en": {
+      "title": "SQL User Journey Analysis",
+      "resultHeadline": "Web conversion funnel reconstruction using MySQL CTEs and window functions",
+      "problem": "Marketing teams could not trace the sequential pages a user visited prior to purchasing.",
+      "approach": ["Concatenated web log sequences in MySQL using GROUP_CONCAT, window functions, and multi-stage CTEs."],
+      "results": "Reconstructed clear customer conversion paths across web touchpoints."
+    },
+    "de": {
+      "title": "SQL User-Journey-Analyse",
+      "resultHeadline": "Conversion-Funnel-Analyse mit MySQL-CTEs und Window Functions"
+    }
+  },
+  {
+    "slug": "advanced-sql-practice",
+    "featured": false,
+    "ready": true,
+    "domain": "Data Engineering",
+    "domainDe": "Data Engineering",
+    "tools": ["SQL", "Window Functions", "CTEs"],
+    "filterTools": ["sql"],
+    "legacySkills": ["sql", "postgresql", "mysql"],
+    "isClientProject": false,
+    "images": [
+      { "src": "/assets/images/projects/advanced-sql-practice/cover.png", "alt": "Advanced SQL Mastery analytical queries cover" }
+    ],
+    "links": [
+      { "label": "GitHub", "url": "https://github.com/MahmoudElMahdi/Advanced-SQL-practice" }
+    ],
+    "en": {
+      "title": "Advanced SQL Mastery",
+      "resultHeadline": "Analytical SQL query patterns using window functions and recursive CTEs",
+      "problem": "Standard SQL queries did not scale cleanly for multi-step user-retention and ranking questions.",
+      "approach": ["Authored analytical query patterns using window functions, recursive CTEs, and correlated subqueries."],
+      "results": "Built a reusable collection of analytical SQL patterns for retention and ranking."
+    },
+    "de": {
+      "title": "Advanced SQL Mastery",
+      "resultHeadline": "Analytische SQL-Abfragemuster mit Window Functions und rekursiven CTEs"
+    }
+  },
+  {
+    "slug": "covid-19-sql",
+    "featured": false,
+    "ready": true,
+    "domain": "Operations",
+    "domainDe": "Datenanalyse",
+    "tools": ["SQL Server", "Views"],
+    "filterTools": ["sql"],
+    "legacySkills": ["sql"],
+    "isClientProject": false,
+    "images": [
+      { "src": "/assets/images/projects/covid-19-sql/cover.png", "alt": "COVID-19 global SQL exploration cover" }
+    ],
+    "links": [
+      { "label": "GitHub", "url": "https://github.com/MahmoudElMahdi/Covid-19-SQL-Project" }
+    ],
+    "en": {
+      "title": "COVID-19 Global Impact Data Exploration",
+      "resultHeadline": "Country-level vaccination and mortality SQL views built for BI import",
+      "problem": "Large, fragmented datasets made it hard to compute country-specific vaccination-to-mortality ratios.",
+      "approach": ["Wrote SQL Server aggregations, window functions, and views structured for BI import."],
+      "results": "Produced reusable SQL views for global vaccination and mortality indicators."
+    },
+    "de": {
+      "title": "COVID-19 Globale SQL-Datenexploration",
+      "resultHeadline": "SQL-Views zu Impf- und Mortalitätsraten für den BI-Import"
+    }
+  },
+  {
+    "slug": "us-rental-market",
+    "featured": false,
+    "ready": true,
+    "domain": "Finance",
+    "domainDe": "Immobilien & Finanzen",
+    "tools": ["Python", "Pandas", "Seaborn"],
+    "filterTools": ["python"],
+    "legacySkills": ["python", "pandas", "seaborn"],
+    "isClientProject": false,
+    "images": [
+      { "src": "/assets/images/projects/us-rental-market/cover.png", "alt": "US Rental Market exploratory data analysis cover" }
+    ],
+    "links": [
+      { "label": "GitHub", "url": "https://github.com/MahmoudElMahdi/Apartment-for-Rent" }
+    ],
+    "en": {
+      "title": "US Rental Market Intelligence",
+      "resultHeadline": "Exploratory pricing distribution and rental feature analysis in Python",
+      "problem": "Real estate investors lacked a structured framework to compare rental pricing against property features.",
+      "approach": ["Ran exploratory data analysis in Jupyter Notebook with Pandas and Seaborn to map pricing distributions and clusters."],
+      "results": "Identified geographic pricing patterns and property-feature correlations."
+    },
+    "de": {
+      "title": "US-Mietmarkt-Analyse",
+      "resultHeadline": "Explorative Preis- und Ausstattungsanalyse in Python"
+    }
+  },
+  {
+    "slug": "charity-donors-ml",
+    "featured": true,
+    "featuredOrder": 6,
+    "ready": true,
+    "domain": "Machine Learning",
+    "domainDe": "Machine Learning",
+    "tools": ["Python", "Scikit-learn", "Pandas", "NumPy", "Matplotlib"],
+    "filterTools": ["python"],
+    "legacySkills": ["python", "scikit-learn", "pandas", "numpy", "matplotlib"],
+    "isClientProject": false,
+    "images": [
+      {
+        "src": "/assets/images/projects/charity-donors-ml/1.png",
+        "alt": "CharityML supervised classifier comparison chart in Python and Scikit-learn",
+        "altDe": "CharityML: Vergleichsdiagramm überwachter Klassifikationsmodelle in Python und Scikit-learn"
+      },
+      {
+        "src": "/assets/images/projects/charity-donors-ml/2.png",
+        "alt": "CharityML feature importance chart highlighting top predictive donor attributes",
+        "altDe": "CharityML: Feature-Importance-Diagramm der wichtigsten prädiktiven Spendermerkmale"
+      }
+    ],
+    "links": [
+      { "label": "GitHub", "url": "https://github.com/MahmoudElMahdi/Finding-Donors-for-CharityML/tree/main" }
+    ],
+    "en": {
+      "title": "Finding Donors for Charity (CharityML)",
+      "resultHeadline": "Supervised classifier comparison and tuning to target likely donors",
+      "role": "I built the Python feature-engineering workflow, compared Scikit-learn classifiers, tuned hyperparameters, and evaluated feature importance.",
+      "problem": "High direct-mail marketing costs resulted from indiscriminate donor outreach campaigns.",
+      "approach": [
+        "Prepared donor features and exploratory plots using Python, Pandas, NumPy, and Matplotlib.",
+        "Ran comparative testing across supervised Scikit-learn classification models to identify the strongest candidate.",
+        "Tuned hyperparameters and analyzed feature importance to isolate the top predictive donor attributes."
+      ],
+      "results": "Identified top predictive attributes and delivered an optimized classifier model for targeted fundraising outreach."
+    },
+    "de": {
+      "title": "Spenderprognose (CharityML)",
+      "resultHeadline": "Vergleich und Optimierung von Klassifikationsmodellen mit Scikit-learn",
+      "role": "Ich entwickelte den Feature-Engineering-Workflow in Python, verglich Scikit-learn-Klassifikatoren, optimierte Hyperparameter und wertete die Feature Importance aus.",
+      "problem": "Hohe Direktmarketing-Kosten entstanden durch ungerichtete Spenderkampagnen ohne datenbasierte Zielgruppenauswahl.",
+      "approach": [
+        "Aufbereitung der Merkmale, Feature Engineering und explorative Visualisierung mit Python, Pandas, NumPy und Matplotlib.",
+        "Vergleichende Evaluation überwachter Klassifikationsmodelle in Scikit-learn zur Auswahl des leistungsfähigsten Modells.",
+        "Hyperparameter-Tuning und Feature-Importance-Analyse zur Bestimmung der aussagekräftigsten Spendermerkmale."
+      ],
+      "results": "Identifikation der wichtigsten prädiktiven Merkmale und Bereitstellung eines optimierten Klassifikationsmodells für gezieltes Fundraising."
+    }
+  },
+  {
+    "slug": "bike-share-python",
+    "featured": false,
+    "ready": true,
+    "domain": "Operations",
+    "domainDe": "Operations",
+    "tools": ["Python", "Pandas", "OOP"],
+    "filterTools": ["python"],
+    "legacySkills": ["python", "pandas"],
+    "isClientProject": false,
+    "images": [
+      { "src": "/assets/images/projects/bike-share-python/cover.png", "alt": "Bike-Share Python OOP CLI analysis cover" }
+    ],
+    "links": [
+      { "label": "GitHub", "url": "https://github.com/MahmoudElMahdi/Bike-Share-Python-Project-OOP-" }
+    ],
+    "en": {
+      "title": "Bike-Share Statistical Analysis Engine",
+      "resultHeadline": "Interactive OOP Python CLI for multi-city ridership statistics",
+      "problem": "Raw CSV ridership files were too large and unstructured for non-technical managers to query directly.",
+      "approach": ["Built an interactive OOP Python CLI tool with dynamic filtering by city, month, and day of week."],
+      "results": "Delivered fast command-line operational statistics for multi-city bike-share datasets."
+    },
+    "de": {
+      "title": "Bike-Share Statistik-Tool (Python OOP)",
+      "resultHeadline": "Interaktives Python-CLI-Tool für städteübergreifende Nutzungsstatistiken"
+    }
+  },
+  {
+    "slug": "ford-gobike-eda",
+    "featured": false,
+    "ready": true,
+    "domain": "Operations",
+    "domainDe": "Operations",
+    "tools": ["Python", "Pandas", "Matplotlib"],
+    "filterTools": ["python"],
+    "legacySkills": ["python", "pandas", "matplotlib", "seaborn"],
+    "isClientProject": false,
+    "images": [
+      { "src": "/assets/images/projects/ford-gobike-eda/cover.png", "alt": "Bay Area Bike-Share exploratory data analysis cover" }
+    ],
+    "links": [
+      { "label": "GitHub", "url": "https://github.com/MahmoudElMahdi/Ford-GoBike-Exploratory-Data-Analysis" }
+    ],
+    "en": {
+      "title": "Bay Area Bike-Share Ridership Insights (Ford GoBike EDA)",
+      "resultHeadline": "Peak-hour and subscriber vs. casual ridership patterns in Python",
+      "problem": "Operational teams needed to understand peak rental hours for bicycle rebalancing.",
+      "approach": ["Conducted exploratory data analysis in Python mapping demographics, subscriber vs. casual behavior, and trip durations."],
+      "results": "Surfaced peak-hour demand and commuter vs. leisure ridership patterns."
+    },
+    "de": {
+      "title": "Bay Area Bike-Share Nutzungsanalyse (Ford GoBike EDA)",
+      "resultHeadline": "Analyse von Spitzenzeiten und Nutzergruppen in Python"
+    }
+  },
+  {
+    "slug": "imdb-data-analysis",
+    "featured": false,
+    "ready": true,
+    "domain": "Operations",
+    "domainDe": "Datenanalyse",
+    "tools": ["Python", "Pandas", "NumPy"],
+    "filterTools": ["python"],
+    "legacySkills": ["python", "pandas", "numpy", "matplotlib", "seaborn"],
+    "isClientProject": false,
+    "images": [
+      { "src": "/assets/images/projects/imdb-data-analysis/1.jpg", "alt": "IMDB Data Analysis visualization" }
+    ],
+    "links": [
+      { "label": "GitHub", "url": "https://github.com/MahmoudElMahdi/IMDB-DA" }
+    ],
+    "en": {
+      "title": "IMDB Data Analysis",
+      "resultHeadline": "Cleaned 5,000+ film records to correlate budget, genre, and ratings",
+      "problem": "Analysts needed structured historical data to examine factors associated with higher IMDb ratings.",
+      "approach": ["Cleaned 5,000+ film records in Python and analyzed multi-variable correlations across budget, genre, and ratings."],
+      "results": "Cleaned <strong>5,000+</strong> film records and surfaced genre and budget trends."
+    },
+    "de": {
+      "title": "IMDB-Datenanalyse",
+      "resultHeadline": "Bereinigung von über 5.000 Filmdatensätzen zur Analyse von Budget, Genre und Bewertung"
+    }
+  },
+  {
+    "slug": "ford-gobike-tableau",
+    "featured": false,
+    "ready": true,
+    "domain": "Operations",
+    "domainDe": "Visualisierung",
+    "tools": ["Tableau", "Geospatial Analysis"],
+    "filterTools": ["tableau"],
+    "legacySkills": ["tableau", "dashboard design"],
+    "isClientProject": false,
+    "images": [
+      { "src": "/assets/images/projects/ford-gobike-tableau/dashboard-1.png", "alt": "FordGoBikes Tableau geospatial dashboard" },
+      { "src": "/assets/images/projects/ford-gobike-tableau/dashboard-2.png", "alt": "FordGoBikes Tableau station rankings" }
+    ],
+    "links": [
+      { "label": "Dashboard", "url": "https://github.com/MahmoudElMahdi/Ford-GoBike-Exploratory-Data-Analysis/tree/main/Tableau_Version" }
+    ],
+    "en": {
+      "title": "FordGoBikes Bike-Share Usage Analytics (Tableau)",
+      "resultHeadline": "Geospatial trip-flow and station ranking dashboard",
+      "problem": "Planners needed visual maps of high-demand bike routes and busiest stations.",
+      "approach": ["Cleaned trip datasets and built interactive geographic flow maps and station rankings in Tableau."],
+      "results": "Delivered an interactive geospatial dashboard highlighting top stations and corridors."
+    },
+    "de": {
+      "title": "FordGoBikes Nutzungsanalyse (Tableau)",
+      "resultHeadline": "Georäumliche Routen- und Stationsanalyse als Dashboard"
+    }
+  },
+  {
+    "slug": "encryption-decryption",
+    "featured": false,
+    "ready": true,
+    "domain": "Automation",
+    "domainDe": "Python",
+    "tools": ["Python", "Algorithms"],
+    "filterTools": ["python"],
+    "legacySkills": ["python"],
+    "isClientProject": false,
+    "images": [
+      { "src": "/assets/images/projects/encryption-decryption/1.jpg", "alt": "Python Encryption and Decryption CLI project" }
+    ],
+    "links": [
+      { "label": "GitHub", "url": "https://github.com/MahmoudElMahdi/Encryption-and-Decryption-Python-Project" }
+    ],
+    "en": {
+      "title": "Encryption and Decryption Python Project",
+      "resultHeadline": "Modular transposition cipher CLI utility in Python",
+      "problem": "Needed a lightweight educational utility to demonstrate fundamental cryptosystem concepts.",
+      "approach": ["Implemented modular transposition cipher algorithms in Python with an interactive CLI."],
+      "results": "Delivered a working CLI encryption and decryption utility."
+    },
+    "de": {
+      "title": "Verschlüsselungs- und Entschlüsselungstool (Python)",
+      "resultHeadline": "Modulares Transpositionschiffre-CLI-Programm in Python"
+    }
+  },
+  {
+    "slug": "stock-exchange-game",
+    "featured": false,
+    "ready": true,
+    "domain": "Finance",
+    "domainDe": "Finanzen",
+    "tools": ["C#", "Unity"],
+    "filterTools": ["csharp"],
+    "legacySkills": ["csharp"],
+    "isClientProject": false,
+    "images": [
+      { "src": "/assets/images/projects/stock-exchange-game/1.jpg", "alt": "Stock Market Trading Simulator graduation project" }
+    ],
+    "links": [
+      { "label": "GitHub", "url": "https://github.com/MahmoudElMahdi/StockExchange-Game" }
+    ],
+    "en": {
+      "title": "Stock Market Trading Simulator",
+      "resultHeadline": "Graduation project simulating portfolio trading in C# / Unity",
+      "problem": "Traditional investment education can feel abstract for students learning portfolio mechanics.",
+      "approach": ["Built an interactive Unity C# game simulating real-time price fluctuations and portfolio tracking."],
+      "results": "Delivered a gamified financial-literacy simulator as a university graduation project."
+    },
+    "de": {
+      "title": "Börsen-Handelssimulator (Abschlussprojekt)",
+      "resultHeadline": "Abschlussprojekt zur Portfolio-Simulation in C# / Unity"
+    }
+  }
+]

@@ -1,0 +1,23 @@
+---
+layout: layouts/base.njk
+lang: en
+permalink: /404.html
+altEn: /
+altDe: /de/
+eleventyComputed:
+  pageTitle: "{{ en.meta.notFoundTitle }}"
+  pageDesc: "{{ en.meta.notFoundDesc }}"
+---
+<section class="section">
+  <div class="container">
+    <div class="card not-found-card stack-4">
+      <p class="not-found-code" aria-hidden="true">404</p>
+      <h1>{{ en.notFound.heading }}</h1>
+      <p>{{ en.notFound.body }}</p>
+      <div class="btn-group">
+        <a class="btn btn-primary" href="/">{{ en.notFound.cta }}</a>
+        <a class="btn btn-secondary" href="/projects/">{{ en.nav.projects }}</a>
+      </div>
+    </div>
+  </div>
+</section>

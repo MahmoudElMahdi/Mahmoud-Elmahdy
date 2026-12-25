@@ -1,0 +1,13 @@
+{
+  "name": "mahmoud-elmahdy-portfolio",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "eleventy && node scripts/check-site.mjs",
+    "dev": "eleventy --serve"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "3.1.8"
+  }
+}

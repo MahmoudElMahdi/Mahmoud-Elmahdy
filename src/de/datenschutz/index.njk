@@ -1,0 +1,22 @@
+---
+layout: layouts/base.njk
+lang: de
+navKey: privacy
+altEn: /privacy/
+altDe: /de/datenschutz/
+eleventyComputed:
+  pageTitle: "{{ de.meta.privacyTitle }}"
+  pageDesc: "{{ de.meta.privacyDesc }}"
+---
+<section class="section">
+  <div class="container stack-6">
+    <h1>{{ de.nav.privacy }}</h1>
+    <div class="card stack-4">
+      <p><strong>Verantwortlich:</strong> {{ site.name }} ({{ site.location.de }})</p>
+      <p><strong>Cookies &amp; Tracker:</strong> Diese Website setzt keine Tracking-Cookies und bindet weder Google Analytics noch Werbe-Skripte oder Drittanbieter-Embeds ein.</p>
+      <p><strong>Lokal gehostete Assets:</strong> Alle Schriftarten und Bilder werden direkt über diese Domain ausgeliefert; es werden keine externen Font-CDNs aufgerufen.</p>
+      <p><strong>Analyse:</strong> Es wird ausschließlich datenschutzfreundliche, cookielose Vercel Web Analytics zur Messung aggregierter Seitenaufrufe eingesetzt.</p>
+      <p><strong>Direkter Kontakt:</strong> Diese Website verwendet kein Kontaktformular. Eine Kontaktaufnahme per E-Mail oder WhatsApp erfolgt freiwillig und direkt über den jeweiligen Dienst.</p>
+    </div>
+  </div>
+</section>

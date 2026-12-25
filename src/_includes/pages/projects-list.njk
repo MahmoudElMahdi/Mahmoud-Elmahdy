@@ -1,0 +1,147 @@
+{% from "partials/picture.njk" import responsiveImg %}
+{% set t = de if lang == "de" else en %}
+{% set prefix = "/de" if lang == "de" else "" %}
+{% set featured = projects | featuredProjects %}
+{% set more = projects | moreProjects %}
+{% set totalCount = featured.length + more.length %}
+
+<section class="section">
+  <div class="container stack-8">
+    <div class="stack-3">
+      <h1>{{ t.nav.projects }}</h1>
+      <p class="section-intro">{{ t.projectsPage.intro }}</p>
+      <p class="nda-note">{{ t.caseStudy.ndaNote }}</p>
+    </div>
+
+    <!-- Filter Toolbar -->
+    <div class="filter-toolbar card stack-4" role="region" aria-label="{% if lang == 'de' %}Projektfilter{% else %}Project filters{% endif %}" data-projects-filter>
+      <div class="filter-group">
+        <span class="filter-group-label" id="filter-domain-label">{{ t.projectsPage.domainLabel }}</span>
+        <div class="filter-chips" role="group" aria-labelledby="filter-domain-label">
+          <button type="button" class="filter-chip" data-filter-domain="all" aria-pressed="true">{{ t.projectsPage.all }}</button>
+          <button type="button" class="filter-chip" data-filter-domain="operations" aria-pressed="false">Operations</button>
+          <button type="button" class="filter-chip" data-filter-domain="finance" aria-pressed="false">{% if lang == "de" %}Finanzen{% else %}Finance{% endif %}</button>
+          <button type="button" class="filter-chip" data-filter-domain="sales" aria-pressed="false">{% if lang == "de" %}Vertrieb{% else %}Sales{% endif %}</button>
+          <button type="button" class="filter-chip" data-filter-domain="data engineering" aria-pressed="false">Data Engineering</button>
+          <button type="button" class="filter-chip" data-filter-domain="automation" aria-pressed="false">{% if lang == "de" %}Automatisierung{% else %}Automation{% endif %}</button>
+          <button type="button" class="filter-chip" data-filter-domain="marketing" aria-pressed="false">Marketing</button>
+          <button type="button" class="filter-chip" data-filter-domain="machine learning" aria-pressed="false">Machine Learning</button>
+          <button type="button" class="filter-chip" data-filter-domain="hr" aria-pressed="false">HR</button>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <span class="filter-group-label" id="filter-tool-label">{{ t.projectsPage.toolLabel }}</span>
+        <div class="filter-chips" role="group" aria-labelledby="filter-tool-label">
+          <button type="button" class="filter-chip" data-filter-tool="all" aria-pressed="true">{{ t.projectsPage.all }}</button>
+          <button type="button" class="filter-chip" data-filter-tool="power bi" aria-pressed="false">Power BI</button>
+          <button type="button" class="filter-chip" data-filter-tool="sql" aria-pressed="false">SQL</button>
+          <button type="button" class="filter-chip" data-filter-tool="python" aria-pressed="false">Python</button>
+          <button type="button" class="filter-chip" data-filter-tool="excel" aria-pressed="false">Excel/VBA</button>
+          <button type="button" class="filter-chip" data-filter-tool="tableau" aria-pressed="false">Tableau</button>
+          <button type="button" class="filter-chip" data-filter-tool="csharp" aria-pressed="false">C#</button>
+        </div>
+      </div>
+
+      <div class="filter-status-row">
+        <p class="filter-count" aria-live="polite" data-filter-count data-unit-singular="{% if lang == 'de' %}Projekt{% else %}project{% endif %}" data-unit-plural="{% if lang == 'de' %}Projekte{% else %}projects{% endif %}">
+          {{ totalCount }} {% if lang == "de" %}Projekte{% else %}projects{% endif %}
+        </p>
+        <button type="button" class="filter-reset-btn" data-filter-reset hidden>{{ t.projectsPage.reset }}</button>
+      </div>
+    </div>
+
+    <p class="card filter-empty" data-filter-empty hidden>{{ t.projectsPage.empty }}</p>
+
+    <!-- Featured Projects (exact same card component as Homepage) -->
+    <div class="stack-6" data-featured-section>
+      <h2>{{ t.sections.featuredProjects }}</h2>
+      <div class="projects-grid" data-count="{{ featured.length }}">
+        {% for p in featured %}
+        {% set copy = p.de if lang == "de" else p.en %}
+        {% set skillsAttr = (p.tools | join(",") ~ "," ~ (p.legacySkills | join(",")) ~ "," ~ p.domain) %}
+        <article
+          class="card project-card"
+          data-filter-item="featured"
+          data-domain="{{ p.domain | lower }}"
+          data-tools="{{ p.filterTools | join(',') | lower }}"
+          data-skills="{{ skillsAttr | lower }}"
+        >
+          {% if p.images and p.images.length %}
+          {% set cardAlt = p.images[0].altDe if (lang == "de" and p.images[0].altDe) else p.images[0].alt %}
+          <div class="project-card-media">
+            {{ responsiveImg(p.images[0].src, cardAlt, imageMeta, "project-card-img", "(max-width: 700px) 100vw, (max-width: 1024px) 50vw, 33vw") }}
+          </div>
+          {% endif %}
+          <div class="project-card-body">
+            <div class="project-card-top">
+              <span class="chip chip-domain" data-domain-badge="{{ p.domain | lower }}">{{ p.domainDe if lang == "de" else p.domain }}</span>
+              <h3 class="project-card-title">
+                <a class="card-link" href="{{ prefix }}/projects/{{ p.slug }}/">{{ copy.title }}</a>
+              </h3>
+              <p class="project-card-result">{{ copy.resultHeadline }}</p>
+            </div>
+            <div class="project-card-bottom">
+              <ul class="chip-list">
+                {% for tool in p.tools %}
+                  {% if loop.index <= 3 %}
+                    <li class="chip">{{ tool }}</li>
+                  {% endif %}
+                {% endfor %}
+              </ul>
+              <span class="project-card-cta" aria-hidden="true">{{ t.caseStudy.readCaseStudy }} &rarr;</span>
+            </div>
+          </div>
+        </article>
+        {% endfor %}
+      </div>
+    </div>
+
+    <!-- More Projects (compact rows on desktop, stacked cards on mobile) -->
+    <div class="stack-6" data-more-section>
+      <h2>{{ t.sections.moreProjects }}</h2>
+      <div class="more-projects-list">
+        {% for p in more %}
+        {% set copy = p.de if lang == "de" else p.en %}
+        {% set skillsAttr = (p.tools | join(",") ~ "," ~ (p.legacySkills | join(",")) ~ "," ~ p.domain) %}
+        <article
+          class="card more-project-row"
+          data-filter-item="more"
+          data-domain="{{ p.domain | lower }}"
+          data-tools="{{ p.filterTools | join(',') | lower }}"
+          data-skills="{{ skillsAttr | lower }}"
+        >
+          <div class="more-project-main">
+            <div class="more-project-head">
+              <span class="chip chip-domain" data-domain-badge="{{ p.domain | lower }}">{{ p.domainDe if lang == "de" else p.domain }}</span>
+              {% if lang == "de" %}
+                <span class="chip" lang="en">{{ t.caseStudy.detailsInEnglish }}</span>
+              {% endif %}
+            </div>
+            <h3 class="more-project-title">
+              <a class="card-link" href="/projects/{{ p.slug }}/">{{ copy.title }}</a>
+            </h3>
+            <p class="more-project-result">{{ copy.resultHeadline }}</p>
+          </div>
+          <div class="more-project-meta">
+            <ul class="chip-list">
+              {% for tool in p.tools %}
+                {% if loop.index <= 3 %}
+                  <li class="chip">{{ tool }}</li>
+                {% endif %}
+              {% endfor %}
+            </ul>
+            <span class="project-card-cta" aria-hidden="true">{{ t.caseStudy.readCaseStudy }} &rarr;</span>
+          </div>
+        </article>
+        {% endfor %}
+      </div>
+    </div>
+
+    <!-- GitHub link for the rest -->
+    <div class="card github-cta-card">
+      <p>{{ t.projectsPage.moreGithubText }}</p>
+      <a class="btn btn-secondary" href="{{ site.links.github }}" target="_blank" rel="noopener noreferrer">{{ t.projectsPage.moreGithubCta }} &rarr;</a>
+    </div>
+  </div>
+</section>
