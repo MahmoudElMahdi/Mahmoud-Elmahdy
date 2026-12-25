@@ -94,6 +94,24 @@
       </div>
       {% endif %}
 
+      {% if project.liveDashboardUrl %}
+      <section class="case-embed stack-3">
+        <h2>{{ t.caseStudy.interactivePreview }}</h2>
+        <div class="dashboard-embed-frame">
+          <iframe
+            class="dashboard-embed-iframe"
+            src="{{ project.liveDashboardUrl }}"
+            title="{{ t.caseStudy.interactivePreview }} — {{ copy.title }}"
+            loading="lazy"
+            allowfullscreen
+            frameborder="0"
+            referrerpolicy="strict-origin-when-cross-origin"
+          ></iframe>
+        </div>
+        <p class="dashboard-embed-note">{{ t.caseStudy.bestViewedFullscreen }}</p>
+      </section>
+      {% endif %}
+
       {% if project.images and project.images.length %}
       {% set secondaryCount = project.images.length - 1 %}
       <div class="case-gallery" data-secondary-count="{{ secondaryCount }}">
@@ -126,11 +144,14 @@
     <section class="stack-3">
       <h2>{{ t.caseStudy.links }}</h2>
       <div class="btn-group">
+        {% if project.liveDashboardUrl %}
+          <a class="btn btn-primary" href="{{ project.liveDashboardUrl }}" target="_blank" rel="noopener noreferrer">
+            {{ t.caseStudy.liveDashboard }}
+            <svg class="btn-icon-ext" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          </a>
+        {% endif %}
         {% if project.githubUrl %}
           <a class="btn btn-secondary" href="{{ project.githubUrl }}" target="_blank" rel="noopener noreferrer">GitHub &rarr;</a>
-        {% endif %}
-        {% if project.liveDashboardUrl %}
-          <a class="btn btn-secondary" href="{{ project.liveDashboardUrl }}" target="_blank" rel="noopener noreferrer">{% if lang == "de" %}Live-Dashboard{% else %}Live Dashboard{% endif %} &rarr;</a>
         {% endif %}
         {% for link in project.links %}
           <a class="btn btn-secondary" href="{{ link.url }}" target="_blank" rel="noopener noreferrer">{{ link.label }} &rarr;</a>

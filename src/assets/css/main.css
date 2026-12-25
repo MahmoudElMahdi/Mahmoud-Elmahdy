@@ -1272,6 +1272,24 @@ p {
   color: var(--accent);
 }
 
+.btn-sm {
+  min-block-size: 36px;
+  padding: var(--space-1) var(--space-3);
+  font-size: var(--text-sm);
+}
+
+.btn-icon-ext {
+  flex-shrink: 0;
+}
+
+.project-card-actions {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
 /* ===== Experience Vertical Timeline ===== */
 .experience-timeline {
   position: relative;
@@ -2279,6 +2297,34 @@ p {
 .case-results-text strong {
   color: var(--impact);
   font-weight: 700;
+}
+
+.case-embed {
+  inline-size: 100%;
+}
+
+.dashboard-embed-frame {
+  position: relative;
+  inline-size: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--bg-surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.dashboard-embed-iframe {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  border: 0;
+}
+
+.dashboard-embed-note {
+  font-size: var(--text-sm);
+  color: var(--text-muted);
 }
 
 .case-gallery {

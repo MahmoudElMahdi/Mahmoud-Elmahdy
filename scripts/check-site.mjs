@@ -38,8 +38,11 @@ for (const file of files) {
   if (/<script[^>]+src=["']https?:\/\//i.test(html)) {
     issues.push(`External <script src> found in ${file}`);
   }
-  if (/<iframe\b/i.test(html)) {
-    issues.push(`External <iframe> found in ${file}`);
+  const iframes = html.match(/<iframe\b[^>]*>/gi) || [];
+  for (const tag of iframes) {
+    if (!/\bsrc=["']https:\/\/app\.powerbi\.com\/view\?/i.test(tag)) {
+      issues.push(`Untrusted <iframe> found in ${file}`);
+    }
   }
 }
 
