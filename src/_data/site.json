@@ -25,7 +25,6 @@
   "showClientLogos": false,
   "clientLogos": [
     { "name": "Sela", "src": "/assets/images/logos/sela.png" },
-    { "name": "Saudi Ground Services (SGS)", "src": "/assets/images/logos/sgs.png" },
     { "name": "Saudi Arabia Railways (SAR)", "src": "/assets/images/logos/sar.svg" },
     { "name": "Maximus", "src": "/assets/images/logos/maximus.svg" },
     { "name": "Dr. Erfan & Bagedo General Hospital", "src": "/assets/images/logos/erfan.png" },

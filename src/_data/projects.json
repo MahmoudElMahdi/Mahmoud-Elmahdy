@@ -1,53 +1,65 @@
 [
   {
-    "slug": "sgs-hajj-reporting",
+    "slug": "aviation-ops-analytics",
     "featured": true,
     "featuredOrder": 1,
     "ready": true,
     "domain": "Operations",
     "domainDe": "Operations",
-    "tools": ["Excel/VBA", "Power Query", "PowerPoint Automation"],
+    "tools": ["Excel/VBA", "Power Query", "PowerPoint Automation", "Statistical Modeling"],
     "filterTools": ["excel"],
     "legacySkills": ["excel", "report automation", "process automation", "reporting", "dashboard design"],
     "isClientProject": true,
+    "ndaNote": {
+      "en": "NDA-Compliant Showcase · Anonymized & scaled operational data; visuals redesigned to demonstrate production analytics architecture.",
+      "de": "NDA-konforme Fallstudie · Anonymisierte & skalierte Betriebsdaten; Visualisierungen zur Darstellung der Produktions-Analytics-Architektur neu gestaltet."
+    },
     "images": [
-      { "src": "/assets/images/projects/sgs-hajj-reporting/1.png", "alt": "SGS Hajj season daily flights overview chart for July", "altDe": "SGS Hadsch-Saison: Übersicht der täglichen Flüge im Juli" },
-      { "src": "/assets/images/projects/sgs-hajj-reporting/2.png", "alt": "SGS Hajj season flight distribution by shift and month", "altDe": "SGS Hadsch-Saison: Flugverteilung nach Schicht und Monat" },
-      { "src": "/assets/images/projects/sgs-hajj-reporting/3.png", "alt": "SGS Hajj season top 10 destinations chart (sanitized)", "altDe": "SGS Hadsch-Saison: Top-10-Zielorte (anonymisiert)" },
-      { "src": "/assets/images/projects/sgs-hajj-reporting/4.png", "alt": "SGS Hajj season daily flights overview chart for August", "altDe": "SGS Hadsch-Saison: Übersicht der täglichen Flüge im August" }
+      { "src": "/assets/images/projects/aviation-ops-analytics/1.png", "alt": "Executive KPI Overview: 10d to 1d reporting turnaround, >20% shift delay cost cut, ~7,400 scaled peak-season flights, and 4-pillar analytics architecture", "altDe": "Executive-KPI-Übersicht: Reporting von 10 Tagen auf 1 Tag verkürzt, >20 % geringere Schicht-Verspätungskosten, ~7.400 skalierte Spitzenlast-Flüge und 4-Säulen-Architektur" },
+      { "src": "/assets/images/projects/aviation-ops-analytics/2.png", "alt": "Peak-Season Workforce Load vs. Shift Delays: Shift C 38% workload reallocation driving >20% shift delay cost reduction without new hires", "altDe": "Spitzenlast-Schichtauslastung vs. Verspätungen: Umverteilung auf Schicht C (38 % Last) senkt Verspätungskosten um >20 % ohne Neueinstellungen" },
+      { "src": "/assets/images/projects/aviation-ops-analytics/3.png", "alt": "Operational Delay & SLA Root-Cause Analytics: 6 standardized SLA categories (43.7% Penalty Scheme, 35.4% Baggage Compensation) and top flight-delay drivers", "altDe": "Verspätungs- & SLA-Ursachenanalyse: 6 standardisierte SLA-Kategorien (43,7 % Pönalen, 35,4 % Gepäckentschädigung) und Haupttreiber für Flugverspätungen" },
+      { "src": "/assets/images/projects/aviation-ops-analytics/4.png", "alt": "End-to-End Excel-to-PowerPoint Reporting Pipeline Architecture: Power Query ETL, centralized Excel KPI model, and VBA slide automation", "altDe": "End-to-End-Reporting-Pipeline von Excel zu PowerPoint: Power-Query-ETL, zentrales Excel-KPI-Modell und VBA-Folienautomatisierung" }
     ],
-    "links": [],
-    "githubUrl": "",
+    "links": [
+      {
+        "label": "Executive Showcase (PDF)",
+        "labelDe": "Executive Showcase (PDF)",
+        "url": "/assets/docs/Aviation_Ops_Analytics_Showcase.pdf"
+      }
+    ],
+    "githubUrl": "https://github.com/MahmoudElMahdi/aviation-ops-analytics",
     "liveDashboardUrl": "",
     "en": {
-      "title": "SGS — Hajj Season Reporting Automation",
-      "resultHeadline": "Cut executive reporting cycles from 10 days to 1 day",
-      "role": "I led the data modeling, KPI design, and automated reporting pipeline as Data Analyst & BI Consultant.",
+      "title": "Enterprise Aviation Operations Analytics & Reporting Automation",
+      "resultHeadline": "Cut executive reporting cycles from 10 days to 1 day and reduced shift flight-delay costs by >20% without new hires",
+      "role": "Data Analyst & BI Consultant for a Leading Aviation Ground Handling Provider (GCC) — led data modeling, statistical shift optimization, SLA root-cause analytics, and automated executive reporting.",
       "timeframe": "Mar 2022 – May 2023",
-      "problem": "During peak Hajj season, ground-operations and hiring reports took 10+ days per cycle to assemble across three daily shifts. Leadership lacked timely visibility into workload spikes and delay drivers.",
-      "dataChallenge": "Fragmented shift logs, passenger load exports, and seasonal hiring sheets required heavy manual cleaning and reconciliation before every executive review.",
+      "problem": "A Leading Aviation Ground Handling Provider (GCC) faced recurring peak-season bottlenecks across three 24/7 daily shifts. Monthly and peak executive packs took 10+ days to assemble manually, obscuring workload spikes, shift staffing imbalances, and controllable SLA delay drivers.",
+      "dataChallenge": "Fragmented shift rosters, departure/baggage exports, special-assistance logs, and multi-station SLA deduction records lacked a unified schema, statistical control bands, or standardized daily root-cause verification.",
       "approach": [
-        "Built a centralized Excel data model with Power Query transformations to standardize multi-shift operational inputs.",
-        "Designed modular KPI dashboards comparing flight volume, shift load, and delay patterns across peak dates.",
-        "Automated dynamic linking from Excel to executive PowerPoint decks so recurring leadership packs updated in one pass."
+        "Peak-Season Operations & Surge Load Balancing: Modeled ~7,400 scaled peak-season flights across two peak months (51% vs. 49% split) using statistical daily control bands (108–135 flights/day) to flag extreme surge days (up to 161 flights) early.",
+        "Workforce & Shift Allocation Optimization: Analyzed 24/7 three-shift rotations (Shifts A, B, C with 1-hour handover overlaps) and ~98 scaled staff/shift across gates and counters, rebalancing headcount toward Shift C's 38% peak workload without new hiring costs.",
+        "Operational Delay & SLA Root-Cause Analytics: Structured SLA cost exposure across 6 standardized categories (SLA Penalty Scheme 43.7%, Baggage Compensation 35.4%, Service Quality 9.4%, Flight Delays 5.5%, Irregularities 5.3%, Acceptance 0.7%) and introduced daily Flight Delay & Baggage verification forms.",
+        "End-to-End Excel-to-PowerPoint Automation: Engineered a Power Query ETL pipeline feeding a centralized Excel KPI model (tracking ~3,260 monthly departures, 4.1× international baggage intensity, and ~20.5K wheelchair work orders) linked via VBA to auto-refresh 20+ leadership slides."
       ],
-      "results": "Compressed reporting turnaround from <strong>10 days</strong> to <strong>1 day</strong>, enabled shift reallocation without new hiring costs, and contributed to cutting flight delay costs by <strong>20%+</strong> per shift.",
-      "whatNext": ""
+      "results": "Compressed recurring executive reporting turnaround from <strong>10 days</strong> to <strong>1 day</strong> (<strong>90% faster</strong>) with zero manual copy-paste. Statistical shift reallocation reduced flight-delay costs by <strong>>20% per shift</strong> with <strong>zero new hiring costs</strong>, while standardized daily SLA verification forms drove an <strong>-11% QoQ</strong> reduction in deduction exposure across hub and regional stations.",
+      "whatNext": "Connect live airport operational database feeds directly into Power BI Service for real-time shift handover alerting and predictive surge staffing."
     },
     "de": {
-      "title": "SGS — Automatisierung des Hadsch-Saison-Reportings",
-      "resultHeadline": "Executive-Reporting von 10 Tagen auf 1 Tag verkürzt",
-      "role": "Ich verantwortete Datenmodellierung, KPI-Design und Reporting-Automatisierung als Data Analyst & BI Consultant.",
+      "title": "Enterprise Aviation Operations Analytics & Reporting-Automatisierung",
+      "resultHeadline": "Executive-Reporting von 10 Tagen auf 1 Tag verkürzt und Schicht-Verspätungskosten um >20 % ohne Neueinstellungen gesenkt",
+      "role": "Data Analyst & BI Consultant für einen Führenden Anbieter für Flugzeug-Bodenabfertigung (GCC) — verantwortlich für Datenmodellierung, statistische Schichtoptimierung, SLA-Ursachenanalyse und automatisiertes Management-Reporting.",
       "timeframe": "Mär. 2022 – Mai 2023",
-      "problem": "Während der Hadsch-Saison dauerte die Erstellung der Betriebs- und Personalberichte über drei tägliche Schichten hinweg mehr als 10 Tage pro Zyklus. Die Führungsebene erhielt Engpassdaten zu spät.",
-      "dataChallenge": "Verteilte Schichtprotokolle, Passagierdaten und saisonale Einstellungslisten erforderten vor jedem Management-Termin aufwendige manuelle Bereinigung.",
+      "problem": "Ein Führender Anbieter für Flugzeug-Bodenabfertigung (GCC) stand während der Spitzenlastsaison über drei tägliche 24/7-Schichten vor wiederkehrenden Engpässen. Manuelle Monats- und Saisonberichte dauerten über 10 Tage und lieferten Einblicke in Lastspitzen und vermeidbare SLA-Verspätungskosten zu spät.",
+      "dataChallenge": "Verteilte Schichtpläne, Abflug- und Gepäckexporte, Mobilitätsservice-Protokolle sowie stationsübergreifende SLA-Abzugsdaten besaßen weder ein einheitliches Schema noch statistische Kontrollbänder oder standardisierte tägliche Ursachenprüfungen.",
       "approach": [
-        "Aufbau eines zentralen Excel-Datenmodells mit Power Query zur Standardisierung der Schichtdaten.",
-        "Entwicklung modularer KPI-Dashboards zum Vergleich von Flugaufkommen, Schichtauslastung und Verspätungsmustern.",
-        "Automatisierte Verknüpfung zwischen Excel und PowerPoint-Präsentationen für schnelle Management-Updates."
+        "Spitzenlast-Operations & Surge-Ausgleich: Modellierung von ~7.400 skalierten Spitzenlast-Flügen über zwei Hauptmonate (51 % vs. 49 %) mit statistischen Kontrollbändern (108–135 Flüge/Tag) zur Früherkennung extremer Spitzentage (bis 161 Flüge).",
+        "Workforce- & Schichtallokation: Analyse der 24/7-Dreischicht-Rotation (Schichten A, B, C mit 1-stündiger Übergabe) und ~98 skalierten Einsatzkräften pro Schicht an Gates und Schaltern; gezielte Umverteilung auf die Spitzenlast-Schicht C (38 % Last) ohne zusätzliche Personalkosten.",
+        "Verspätungs- & SLA-Ursachenanalyse: Strukturierung der SLA-Kosten über 6 standardisierte Kategorien (SLA-Pönalen 43,7 %, Gepäckentschädigung 35,4 %, Servicequalität 9,4 %, Flugverspätungen 5,5 %, Unregelmäßigkeiten 5,3 %, Abfertigungsfehler 0,7 %) plus tägliche Verifizierungsformulare.",
+        "End-to-End-Automatisierung Excel-zu-PowerPoint: Aufbau einer Power-Query-ETL-Pipeline in ein zentrales Excel-KPI-Modell (~3.260 monatliche Abflüge, 4,1-fache internationale Gepäckintensität, ~20,5 Tsd. Rollstuhl-Aufträge) mit VBA-Automatisierung für über 20 Management-Folien."
       ],
-      "results": "Verkürzung der Berichtszeit von <strong>10 Tagen</strong> auf <strong>1 Tag</strong>, gezielte Schichtumverteilung ohne neue Personalkosten sowie über <strong>20 %</strong> geringere Verspätungskosten pro Schicht.",
-      "whatNext": ""
+      "results": "Verkürzung des Executive-Reportings von <strong>10 Tagen</strong> auf <strong>1 Tag</strong> (<strong>90 % schneller</strong>) ohne manuelles Kopieren. Die statistische Schichtumverteilung senkte die Flugverspätungskosten um <strong>>20 % pro Schicht</strong> bei <strong>0 zusätzlichen Einstellungskosten</strong>; standardisierte tägliche SLA-Prüfungen führten zu einem Rückgang der Abzüge um <strong>-11 % QoQ</strong> über Hub- und Regionalstationen.",
+      "whatNext": "Direkte Anbindung operativer Flughafendatenbanken an Power BI Service für Echtzeit-Warnungen bei Schichtübergaben und prognosebasierte Einsatzplanung."
     }
   },
   {

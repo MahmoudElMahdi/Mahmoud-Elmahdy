@@ -21,7 +21,9 @@
       <span class="chip chip-domain" data-domain-badge="{{ project.domain | lower }}">{{ project.domainDe if lang == "de" else project.domain }}</span>
       <h1>{{ copy.title }}</h1>
       <p class="case-study-headline">{{ copy.resultHeadline }}</p>
-      {% if project.isClientProject %}
+      {% if project.ndaNote and project.ndaNote[lang] %}
+        <p class="nda-note">{{ project.ndaNote[lang] }}</p>
+      {% elif project.isClientProject %}
         <p class="nda-note">{{ t.caseStudy.ndaNote }}</p>
       {% elif project.portfolioNote and project.portfolioNote[lang] %}
         <p class="nda-note">{{ project.portfolioNote[lang] }}</p>
