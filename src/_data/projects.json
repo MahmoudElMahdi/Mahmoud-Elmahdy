@@ -247,6 +247,7 @@
     "legacySkills": ["power bi", "dashboard design", "data modeling", "etl processes", "reporting"],
     "isClientProject": false,
     "images": [
+      { "src": "/assets/images/projects/sales-analytics-powerbi/1.jpg", "alt": "Global Sales Analysis Power BI Overview with interactive floating country tooltip (Canada) and YoY growth trend", "altDe": "Globale Vertriebsanalyse in Power BI (Übersicht) mit interaktivem Länder-Tooltip (Kanada) und YoY-Wachstumstrend" },
       { "src": "/assets/images/projects/sales-analytics-powerbi/2.png", "alt": "Global Sales Analysis Power BI Overview: country map, color sales table (60,339 items sold), and currency/region slicers", "altDe": "Globale Vertriebsanalyse in Power BI (Übersicht): Weltkarte, Umsatz nach Produktfarbe (60.339 Stück) und Währungs-/Regionsfilter" },
       { "src": "/assets/images/projects/sales-analytics-powerbi/3.png", "alt": "Global Sales Analysis Power BI Top Selling Products page: product performance table (60,339 units) and daily sales trend chart", "altDe": "Globale Vertriebsanalyse in Power BI (Top-Produkte): Produkt-Ranking (60.339 Stück) und täglicher Absatzverlauf" },
       { "src": "/assets/images/projects/sales-analytics-powerbi/4.png", "alt": "Power BI Star Schema data model linking factInternetSales with 6 dimension and ECB exchange rate tables", "altDe": "Power-BI-Star-Schema-Datenmodell mit factInternetSales sowie 6 Dimensions- und EZB-Wechselkurstabellen" }
