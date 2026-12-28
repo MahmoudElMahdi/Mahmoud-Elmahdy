@@ -131,12 +131,6 @@
     "h": 846,
     "webp480": "/assets/images/projects/retail-database-management/1-480.webp"
   },
-  "/assets/images/projects/sar-excel-automation/sar-alert-censored.png": {
-    "w": 729,
-    "webp960": "/assets/images/projects/sar-excel-automation/sar-alert-censored-960.webp",
-    "h": 557,
-    "webp480": "/assets/images/projects/sar-excel-automation/sar-alert-censored-480.webp"
-  },
   "/assets/images/projects/confidential/excel.png": {
     "w": 1024,
     "webp960": "/assets/images/projects/confidential/excel-960.webp",
@@ -167,12 +161,6 @@
     "h": 690,
     "webp480": "/assets/images/projects/sql-data-warehouse/data-flow-480.webp"
   },
-  "/assets/images/projects/sar-excel-automation/sar-entry-form-censored.png": {
-    "w": 1920,
-    "webp960": "/assets/images/projects/sar-excel-automation/sar-entry-form-censored-960.webp",
-    "h": 963,
-    "webp480": "/assets/images/projects/sar-excel-automation/sar-entry-form-censored-480.webp"
-  },
   "/assets/images/projects/charity-donors-ml/1.png": {
     "w": 2767,
     "webp960": "/assets/images/projects/charity-donors-ml/1-960.webp",
@@ -196,12 +184,6 @@
     "webp960": "/assets/images/projects/sales-profitability-tracker/1-960.webp",
     "h": 584,
     "webp480": "/assets/images/projects/sales-profitability-tracker/1-480.webp"
-  },
-  "/assets/images/projects/sar-excel-automation/sar-gantt-chart.png": {
-    "w": 795,
-    "webp960": "/assets/images/projects/sar-excel-automation/sar-gantt-chart-960.webp",
-    "h": 320,
-    "webp480": "/assets/images/projects/sar-excel-automation/sar-gantt-chart-480.webp"
   },
   "/assets/images/projects/omnichannel-marketing/2.png": {
     "w": 1406,
@@ -280,5 +262,29 @@
     "h": 1080,
     "webp480": "/assets/images/projects/aviation-ops-analytics/4-480.webp",
     "webp960": "/assets/images/projects/aviation-ops-analytics/4-960.webp"
+  },
+  "/assets/images/projects/rail-ops-automation/1.png": {
+    "w": 1920,
+    "h": 1080,
+    "webp480": "/assets/images/projects/rail-ops-automation/1-480.webp",
+    "webp960": "/assets/images/projects/rail-ops-automation/1-960.webp"
+  },
+  "/assets/images/projects/rail-ops-automation/2.png": {
+    "w": 1920,
+    "h": 1080,
+    "webp480": "/assets/images/projects/rail-ops-automation/2-480.webp",
+    "webp960": "/assets/images/projects/rail-ops-automation/2-960.webp"
+  },
+  "/assets/images/projects/rail-ops-automation/3.png": {
+    "w": 1920,
+    "h": 1080,
+    "webp480": "/assets/images/projects/rail-ops-automation/3-480.webp",
+    "webp960": "/assets/images/projects/rail-ops-automation/3-960.webp"
+  },
+  "/assets/images/projects/rail-ops-automation/4.png": {
+    "w": 1920,
+    "h": 1080,
+    "webp480": "/assets/images/projects/rail-ops-automation/4-480.webp",
+    "webp960": "/assets/images/projects/rail-ops-automation/4-960.webp"
   }
 }

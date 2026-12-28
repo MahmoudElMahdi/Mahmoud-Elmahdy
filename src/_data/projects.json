@@ -186,53 +186,66 @@
     }
   },
   {
-    "slug": "sar-excel-automation",
+    "slug": "rail-ops-automation",
     "featured": true,
     "featuredOrder": 4,
     "ready": true,
     "domain": "Automation",
     "domainDe": "Automatisierung",
-    "tools": ["Excel/VBA", "VBA Forms", "Gantt Charts"],
+    "tools": ["Excel/VBA", "VBA Forms", "OLAP Pivots", "Gantt Charts"],
     "filterTools": ["excel"],
     "legacySkills": ["excel", "process automation", "report automation", "workflow optimization"],
     "isClientProject": true,
+    "ndaNote": {
+      "en": "NDA-Compliant Showcase · Anonymized & scaled operational data; visuals redesigned to demonstrate production analytics architecture.",
+      "de": "NDA-konforme Fallstudie · Anonymisierte & skalierte Betriebsdaten; Visualisierungen zur Darstellung der Produktions-Analytics-Architektur neu gestaltet."
+    },
     "images": [
-      { "src": "/assets/images/projects/sar-excel-automation/sar-gantt-chart.png", "alt": "SAR automated Gantt chart timeline with progress bars and status indicators", "altDe": "SAR: Automatisierter Gantt-Zeitplan mit Fortschrittsbalken und Statusanzeigen" },
-      { "src": "/assets/images/projects/sar-excel-automation/sar-entry-form-censored.png", "alt": "SAR custom VBA data-entry form with validated dropdowns (sanitized)", "altDe": "SAR: Benutzerdefiniertes VBA-Eingabeformular mit validierten Auswahllisten (anonymisiert)" },
-      { "src": "/assets/images/projects/sar-excel-automation/sar-alert-censored.png", "alt": "SAR automated overdue project reminder dialog (sanitized)", "altDe": "SAR: Automatische Überfälligkeitserinnerung für Projekte (anonymisiert)" }
+      { "src": "/assets/images/projects/rail-ops-automation/1.png", "alt": "Executive KPI Overview: 3+ hours/day reporting saved, ~95 scaled ECRs, 65% verified closure, and 4-system engineering automation suite", "altDe": "Executive-KPI-Übersicht: >3 Std./Tag Reporting gespart, ~95 skalierte ECRs, 65 % geprüfte Abschlüsse und 4-System-Automatisierungssuite" },
+      { "src": "/assets/images/projects/rail-ops-automation/2.png", "alt": "Excel/VBA Engineering Data Model Architecture: 4 custom VBA UserForms, 4 structured tables, 72 linked PivotTables, and 5 executive dashboards", "altDe": "Excel/VBA-Datenmodell-Architektur: 4 benutzerdefinierte VBA-Formulare, 4 strukturierte Tabellen, 72 verknüpfte PivotTables und 5 Dashboards" },
+      { "src": "/assets/images/projects/rail-ops-automation/3.png", "alt": "Multi-Year ECR Intake Surge (68% in Years 6–7) and ECR Lifecycle Status Mix (65% Complete, 14% Trial Pending)", "altDe": "Mehrjähriger ECR-Anstieg (68 % in Jahren 6–7) und Statusverteilung (65 % abgeschlossen, 14 % Trial ausstehend)" },
+      { "src": "/assets/images/projects/rail-ops-automation/4.png", "alt": "Regional Depot Workload Concentration (87.1% Region North vs. 12.9% Region East) and Automated 52-Week Trial Plan Gantt with Overdue Alerts", "altDe": "Regionale Depot-Auslastung (87,1 % Region Nord vs. 12,9 % Region Ost) und automatisierter 52-Wochen-Gantt-Zeitplan mit Überfälligkeitswarnungen" }
     ],
-    "links": [],
+    "links": [
+      {
+        "label": "Executive Showcase (PDF)",
+        "labelDe": "Executive Showcase (PDF)",
+        "url": "/assets/docs/Rail_Ops_Analytics_Showcase.pdf"
+      }
+    ],
     "githubUrl": "",
     "liveDashboardUrl": "",
     "en": {
-      "title": "SAR — Excel Automation Suite",
-      "resultHeadline": "4 linked VBA systems saving an estimated 3+ hours/day in reporting",
-      "role": "I designed and engineered all four Excel/VBA operational systems as Excel Automation Consultant.",
+      "title": "Rail Engineering Change (ECR) Analytics & VBA Automation Suite",
+      "resultHeadline": "4 linked Excel/VBA systems (16 sheets, 72 pivots) saving 3+ hours/day and eliminating missed trial deadlines",
+      "role": "Excel Automation Consultant for a National Rail & Mobility Operator (GCC) — architected the 4-system VBA suite, OLAP Pivot data model, 6-gate compliance workflow, and automated Gantt & PDF reporting.",
       "timeframe": "Feb 2025 – Jun 2025",
-      "problem": "Engineering and operations teams tracked ECRs, root-cause analyses, assets, and attendance in fragmented manual spreadsheets, leading to entry errors and missed deadlines.",
-      "dataChallenge": "Four engineering teams needed a zero-install, auditable workflow inside Microsoft Excel that enforced strict field validation without slowing daily updates.",
+      "problem": "Engineering and operations teams at a National Rail & Mobility Operator (GCC) managed rolling-stock Engineering Change Requests (ECRs), trial plans, root-cause analyses (RCA), assets, and team attendance across fragmented manual spreadsheets — causing entry errors, version conflicts, and missed trial deadlines during a 68% fleet modernization surge.",
+      "dataChallenge": "Four engineering teams needed a zero-install, auditable workflow inside Microsoft Excel capable of enforcing a mandatory 6-gate compliance checklist (ECR Report, ECC Worksheet, Hazard Checklist, Trial Plan, ECR Checklist, Approval Form) and tracking post-approval trials without slowing daily updates.",
       "approach": [
-        "Built custom VBA user forms with validated dropdowns to eliminate manual data-entry errors.",
-        "Created an ECR tracker with an automated Gantt chart, color-coded overdue alerts, and a one-click PDF daily dashboard.",
-        "Consolidated RCA tracking, asset task management, and attendance into structured, auditable records across all 4 teams."
+        "VBA Input & Governance Layer: Built 4 custom VBA UserForms backed by 65 dynamic named ranges to replace direct cell editing across 4 structured tables (ECR Register, Active ECR Pipeline, Trial Plan Post-Activities, and Timestamped Audit Log).",
+        "OLAP Pivot & Formula Architecture: Engineered a 16-sheet workbook with 72 linked PivotTables, GETPIVOTDATA OLAP measures, 15 live charts, and target-vs-actual closeout formulas across 5 executive dashboards and single-ECR Project Cards.",
+        "Automated 52-Week Gantt & Overdue Alerts: Implemented dynamic Gantt timelines and startup VBA overdue reminder dialogs covering ~18 scaled active fleet trials across Region North (Depot A, 87.1% volume) and Region East (Depot B, 12.9%).",
+        "4-System Suite & 1-Click PDF Pack: Unified ECR/Trial management with RCA tracking, asset task logs, and team attendance across 4 engineering teams, adding one-click daily PDF executive dashboard exports."
       ],
-      "results": "Replaced manual tracking across <strong>4</strong> engineering teams, cut daily management reporting time by an estimated <strong>3+ hours/day</strong>, and eliminated missed project deadlines.",
-      "whatNext": ""
+      "results": "Replaced manual tracking across <strong>4</strong> engineering teams, cut daily management reporting time by an estimated <strong>3+ hours/day</strong>, enforced <strong>100% 6-gate compliance</strong> across <strong>~95</strong> scaled ECRs (<strong>65%</strong> verified closure, <strong>65%</strong> rolling-stock modifications, <strong>24%</strong> elevated-risk Major/Significant reviews), and eliminated missed trial-plan deadlines.",
+      "whatNext": "Connect the workbook's structured tables to SharePoint/Power Automate for automated email approval reminders and publish the 72-pivot analytical model to Power BI Service for real-time corridor reliability tracking."
     },
     "de": {
-      "title": "SAR — Excel-Automatisierungssuite",
-      "resultHeadline": "4 verknüpfte VBA-Systeme sparen geschätzt über 3 Stunden pro Tag im Reporting",
-      "role": "Ich konzipierte und entwickelte alle vier Excel/VBA-Betriebssysteme als Excel Automation Consultant.",
+      "title": "Rail Engineering Change (ECR) Analytics & VBA-Automatisierungssuite",
+      "resultHeadline": "4 verknüpfte Excel/VBA-Systeme (16 Blätter, 72 Pivots) sparen >3 Std./Tag und eliminieren verpasste Trial-Fristen",
+      "role": "Excel Automation Consultant für einen Nationalen Schienen- und Mobilitätsbetreiber (GCC) — Entwicklung der 4-System-VBA-Suite, des OLAP-Pivot-Datenmodells, der 6-Gate-Compliance und der Gantt-/PDF-Automatisierung.",
       "timeframe": "Feb. 2025 – Jun. 2025",
-      "problem": "Engineering- und Betriebsteams verwalteten ECRs, Ursachenanalysen, Anlagenaufgaben und Anwesenheiten in verstreuten manuellen Tabellen — mit Eingabefehlern und verpassten Fristen als Folge.",
-      "dataChallenge": "Vier Engineering-Teams benötigten einen nachvollziehbaren Workflow direkt in Microsoft Excel mit strenger Eingabevalidierung ohne zusätzliche Software.",
+      "problem": "Engineering- und Betriebsteams eines Nationalen Schienen- und Mobilitätsbetreibers (GCC) verwalteten Engineering Change Requests (ECRs) für Schienenfahrzeuge, Trial-Pläne, Ursachenanalysen (RCA), Anlagenaufgaben und Anwesenheiten in verstreuten manuellen Tabellen — mit Eingabefehlern und verpassten Fristen während eines 68-%-Modernisierungsschubs.",
+      "dataChallenge": "Vier Engineering-Teams benötigten einen nachvollziehbaren Workflow direkt in Microsoft Excel ohne Zusatzsoftware, der eine verpflichtende 6-Gate-Compliance-Prüfung (ECR-Bericht, ECC-Arbeitsblatt, Gefahren-Checkliste, Trial-Plan, ECR-Checkliste, Freigabeformular) durchsetzt.",
       "approach": [
-        "Entwicklung benutzerdefinierter VBA-Eingabeformulare mit validierten Auswahllisten zur Vermeidung von Eingabefehlern.",
-        "Aufbau eines ECR-Trackers mit automatischem Gantt-Zeitplan, farbcodierten Überfälligkeitswarnungen und 1-Klick-PDF-Tagesdashboard.",
-        "Zusammenführung von RCA-Tracking, Aufgaben- und Anwesenheitsdaten für 4 Teams in strukturierte, prüfbare Protokolle."
+        "VBA-Eingabe- & Governance-Schicht: Entwicklung von 4 benutzerdefinierten VBA-Formularen mit 65 dynamischen benannten Bereichen für 4 strukturierte Tabellen (ECR-Register, aktive ECR-Pipeline, Trial-Plan-Nachverfolgung und zeitgestempeltes Änderungsprotokoll).",
+        "OLAP-Pivot- & Formelarchitektur: Aufbau einer 16-Blatt-Arbeitsmappe mit 72 verknüpften PivotTables, GETPIVOTDATA-OLAP-Kennzahlen, 15 Live-Diagrammen und Soll-Ist-Abschlussformeln für 5 Dashboards und Einzel-Projektkarten.",
+        "Automatisierter 52-Wochen-Gantt & Warnungen: Dynamische Gantt-Zeitpläne und VBA-Überfälligkeitserinnerungen für ~18 skalierte aktive Flotten-Trials in Region Nord (Depot A, 87,1 % Volumen) und Region Ost (Depot B, 12,9 %).",
+        "4-System-Suite & 1-Klick-PDF-Reporting: Zusammenführung von ECR/Trial-Management, RCA-Tracking, Anlagenaufgaben und Anwesenheiten über 4 Engineering-Teams inklusive 1-Klick-PDF-Tagesdashboard."
       ],
-      "results": "Vollständige Ablösung manueller Listen in <strong>4</strong> Teams, geschätzte Zeitersparnis von über <strong>3 Stunden</strong> täglich im Management-Reporting und keine verpassten Projektfristen mehr.",
-      "whatNext": ""
+      "results": "Vollständige Ablösung manueller Listen in <strong>4</strong> Engineering-Teams, geschätzte Zeitersparnis von über <strong>3 Stunden täglich</strong> im Management-Reporting, <strong>100 % 6-Gate-Compliance</strong> über <strong>~95</strong> skalierte ECRs (<strong>65 %</strong> geprüfte Abschlüsse, <strong>65 %</strong> Fahrzeugmodifikationen, <strong>24 %</strong> risikorelevante Major-/Significant-Prüfungen) und null verpasste Trial-Plan-Fristen.",
+      "whatNext": "Anbindung der strukturierten Tabellen an SharePoint/Power Automate für automatisierte Freigabe-Erinnerungen sowie Veröffentlichung des 72-Pivot-Modells in Power BI Service."
     }
   },
   {
