@@ -154,7 +154,7 @@
           <a class="btn btn-secondary" href="{{ project.githubUrl }}" target="_blank" rel="noopener noreferrer">GitHub &rarr;</a>
         {% endif %}
         {% for link in project.links %}
-          <a class="btn btn-secondary" href="{{ link.url }}" target="_blank" rel="noopener noreferrer">{{ link.label }} &rarr;</a>
+          <a class="btn btn-secondary" href="{{ link.url }}" target="_blank" rel="noopener noreferrer">{{ link.labelDe if (lang == "de" and link.labelDe) else link.label }} &rarr;</a>
         {% endfor %}
       </div>
     </section>

@@ -18,10 +18,10 @@
     "webp480": "/assets/images/projects/sql-user-journey/user-journey-480.webp"
   },
   "/assets/images/projects/sales-analytics-powerbi/3.png": {
-    "w": 1255,
-    "webp960": "/assets/images/projects/sales-analytics-powerbi/3-960.webp",
-    "h": 720,
-    "webp480": "/assets/images/projects/sales-analytics-powerbi/3-480.webp"
+    "w": 1067,
+    "h": 802,
+    "webp480": "/assets/images/projects/sales-analytics-powerbi/3-480.webp",
+    "webp960": "/assets/images/projects/sales-analytics-powerbi/3-960.webp"
   },
   "/assets/images/projects/confidential/powerbi.png": {
     "w": 1024,
@@ -274,5 +274,11 @@
     "h": 1692,
     "webp480": "/assets/images/projects/apex-commerce/4-480.webp",
     "webp960": "/assets/images/projects/apex-commerce/4-960.webp"
+  },
+  "/assets/images/projects/sales-analytics-powerbi/4.png": {
+    "w": 1022,
+    "h": 772,
+    "webp480": "/assets/images/projects/sales-analytics-powerbi/4-480.webp",
+    "webp960": "/assets/images/projects/sales-analytics-powerbi/4-960.webp"
   }
 }

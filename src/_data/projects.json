@@ -230,47 +230,53 @@
     "ready": true,
     "domain": "Sales",
     "domainDe": "Vertrieb",
-    "tools": ["Power BI", "DAX", "Star Schema"],
+    "tools": ["Power BI", "DAX", "Star Schema", "RLS"],
     "filterTools": ["power bi"],
     "legacySkills": ["power bi", "dashboard design", "data modeling", "etl processes", "reporting"],
     "isClientProject": false,
     "images": [
-      { "src": "/assets/images/projects/sales-analytics-powerbi/1.jpg", "alt": "Power BI Global Sales Analysis dashboard with interactive country tooltip and YoY growth", "altDe": "Power-BI-Dashboard zur globalen Vertriebsanalyse mit Länder-Tooltip und YoY-Wachstum" },
-      { "src": "/assets/images/projects/sales-analytics-powerbi/2.png", "alt": "Power BI Global Sales Analysis map and product color breakdown", "altDe": "Power-BI-Vertriebsanalyse: Weltkarte und Produktaufteilung nach Farbe" },
-      { "src": "/assets/images/projects/sales-analytics-powerbi/3.png", "alt": "Power BI Top Selling Products table and daily stacked bar chart", "altDe": "Power-BI-Ansicht der umsatzstärksten Produkte mit Tagesvergleich" }
+      { "src": "/assets/images/projects/sales-analytics-powerbi/2.png", "alt": "Global Sales Analysis Power BI Overview: country map, color sales table (60,339 items sold), and currency/region slicers", "altDe": "Globale Vertriebsanalyse in Power BI (Übersicht): Weltkarte, Umsatz nach Produktfarbe (60.339 Stück) und Währungs-/Regionsfilter" },
+      { "src": "/assets/images/projects/sales-analytics-powerbi/3.png", "alt": "Global Sales Analysis Power BI Top Selling Products page: product performance table (60,339 units) and daily sales trend chart", "altDe": "Globale Vertriebsanalyse in Power BI (Top-Produkte): Produkt-Ranking (60.339 Stück) und täglicher Absatzverlauf" },
+      { "src": "/assets/images/projects/sales-analytics-powerbi/4.png", "alt": "Power BI Star Schema data model linking factInternetSales with 6 dimension and ECB exchange rate tables", "altDe": "Power-BI-Star-Schema-Datenmodell mit factInternetSales sowie 6 Dimensions- und EZB-Wechselkurstabellen" }
     ],
-    "links": [],
-    "githubUrl": "",
-    "liveDashboardUrl": "",
+    "links": [
+      {
+        "label": "Executive Deck (PDF)",
+        "labelDe": "Präsentation (PDF)",
+        "url": "https://github.com/MahmoudElMahdi/global-sales-analysis/blob/main/presentation/Global_Sales_Executive_Deck.pdf"
+      }
+    ],
+    "githubUrl": "https://github.com/MahmoudElMahdi/global-sales-analysis",
+    "liveDashboardUrl": "https://app.powerbi.com/view?r=eyJrIjoiNTY4YmZmYTEtYjFjOS00YTYwLTkxZWMtMmE2MTMzZmM5Nzc4IiwidCI6IjFjMDczMzM0LWM0M2QtNGY2NC1hZjY1LWI3MmM2Y2UwMGI0MCJ9",
     "en": {
-      "title": "Sales Analytics Dashboard (Power BI)",
-      "resultHeadline": "Unified multi-currency sales, target tracking, and product KPIs in Power BI",
-      "role": "I built the ETL pipeline, star-schema data model, DAX measures, and multi-page Power BI report.",
-      "timeframe": "",
-      "problem": "Sales leadership lacked a single interactive view of regional performance, YoY growth, and top-selling products across currencies and regions.",
-      "dataChallenge": "Multi-currency transactions and product hierarchies needed clean dimensional modeling so slicers and custom tooltips stayed fast and accurate.",
+      "title": "Global Sales Analysis — Multi-Currency Power BI Dashboard",
+      "resultHeadline": "Unified €25.41M EUR-normalized revenue, €10.47M gross profit (41.19% margin), and +188.65% YoY growth across 6 markets",
+      "role": "I architected the Star Schema data model, 27 DAX measures with Time Intelligence Calculation Groups, dynamic ECB multi-currency conversion, and 6-market RLS security.",
+      "timeframe": "Dec 2010 – Jan 2014",
+      "problem": "Global sales leadership lacked a single interactive view of multi-currency revenue, gross margin, regional concentration, and product profitability across six international markets.",
+      "dataChallenge": "Transactions spanning six currencies (AUD, CAD, DEM, EUR, GBP, USD) required dynamic ECB spot-rate normalization, clean dimensional modeling, and market-level Row-Level Security without sacrificing slicer speed.",
       "approach": [
-        "Modeled sales, customer, geography, and product tables into a star schema via Power Query ETL.",
-        "Authored DAX measures for Total Sales, YoY Growth %, Target vs. Actual gauges, and Top-N product rankings.",
-        "Designed a 2-page interactive report with currency/region slicers and hover drill-through tooltips by country."
+        "Built a Kimball Star Schema (factInternetSales + 6 dimension/rate tables) with dynamic ECB spot-rate multi-currency conversion across AUD, CAD, DEM, EUR, GBP, and USD.",
+        "Authored 27 DAX measures and a Time Intelligence Calculation Group for EUR-normalized revenue, gross profit, margin %, AOV, YoY growth, and on-time delivery tracking.",
+        "Implemented a 6-market Row-Level Security (RLS) architecture for regional governance, paired with an RLS-free public build for interactive Power BI Publish to Web sharing."
       ],
-      "results": "Delivered instant self-service visibility across <strong>$25.4M</strong> in tracked sales, <strong>60K+</strong> units sold, and product-level profitability trends.",
-      "whatNext": ""
+      "results": "Tracked <strong>€25.41M</strong> Total Revenue and <strong>€10.47M</strong> Gross Profit (<strong>41.19%</strong> margin) across <strong>60,339</strong> units, <strong>27,600</strong> orders, and <strong>18,479</strong> active customers (<strong>€920.65</strong> AOV; <strong>99.995%</strong> on-time delivery). Captured <strong>+188.65%</strong> YoY growth in 2013 (<strong>€14.49M</strong>, peaking at <strong>€1.67M</strong> in Dec 2013). Surfaced regional mix — North America <strong>41.29%</strong> (<strong>€10.49M</strong>, with <strong>99.77%</strong> of US sales concentrated in Southwest &amp; Northwest), Europe <strong>35.54%</strong> (<strong>€9.03M</strong>, highest AOV in UK at <strong>€1,279</strong> and Germany at <strong>€1,123</strong>), Pacific <strong>23.17%</strong> (<strong>€5.89M</strong>) — and product mix led by <strong>Mountain-200</strong> (<strong>27.65%</strong> of revenue, <strong>€7.03M</strong> at <strong>45.60%</strong> margin) alongside <strong>Accessories</strong> (<strong>47.93%</strong> of unit volume, <strong>28,919</strong> units at <strong>62.60%</strong> margin).",
+      "whatNext": "Automate daily ECB FX rate ingestion and add regional demand-forecasting benchmarks for underpenetrated US territories."
     },
     "de": {
-      "title": "Vertriebs-Analytics-Dashboard (Power BI)",
-      "resultHeadline": "Einheitliche Vertriebs-, Ziel- und Produkt-KPIs über mehrere Währungen in Power BI",
-      "role": "Ich entwickelte die ETL-Pipeline, das Star-Schema-Datenmodell, DAX-Measures und den mehrseitigen Power-BI-Bericht.",
-      "timeframe": "",
-      "problem": "Der Vertriebsleitung fehlte eine zentrale, interaktive Übersicht zu regionaler Umsatzentwicklung, Vorjahreswachstum und Top-Produkten über mehrere Währungen hinweg.",
-      "dataChallenge": "Mehrwährungstransaktionen und Produkthierarchien erforderten ein sauberes dimensionales Modell für schnelle Slicer und dynamische Tooltips.",
+      "title": "Globale Vertriebsanalyse — Mehrwährungs-Power-BI-Dashboard",
+      "resultHeadline": "25,41 Mio. € EUR-normalisierter Umsatz, 10,47 Mio. € Bruttogewinn (41,19 % Marge) und +188,65 % YoY-Wachstum über 6 Märkte",
+      "role": "Ich entwarf das Star-Schema-Datenmodell, 27 DAX-Measures mit Time-Intelligence-Calculation-Group, dynamische EZB-Währungsumrechnung und 6-Märkte-RLS.",
+      "timeframe": "Dez. 2010 – Jan. 2014",
+      "problem": "Der globalen Vertriebsleitung fehlte eine einheitliche, interaktive Sicht auf Mehrwährungsumsätze, Bruttomargen, regionale Konzentration und Produktprofitabilität über sechs internationale Märkte.",
+      "dataChallenge": "Transaktionen in sechs Währungen (AUD, CAD, DEM, EUR, GBP, USD) erforderten eine dynamische EZB-Kassakurs-Normalisierung, ein sauberes dimensionales Modell und marktspezifische Row-Level Security bei gleichzeitig schnellen Slicern.",
       "approach": [
-        "Aufbau eines Star-Schema-Datenmodells aus Vertriebs-, Kunden-, Regions- und Produktdaten mit Power Query.",
-        "Erstellung von DAX-Measures für Gesamtumsatz, YoY-Wachstum, Soll-Ist-Vergleich und Top-N-Produkt-Rankings.",
-        "Gestaltung eines zweiseitigen interaktiven Berichts mit Währungs-/Regionsfiltern und Länder-Tooltips."
+        "Aufbau eines Kimball Star Schemas (factInternetSales + 6 Dimensions-/Kurstabellen) mit dynamischer EZB-Mehrwährungsumrechnung für AUD, CAD, DEM, EUR, GBP und USD.",
+        "Entwicklung von 27 DAX-Measures und einer Time-Intelligence-Calculation-Group für EUR-normalisierten Umsatz, Bruttogewinn, Marge, AOV, YoY-Wachstum und Liefertreue.",
+        "Umsetzung einer 6-Märkte-Row-Level-Security-Architektur (RLS) für regionale Zugriffssteuerung sowie eines RLS-freien öffentlichen Builds für Power BI Publish to Web."
       ],
-      "results": "Schnelle Self-Service-Transparenz über <strong>25,4 Mio. $</strong> Umsatzvolumen, über <strong>60.000</strong> verkaufte Einheiten und Produkt-Trends.",
-      "whatNext": ""
+      "results": "Auswertung von <strong>25,41 Mio. €</strong> Gesamtumsatz und <strong>10,47 Mio. €</strong> Bruttogewinn (<strong>41,19 %</strong> Marge) über <strong>60.339</strong> Einheiten, <strong>27.600</strong> Bestellungen und <strong>18.479</strong> aktive Kunden (<strong>920,65 €</strong> AOV; <strong>99,995 %</strong> pünktliche Lieferung). Nachweis von <strong>+188,65 %</strong> YoY-Wachstum in 2013 (<strong>14,49 Mio. €</strong>, Höchstwert <strong>1,67 Mio. €</strong> im Dez. 2013). Regionale Verteilung: Nordamerika <strong>41,29 %</strong> (<strong>10,49 Mio. €</strong>; <strong>99,77 %</strong> des US-Umsatzes im Südwesten &amp; Nordwesten), Europa <strong>35,54 %</strong> (<strong>9,03 Mio. €</strong>; höchster AOV in UK mit <strong>1.279 €</strong> und Deutschland mit <strong>1.123 €</strong>), Pazifik <strong>23,17 %</strong> (<strong>5,89 Mio. €</strong>). Produktmix angeführt von <strong>Mountain-200</strong> (<strong>27,65 %</strong> Umsatzanteil, <strong>7,03 Mio. €</strong> bei <strong>45,60 %</strong> Marge) sowie <strong>Accessories</strong> (<strong>47,93 %</strong> Absatzvolumen, <strong>28.919</strong> Einheiten bei <strong>62,60 %</strong> Marge).",
+      "whatNext": "Automatisierter täglicher Abruf von EZB-Wechselkursen sowie regionale Nachfrageprognosen für unterdurchschnittlich erschlossene US-Regionen."
     }
   },
   {
