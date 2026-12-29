@@ -549,31 +549,62 @@
   {
     "slug": "big-mart-sales",
     "featured": false,
+    "hasDeCaseStudy": true,
     "ready": true,
     "domain": "Sales",
     "domainDe": "Vertrieb",
-    "tools": ["Power BI", "DAX", "Power Query"],
+    "tools": ["Power BI", "DAX", "Power Query", "PBIP"],
     "filterTools": ["power bi"],
     "legacySkills": ["power bi", "etl processes", "data modeling", "dashboard design"],
     "isClientProject": false,
+    "portfolioNote": {
+      "en": "Retail portfolio case study audited against the PBIP semantic model and 8,523 historical transactions.",
+      "de": "Einzelhandels-Fallstudie, geprüft gegen das PBIP-Semantikmodell und 8.523 historische Transaktionen."
+    },
     "images": [
-      { "src": "/assets/images/projects/big-mart-sales/1.jpeg", "alt": "Big Mart Sales Power BI dashboard overview" },
-      { "src": "/assets/images/projects/big-mart-sales/2.jpeg", "alt": "Big Mart Sales outlet comparison view" }
+      { "src": "/assets/images/projects/big-mart-sales/1.jpeg", "alt": "BigMart Sales Power BI Main Insights: $18.59M Total Sales, category revenue bar chart, Avg Sales vs. SKU count quadrant scatter, and establishment-year trend", "altDe": "BigMart Sales Power BI (Hauptübersicht): 18,59 Mio. $ Gesamtumsatz, Kategorie-Umsatz, Quadrant-Analyse (Durchschnittsumsatz vs. Artikelanzahl) und Jahresverlauf" },
+      { "src": "/assets/images/projects/big-mart-sales/2.jpeg", "alt": "BigMart Sales Power BI Detailed Insights: outlet-by-outlet comparison (OUT027 leading at $3,694 avg), fat content, outlet type, size, location tier, and weight scatter", "altDe": "BigMart Sales Power BI (Detailanalyse): Filialvergleich (OUT027 führend mit 3.694 $ Ø), Fettgehalt, Filialtyp, Größe, Standort-Tier und Gewichtsanalyse" }
     ],
     "links": [
-      { "label": "Report", "url": "https://mavenshowcase.com/project/23470" },
-      { "label": "GitHub", "url": "https://github.com/MahmoudElMahdi/CognoRise-InfoTech-Internship-Projects/tree/main/Project%203%20-%20BIGMART%20SALES%20DATA" }
+      {
+        "label": "Executive Report (PDF)",
+        "labelDe": "Analysebericht (PDF)",
+        "url": "/assets/docs/BigMart_Executive_Report.pdf"
+      }
     ],
+    "githubUrl": "https://github.com/MahmoudElMahdi/bigmart-sales-analysis",
+    "liveDashboardUrl": "https://app.powerbi.com/view?r=eyJrIjoiMTAzOTA1ZmItYjA4NC00N2JlLWE2ODYtOWNmNzk3Yjc4ZjM5IiwidCI6IjFjMDczMzM0LWM0M2QtNGY2NC1hZjY1LWI3MmM2Y2UwMGI0MCJ9",
     "en": {
-      "title": "Big Mart Sales Dashboard",
-      "resultHeadline": "Store-level sales comparison and revenue driver analysis in Power BI",
-      "problem": "Inability to pinpoint sales trends and revenue drivers across disparate retail outlets.",
-      "approach": ["Performed Power Query data cleansing, DAX calculations, and an interactive outlet comparison matrix in Power BI."],
-      "results": "Enabled store-level sales performance comparison across retail outlets."
+      "title": "BigMart Retail Sales & Outlet Performance Analysis (Power BI)",
+      "resultHeadline": "Analyzed $18.59M across 10 outlets and 1,559 SKUs, pinpointing OUT027 ($3,694 avg) and MRP (r = +0.57) as top revenue drivers",
+      "role": "I built the Power Query ETL pipeline, PBIP semantic model, DAX measures, 2-page interactive Power BI report, and audited executive PDF report.",
+      "timeframe": "",
+      "problem": "Retail category and store operations teams lacked unified visibility into why revenue varied dramatically across 10 BigMart outlets, which product categories delivered high per-item velocity versus shelf bloat, and how pricing (MRP) and store format influenced store throughput.",
+      "dataChallenge": "The combined 14,204-row Train/Test catalog (8,523 historical Train transactions + 5,681 Test rows) contained 5 inconsistent Item_Fat_Content labels (Low Fat, LF, low fat, Regular, reg), 2,410 missing Outlet_Size values in Train (OUT010, OUT017, OUT045), and 526 zero-visibility records requiring careful separation of row counts from true Train sales averages.",
+      "approach": [
+        "Power Query ETL & PBIP Semantic Modeling: Consolidated Train (8,523 rows) and Test (5,681 rows) in Power BI Desktop Developer Mode (PBIP), normalizing fat-content categories and flagging missing outlet-size attributes as Unspecified.",
+        "DAX KPI & Quadrant Analytics: Authored DAX measures for Total Sales ($18.59M), Average Sales ($2,181.29), and category count vs. velocity quadrant benchmarking across all 16 product types.",
+        "2-Page Interactive Executive Design: Built synchronized slicers for Sales Year, Outlet ID, Outlet Type, Outlet Size, and Location Tier across Main Insights and Detailed Insights pages.",
+        "Data-Quality & Metric Audit: Audited every KPI against Train.csv to correct legacy row-count vs. average-sales confusion and published a 3-page Executive Report PDF with actionable retail recommendations."
+      ],
+      "results": "Uncovered <strong>$18.59M</strong> in total sales across <strong>10</strong> outlets and <strong>1,559</strong> SKUs (<strong>$2,181</strong> avg; <strong>$1,794</strong> median). Identified <strong>OUT027</strong> (Supermarket Type 3, Medium, Tier 3) as the flagship outlier generating <strong>$3.45M</strong> (<strong>18.6%</strong> of revenue) at <strong>$3,694</strong> avg velocity (<strong>10.9×</strong> higher than Grocery Stores at <strong>$340</strong>), while <strong>Supermarket Type 1</strong> scaled to <strong>$12.92M</strong> (<strong>69.5%</strong> share). Highlighted <strong>Tier 2</strong> as the highest-velocity city tier (<strong>$2,324</strong> avg), <strong>Fruits &amp; Vegetables</strong> (<strong>$2.82M</strong>) and <strong>Snack Foods</strong> (<strong>$2.73M</strong>) as core anchors, <strong>Starchy Foods</strong> (<strong>$2,374</strong> avg) and <strong>Seafood</strong> (<strong>$2,326</strong> avg) as high-velocity niche gems, and <strong>Item_MRP</strong> (<strong>r = +0.57</strong>) as the strongest numeric sales driver.",
+      "whatNext": "Replicate OUT027's Medium/Tier-2/3 assortment mix, bundle high-velocity niche categories (Starchy Foods, Seafood) with anchor produce/snacks, rationalize low-MRP Grocery Store SKUs, and enforce upstream POS master-data validation."
     },
     "de": {
-      "title": "Big Mart Sales Dashboard",
-      "resultHeadline": "Filialvergleich und Umsatztreiber-Analyse in Power BI"
+      "title": "BigMart Einzelhandels- & Filialumsatzanalyse (Power BI)",
+      "resultHeadline": "18,59 Mio. $ Umsatz über 10 Filialen und 1.559 SKUs analysiert — OUT027 (3.694 $ Ø) und MRP (r = +0,57) als Haupttreiber identifiziert",
+      "role": "Ich entwickelte die Power-Query-ETL-Pipeline, das PBIP-Semantikmodell, DAX-Kennzahlen, den 2-seitigen interaktiven Power-BI-Bericht sowie den geprüften Executive-PDF-Bericht.",
+      "timeframe": "",
+      "problem": "Kategorie- und Filialteams fehlte eine einheitliche Sicht darauf, warum die Umsätze über 10 BigMart-Filialen stark schwankten, welche Produktkategorien hohe Stückgeschwindigkeiten gegenüber Regalüberhang erzielten und wie Preisgestaltung (MRP) sowie Filialformat den Umsatz steuerten.",
+      "dataChallenge": "Der kombinierte 14.204-Zeilen-Katalog (8.523 historische Train-Transaktionen + 5.681 Test-Zeilen) enthielt 5 uneinheitliche Fettgehalts-Bezeichnungen (Low Fat, LF, low fat, Regular, reg), 2.410 fehlende Outlet_Size-Werte (OUT010, OUT017, OUT045) und 526 Null-Sichtbarkeits-Einträge — zudem mussten Zeilenzahlen sauber von echten Train-Durchschnittsumsätzen getrennt werden.",
+      "approach": [
+        "Power-Query-ETL & PBIP-Semantikmodell: Zusammenführung von Train (8.523 Zeilen) und Test (5.681 Zeilen) im Power BI Developer Mode (PBIP), Vereinheitlichung der Fettgehalts-Kategorien und Ausweisung fehlender Filialgrößen.",
+        "DAX-KPIs & Quadranten-Analyse: Entwicklung von DAX-Measures für Gesamtumsatz (18,59 Mio. $), Durchschnittsumsatz (2.181,29 $) sowie Kategorie-Geschwindigkeit vs. Artikelanzahl über alle 16 Warengruppen.",
+        "2-seitiges interaktives Dashboard: Aufbau synchronisierter Slicer für Eröffnungsjahr, Filiale, Filialtyp, Größe und Standort-Tier über Haupt- und Detailansicht.",
+        "Datenqualitäts- & Kennzahlen-Audit: Abgleich aller Kennzahlen gegen Train.csv zur Bereinigung früherer Verwechslungen von Artikelanzahl und Durchschnittsumsatz inklusive Erstellung eines 3-seitigen Analyseberichts (PDF)."
+      ],
+      "results": "Auswertung von <strong>18,59 Mio. $</strong> Gesamtumsatz über <strong>10</strong> Filialen und <strong>1.559</strong> SKUs (<strong>2.181 $</strong> Ø; <strong>1.794 $</strong> Median). <strong>OUT027</strong> (Supermarket Type 3, Medium, Tier 3) erwirtschaftete als Spitzenreiter <strong>3,45 Mio. $</strong> (<strong>18,6 %</strong> des Gesamtumsatzes) bei <strong>3.694 $</strong> Ø-Umsatz (<strong>10,9×</strong> höher als Grocery Stores mit <strong>340 $</strong>), während <strong>Supermarket Type 1</strong> <strong>12,92 Mio. $</strong> (<strong>69,5 %</strong> Anteil) skalierte. Nachgewiesen wurden <strong>Tier 2</strong> als geschwindigkeitsstärkste Standortklasse (<strong>2.324 $</strong> Ø), <strong>Fruits &amp; Vegetables</strong> (<strong>2,82 Mio. $</strong>) und <strong>Snack Foods</strong> (<strong>2,73 Mio. $</strong>) als Umsatzanker, <strong>Starchy Foods</strong> (<strong>2.374 $</strong> Ø) und <strong>Seafood</strong> (<strong>2.326 $</strong> Ø) als margenstarke Nischen sowie der Listenpreis <strong>Item_MRP</strong> (<strong>r = +0,57</strong>) als stärkster numerischer Umsatztreiber.",
+      "whatNext": "Übertragung des Sortimentsmixes von OUT027 auf Medium-/Tier-2/3-Standorte, Bündelung wachstumsstarker Nischen (Starchy Foods, Seafood) mit Ankergruppen, Straffung langsamer Grocery-Store-SKUs und vorgelagerte POS-Stammdatenvalidierung."
     }
   },
   {

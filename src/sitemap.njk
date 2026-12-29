@@ -27,7 +27,7 @@ eleventyExcludeFromCollections: true
     <xhtml:link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ pair.en }}"/>
   </url>
 {% endfor %}
-{% for p in featuredProjectsList %}
+{% for p in deCaseStudies %}
   <url>
     <loc>{{ site.url }}/projects/{{ p.slug }}/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="{{ site.url }}/projects/{{ p.slug }}/"/>
@@ -42,7 +42,7 @@ eleventyExcludeFromCollections: true
   </url>
 {% endfor %}
 {% for p in readyProjects %}
-  {% if not p.featured %}
+  {% if not p.featured and not p.hasDeCaseStudy %}
   <url>
     <loc>{{ site.url }}/projects/{{ p.slug }}/</loc>
   </url>

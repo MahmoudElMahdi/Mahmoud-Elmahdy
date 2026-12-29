@@ -11,6 +11,6 @@ eleventyComputed:
   pageTitle: "{{ project.en.title }} — {{ site.name }}"
   pageDesc: "{{ project.en.resultHeadline }}"
   altEn: "/projects/{{ project.slug }}/"
-  altDe: "{% if project.featured %}/de/projects/{{ project.slug }}/{% else %}/de/projects/{% endif %}"
+  altDe: "{% if project.featured or project.hasDeCaseStudy %}/de/projects/{{ project.slug }}/{% else %}/de/projects/{% endif %}"
 ---
 {% include "pages/case-study-body.njk" %}

@@ -2,7 +2,7 @@
 {% set t = de if lang == "de" else en %}
 {% set prefix = "/de" if lang == "de" else "" %}
 {% set copy = project.de if (lang == "de" and project.de) else project.en %}
-{% set navList = featuredProjectsList if lang == "de" else readyProjects %}
+{% set navList = deCaseStudies if lang == "de" else readyProjects %}
 
 {% set prevProj = null %}
 {% set nextProj = null %}

@@ -1,4 +1,5 @@
 {% from "partials/picture.njk" import responsiveImg %}
+{% from "partials/project-actions.njk" import projectActions %}
 {% set t = de if lang == "de" else en %}
 {% set prefix = "/de" if lang == "de" else "" %}
 {% set featured = projects | featuredProjects %}
@@ -89,35 +90,7 @@
                   {% endif %}
                 {% endfor %}
               </ul>
-              {% set hasCardActions = p.liveDashboardUrl or p.githubUrl or (p.links and p.links.length) %}
-              {% if hasCardActions %}
-              <div class="project-card-actions">
-                {% if p.liveDashboardUrl %}
-                <a class="btn btn-primary btn-sm" href="{{ p.liveDashboardUrl }}" target="_blank" rel="noopener noreferrer">
-                  {{ t.caseStudy.liveDashboard }}
-                  <svg class="btn-icon-ext" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-                </a>
-                {% endif %}
-                {% if p.githubUrl %}
-                <a class="btn {% if not p.liveDashboardUrl %}btn-primary{% else %}btn-secondary{% endif %} btn-sm" href="{{ p.githubUrl }}" target="_blank" rel="noopener noreferrer">
-                  GitHub
-                  {% if not p.liveDashboardUrl %}
-                  <svg class="btn-icon-ext" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-                  {% else %}&rarr;{% endif %}
-                </a>
-                {% endif %}
-                {% for link in p.links %}
-                {% set linkLabel = link.labelDe if (lang == "de" and link.labelDe) else link.label %}
-                {% set isPrimary = (not p.liveDashboardUrl) and (not p.githubUrl) and loop.first %}
-                <a class="btn {% if isPrimary %}btn-primary{% else %}btn-secondary{% endif %} btn-sm" href="{{ link.url }}" target="_blank" rel="noopener noreferrer">
-                  {{ linkLabel }}
-                  {% if isPrimary %}
-                  <svg class="btn-icon-ext" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-                  {% else %}&rarr;{% endif %}
-                </a>
-                {% endfor %}
-              </div>
-              {% endif %}
+              {{ projectActions(p, t, lang) }}
               <span class="project-card-cta" aria-hidden="true">{{ t.caseStudy.readCaseStudy }} &rarr;</span>
             </div>
           </div>
@@ -143,12 +116,12 @@
           <div class="more-project-main">
             <div class="more-project-head">
               <span class="chip chip-domain" data-domain-badge="{{ p.domain | lower }}">{{ p.domainDe if lang == "de" else p.domain }}</span>
-              {% if lang == "de" %}
+              {% if lang == "de" and not p.hasDeCaseStudy %}
                 <span class="chip" lang="en">{{ t.caseStudy.detailsInEnglish }}</span>
               {% endif %}
             </div>
             <h3 class="more-project-title">
-              <a class="card-link" href="/projects/{{ p.slug }}/">{{ copy.title }}</a>
+              <a class="card-link" href="{% if lang == 'de' and p.hasDeCaseStudy %}/de{% endif %}/projects/{{ p.slug }}/">{{ copy.title }}</a>
             </h3>
             <p class="more-project-result">{{ copy.resultHeadline }}</p>
           </div>
@@ -160,6 +133,7 @@
                 {% endif %}
               {% endfor %}
             </ul>
+            {{ projectActions(p, t, lang) }}
             <span class="project-card-cta" aria-hidden="true">{{ t.caseStudy.readCaseStudy }} &rarr;</span>
           </div>
         </article>

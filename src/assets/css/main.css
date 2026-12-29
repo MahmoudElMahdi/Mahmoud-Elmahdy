@@ -2199,6 +2199,9 @@ p {
     align-items: flex-end;
     flex-shrink: 0;
   }
+  .more-project-meta .project-card-actions {
+    justify-content: flex-end;
+  }
 }
 
 .github-cta-card {
