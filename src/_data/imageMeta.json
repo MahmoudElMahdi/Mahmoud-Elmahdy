@@ -1,10 +1,4 @@
 {
-  "/assets/images/projects/ford-gobike-eda/cover.png": {
-    "w": 1024,
-    "webp960": "/assets/images/projects/ford-gobike-eda/cover-960.webp",
-    "h": 1024,
-    "webp480": "/assets/images/projects/ford-gobike-eda/cover-480.webp"
-  },
   "/assets/images/projects/sql-user-journey/user-journey.png": {
     "w": 2048,
     "webp960": "/assets/images/projects/sql-user-journey/user-journey-960.webp",
@@ -28,12 +22,6 @@
     "webp960": "/assets/images/projects/omnichannel-marketing/1-960.webp",
     "h": 657,
     "webp480": "/assets/images/projects/omnichannel-marketing/1-480.webp"
-  },
-  "/assets/images/projects/covid-19-sql/cover.png": {
-    "w": 1024,
-    "webp960": "/assets/images/projects/covid-19-sql/cover-960.webp",
-    "h": 1024,
-    "webp480": "/assets/images/projects/covid-19-sql/cover-480.webp"
   },
   "/assets/images/projects/enterprise-hr-analytics/1.png": {
     "w": 1406,
@@ -71,23 +59,11 @@
     "h": 1600,
     "webp480": "/assets/images/projects/sales-analytics-powerbi/1-480.webp"
   },
-  "/assets/images/projects/bike-share-python/cover.png": {
-    "w": 1024,
-    "webp960": "/assets/images/projects/bike-share-python/cover-960.webp",
-    "h": 1024,
-    "webp480": "/assets/images/projects/bike-share-python/cover-480.webp"
-  },
   "/assets/images/projects/big-mart-sales/2.jpeg": {
     "w": 2767,
     "webp960": "/assets/images/projects/big-mart-sales/2-960.webp",
     "h": 1600,
     "webp480": "/assets/images/projects/big-mart-sales/2-480.webp"
-  },
-  "/assets/images/projects/encryption-decryption/1.jpg": {
-    "w": 2767,
-    "webp960": "/assets/images/projects/encryption-decryption/1-960.webp",
-    "h": 1600,
-    "webp480": "/assets/images/projects/encryption-decryption/1-480.webp"
   },
   "/assets/images/projects/omnichannel-marketing/3.png": {
     "w": 1406,
@@ -100,12 +76,6 @@
     "webp960": "/assets/images/projects/big-mart-sales/1-960.webp",
     "h": 1600,
     "webp480": "/assets/images/projects/big-mart-sales/1-480.webp"
-  },
-  "/assets/images/projects/imdb-data-analysis/1.jpg": {
-    "w": 2767,
-    "webp960": "/assets/images/projects/imdb-data-analysis/1-960.webp",
-    "h": 1600,
-    "webp480": "/assets/images/projects/imdb-data-analysis/1-480.webp"
   },
   "/assets/images/projects/sql-data-warehouse/analytics-roadmap.png": {
     "w": 2141,
@@ -136,12 +106,6 @@
     "webp960": "/assets/images/projects/confidential/excel-960.webp",
     "h": 1024,
     "webp480": "/assets/images/projects/confidential/excel-480.webp"
-  },
-  "/assets/images/projects/advanced-sql-practice/cover.png": {
-    "w": 1024,
-    "webp960": "/assets/images/projects/advanced-sql-practice/cover-960.webp",
-    "h": 1024,
-    "webp480": "/assets/images/projects/advanced-sql-practice/cover-480.webp"
   },
   "/assets/images/projects/omnichannel-marketing/4.png": {
     "w": 1406,
@@ -196,12 +160,6 @@
     "webp960": "/assets/images/projects/us-rental-market/cover-960.webp",
     "h": 1024,
     "webp480": "/assets/images/projects/us-rental-market/cover-480.webp"
-  },
-  "/assets/images/projects/stock-exchange-game/1.jpg": {
-    "w": 1134,
-    "webp960": "/assets/images/projects/stock-exchange-game/1-960.webp",
-    "h": 928,
-    "webp480": "/assets/images/projects/stock-exchange-game/1-480.webp"
   },
   "/assets/images/projects/executive-hr-reporting/1.png": {
     "w": 1406,
