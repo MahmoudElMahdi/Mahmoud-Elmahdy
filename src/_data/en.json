@@ -123,7 +123,7 @@
     "downloadPdf": "Download PDF",
     "printBtn": "Print",
     "summaryHeading": "Professional Summary",
-    "summary": "Data Analyst & BI Developer with 4+ years of experience delivering 150+ analytics projects and 70+ Power BI & Excel dashboards across operations, finance, and sales. Specialized in Power BI (DAX, Power Query, Power BI Service), SQL, Python, and VBA automation — compressed aviation executive reporting cycles from 10 days to 1 day and cut shift flight delay costs by 20%+. Fluent in English and Arabic with German (B2) professional experience. Open to full-time roles worldwide (relocation or remote).",
+    "summary": "Data Analyst & BI Developer with 4+ years of experience delivering 150+ analytics projects and 70+ Power BI & Excel dashboards across operations, finance, and sales. Specialized in Power BI (DAX, Power Query, Power BI Service), SQL, Python, and VBA automation — compressed aviation executive reporting cycles from 10 days to 1 day and cut shift flight delay costs by 20%+. Currently active as an Independent Data Analyst & BI Consultant in parallel with a German-language customer operations role. Fluent in English and Arabic with German (B2) professional experience; open to full-time roles worldwide (relocation or remote).",
     "competenciesHeading": "Core Competencies",
     "experienceHeading": "Professional Experience",
     "educationHeading": "Education & Certifications",
@@ -142,17 +142,6 @@
   },
   "experience": [
     {
-      "role": "Customer Support Specialist (German-language)",
-      "company": "Concentrix",
-      "period": "Oct 2026 – Present",
-      "current": true,
-      "context": "Client: global online marketplace platform (name confidential).",
-      "bullets": [
-        "Investigate complex cases end-to-end in German: reconstruct event timelines, identify root causes and involved parties, and verify the authenticity of submitted evidence.",
-        "Mediate two-party disputes with neutral, documented decision-making and guide users live through technical platform fixes via screen-sharing calls."
-      ]
-    },
-    {
       "role": "Independent Data Analyst & BI Consultant",
       "company": "Freelance (Direct Clients, Khamsat & Mostaql) — Remote / International",
       "period": "Sep 2021 – Present",
@@ -163,6 +152,17 @@
         "Rail & Mobility Engineering Automation Suite (Feb 2025 – Jun 2025): Engineered a 4-system Excel/VBA operations suite (ECR Gantt tracker, RCA log, asset task tracking, attendance) for 4 engineering teams — eliminating manual entry errors via validated VBA forms and cutting daily reporting time by 3+ hours/day.",
         "Cross-Sector BI & Workflow Automation: Transformed fragmented spreadsheets into standardized Power BI & Excel KPI frameworks and VBA/Power Query workflows for healthcare, public-sector, events, and HR/IT stakeholders — cutting manual processing time by 50%.",
         "Client Delivery Excellence: Maintained 27 verified five-star reviews on Khamsat and Mostaql through ahead-of-schedule delivery and clear stakeholder communication."
+      ]
+    },
+    {
+      "role": "Customer Support Specialist (German-language)",
+      "company": "Concentrix",
+      "period": "Oct 2026 – Present",
+      "current": true,
+      "context": "Client: global online marketplace platform (name confidential). Held in parallel with active freelance BI consulting — strengthening daily German business communication and structured root-cause case investigation.",
+      "bullets": [
+        "Investigate complex cases end-to-end in German: reconstruct event timelines, identify root causes and involved parties, and verify the authenticity of submitted evidence.",
+        "Mediate two-party disputes with neutral, documented decision-making and guide users live through technical platform fixes via screen-sharing calls."
       ]
     }
   ],

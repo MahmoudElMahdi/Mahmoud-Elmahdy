@@ -123,7 +123,7 @@
     "locationValue": "Alexandria, Ägypten (umzugsbereit & Remote weltweit)",
     "contactLabel": "Kontakt",
     "profileHeading": "Kurzprofil",
-    "summary": "Data Analyst & BI Developer mit über 4 Jahren Erfahrung in der Umsetzung von 150+ Analyseprojekten und 70+ Power BI- & Excel-Dashboards in den Bereichen Operations, Finanzen und Vertrieb. Spezialisiert auf Power BI (DAX, Power Query, Power BI Service), SQL, Python und VBA-Automatisierung — verkürzte Executive-Reporting-Zyklen in der Luftfahrt von 10 Tagen auf 1 Tag und senkte Flugverspätungskosten um über 20 % pro Schicht. Fließend in Englisch und Arabisch mit praktischer Berufserfahrung auf Deutsch (B2). Offen für Festanstellungen weltweit (Umzug oder Remote).",
+    "summary": "Data Analyst & BI Developer mit über 4 Jahren Erfahrung in der Umsetzung von 150+ Analyseprojekten und 70+ Power BI- & Excel-Dashboards in den Bereichen Operations, Finanzen und Vertrieb. Spezialisiert auf Power BI (DAX, Power Query, Power BI Service), SQL, Python und VBA-Automatisierung — verkürzte Executive-Reporting-Zyklen in der Luftfahrt von 10 Tagen auf 1 Tag und senkte Flugverspätungskosten um über 20 % pro Schicht. Derzeit aktiv als selbstständiger Data Analyst & BI Consultant parallel zu einer Vollzeittätigkeit im deutschsprachigen Kundenservice. Fließend in Englisch und Arabisch mit praktischer Berufserfahrung auf Deutsch (B2); offen für Festanstellungen weltweit (Umzug oder Remote).",
     "experienceHeading": "Berufserfahrung",
     "educationHeading": "Ausbildung",
     "certificationsHeading": "Zertifikate",
@@ -141,17 +141,6 @@
   },
   "experience": [
     {
-      "role": "Customer Support Specialist (Deutsch)",
-      "company": "Concentrix",
-      "period": "Okt. 2026 – heute",
-      "current": true,
-      "context": "Kunde: globale Online-Marktplatzplattform (Name vertraulich).",
-      "bullets": [
-        "Untersuchung komplexer Fälle von Anfang bis Ende auf Deutsch: Rekonstruktion von Zeitabläufen, Ermittlung der Ursachen und aller beteiligten Parteien sowie Prüfung der Echtheit eingereichter Nachweise.",
-        "Neutrale Vermittlung (Mediation) bei Streitfällen mit dokumentierter Entscheidungsbegründung sowie Live-Unterstützung bei technischen Plattformlösungen per Bildschirmfreigabe."
-      ]
-    },
-    {
       "role": "Selbstständiger Data Analyst & BI Consultant",
       "company": "Freiberuflich (Direktkunden, Khamsat & Mostaql) — Remote / International",
       "period": "Sep. 2021 – heute",
@@ -162,6 +151,17 @@
         "Schienenverkehr & Engineering — 4-Module-Automatisierungssuite (Feb. 2025 – Jun. 2025): Entwicklung einer 4-teiligen Excel-/VBA-Suite (ECR-Gantt-Tracker, RCA-Protokoll, Asset-Aufgaben, Anwesenheit) für 4 Ingenieurteams — Eliminierung manueller Eingabefehler durch validierte VBA-Formulare und Reduktion des täglichen Reportings um 3+ Stunden/Tag.",
         "Branchenübergreifendes BI-Reporting & Prozessautomatisierung: Aufbau wiederverwendbarer Power BI- & Excel-KPI-Frameworks sowie VBA-/Power-Query-Workflows für Teams im Gesundheitswesen, öffentlichen Sektor, Eventmanagement und HR/IT — mit 50 % Zeitersparnis in manuellen Prozessen.",
         "Lieferqualität: Erzielung von 27 verifizierten 5-Sterne-Bewertungen auf Khamsat und Mostaql durch termingerechte Lieferung und klare Stakeholder-Kommunikation."
+      ]
+    },
+    {
+      "role": "Customer Support Specialist (Deutsch)",
+      "company": "Concentrix",
+      "period": "Okt. 2026 – heute",
+      "current": true,
+      "context": "Kunde: globale Online-Marktplatzplattform (Name vertraulich). Parallel zur aktiven freiberuflichen BI-Beratung — stärkt die tägliche Geschäftskommunikation auf Deutsch sowie strukturierte Ursachenanalysen.",
+      "bullets": [
+        "Untersuchung komplexer Fälle von Anfang bis Ende auf Deutsch: Rekonstruktion von Zeitabläufen, Ermittlung der Ursachen und aller beteiligten Parteien sowie Prüfung der Echtheit eingereichter Nachweise.",
+        "Neutrale Vermittlung (Mediation) bei Streitfällen mit dokumentierter Entscheidungsbegründung sowie Live-Unterstützung bei technischen Plattformlösungen per Bildschirmfreigabe."
       ]
     }
   ],
